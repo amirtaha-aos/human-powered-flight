@@ -1,0 +1,407 @@
+[
+  {
+    "id": "base",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0,
+    "minimumCP": 302.93695229962253,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "base",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 304.3545697586529,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "base",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 305.78551730320635,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "base",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0,
+    "minimumCP": 305.6050859677062,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "base",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 310.1342077946579,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "base",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 315.98152541575183,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "base",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0,
+    "minimumCP": 306.31986302335537,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "base",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 317.8680300742646,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "base",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 332.25957314737644,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "light4_wire50",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0,
+    "minimumCP": 279.1554177654257,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "light4_wire50",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 280.4227553408035,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "light4_wire50",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 281.7016525665908,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "light4_wire50",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0,
+    "minimumCP": 281.86397019750854,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "light4_wire50",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 285.9223358971879,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "light4_wire50",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 291.17895329630136,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "light4_wire50",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0,
+    "minimumCP": 282.59250112285577,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "light4_wire50",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 293.04668036629437,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "light4_wire50",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 306.2263033021146,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "hot_high",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0,
+    "minimumCP": 353.7395973218219,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "hot_high",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 355.4501300368544,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "hot_high",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 357.1772859370914,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "hot_high",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0,
+    "minimumCP": 356.26152178689614,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "hot_high",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 361.69873670856504,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "hot_high",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 368.52593599958885,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "hot_high",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0,
+    "minimumCP": 356.96129426486505,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "hot_high",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 370.4849979254403,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "hot_high",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 386.9128681295523,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG5",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0,
+    "minimumCP": 319.64858590491485,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG5",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 321.15721660529726,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG5",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 322.680155263878,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG5",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0,
+    "minimumCP": 322.2476837557181,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG5",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 327.0829336205871,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG5",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 333.2750854916789,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG5",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0,
+    "minimumCP": 322.95019940426454,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG5",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 335.1830139788602,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG5",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 350.29592342915436,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG10",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0,
+    "minimumCP": 307.15955929836525,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG10",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 308.5997188596261,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG10",
+    "cruiseTargetSeconds": 600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 310.0534468078697,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG10",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0,
+    "minimumCP": 309.8175757876423,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG10",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 314.4218463416449,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG10",
+    "cruiseTargetSeconds": 1800,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 320.3557119704486,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG10",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0,
+    "minimumCP": 310.5310732924322,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG10",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.05,
+    "minimumCP": 322.25056630085965,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  },
+  {
+    "id": "torsionG10",
+    "cruiseTargetSeconds": 3600,
+    "cpDropAt60min": 0.1,
+    "minimumCP": 336.827150889867,
+    "Wprime": 12700,
+    "start": "assisted ground 12.3 s @301 W + 5 m climb @450 W",
+    "reserveFraction": 0.2
+  }
+]

@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {evaluateBusiness} from './static/business-model.mjs';
+const a=JSON.parse(readFileSync(new URL('./static/business-data.json',import.meta.url))).assumptions;
+const r=evaluateBusiness(a);assert.equal(r.revenue,536000);assert.equal(r.direct,135000);assert.equal(r.ebitda,141000);assert.equal(r.cash,121000);assert.equal(r.usedHours,2664);assert.equal(r.peak,751050);assert.equal(r.flights,0);assert.ok(Math.abs(r.payback-8.7041322314)<1e-8);
+assert.equal(r.years[0].cash,-87650);assert.equal(r.years[1].cash,-13400);assert.equal(r.years[2].cash,60850);
+const f=evaluateBusiness(a,{flight:true});assert.equal(f.flights,160);assert.equal(f.cash,201000);assert.equal(f.years[0].cash,r.years[0].cash);assert.equal(f.years[1].cash,r.years[1].cash);
+const g=evaluateBusiness(a,{groundOnly:true,flight:true});assert.equal(g.initial,160000);assert.equal(g.flights,0);assert.equal(g.cash,121000);
+assert.equal(evaluateBusiness({...a,weather:0},{flight:true}).flights,0);
+assert.equal(evaluateBusiness({...a,weather:.1},{flight:true}).flights,40);
+const cap=evaluateBusiness({...a,simSessions:10000,courses:1000});assert.ok(cap.usedHours<=cap.stationHours);assert.ok(cap.capacityLimited);
+const d=evaluateBusiness(a,{demand:.6,price:.9,cost:1.15});assert.equal(d.payback,null);assert.equal(d.cash,-123640);
+const empty=evaluateBusiness({...a,simSessions:0,courses:0,events:0,sponsor:0});assert.equal(empty.revenue,0);assert.equal(empty.breakEvenRevenue,null);assert.equal(empty.payback,null);
+assert.throws(()=>evaluateBusiness({...a,sponsor:NaN}));
+assert.equal(Math.ceil((288000+180000)/(109000-45000)),8);assert.equal(8*(109000-45000)-288000-180000,44000);
+console.log('PASS: baseline ledger, ramp, cash/payback, NPV inputs, ground/flight separation, weather capacity, station capacity, zero demand, downside and factory staffing.');

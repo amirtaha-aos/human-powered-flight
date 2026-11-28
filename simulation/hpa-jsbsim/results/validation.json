@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "trimForceMomentBalance": true,
+    "controlSigns": true,
+    "noHelperAfterLiftoff": true,
+    "reserveLedger": true,
+    "allControlsBounded": true,
+    "stepConvergence": true,
+    "productionFilesUnchanged": true,
+    "resultsMatchRunnerRevision": true
+  },
+  "dtConvergenceAt120s": {
+    "h": 0.0001343632923775928,
+    "v": 7.2855055410769864e-06,
+    "theta": 3.178384253843536e-07,
+    "north": 0.00550731636292312,
+    "liftoff_s": 0.020833333333012405
+  },
+  "momentDerivativesNmPerRad": [
+    [
+      0.0,
+      -942.305532456615,
+      0.0
+    ],
+    [
+      7817.2696318328535,
+      0.0,
+      0.0
+    ],
+    [
+      -59.784260680334384,
+      0.02047006201877366,
+      240.40285593146888
+    ]
+  ],
+  "sensitivity": [
+    {
+      "case": "target",
+      "powerW": 261.88847158707375,
+      "speedMps": 7.906239546242315,
+      "trimValid": true
+    },
+    {
+      "case": "prop75",
+      "powerW": 279.3477030262124,
+      "speedMps": 7.906239546242315,
+      "trimValid": true
+    },
+    {
+      "case": "CD0_plus20pct",
+      "powerW": 283.89552624867304,
+      "speedMps": 7.906239546242315,
+      "trimValid": true
+    },
+    {
+      "case": "density1.06",
+      "powerW": 280.84347516141577,
+      "speedMps": 8.499337605108224,
+      "trimValid": true
+    }
+  ],
+  "sourceFilesChecked": 123,
+  "physicalValidation": false
+}

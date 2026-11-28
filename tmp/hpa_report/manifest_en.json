@@ -1,0 +1,502 @@
+{
+  "titles": [
+    [
+      "Abstract and principal finding",
+      2
+    ],
+    [
+      "Nomenclature and principal units",
+      7
+    ],
+    [
+      "Report basis and configuration control",
+      8
+    ],
+    [
+      "Mission and design criteria",
+      9
+    ],
+    [
+      "Comparison of the two architectures",
+      10
+    ],
+    [
+      "Reference geometry definition",
+      11
+    ],
+    [
+      "Three view of the selected pusher concept",
+      12
+    ],
+    [
+      "Three view of the comparison tractor concept",
+      13
+    ],
+    [
+      "Rounded tapered tip and chord distribution",
+      14
+    ],
+    [
+      "Mass budget and the two mass cases",
+      15
+    ],
+    [
+      "Materials and the lightweight structure",
+      16
+    ],
+    [
+      "Centre of gravity and longitudinal trim",
+      17
+    ],
+    [
+      "Equilibrium and power equations",
+      18
+    ],
+    [
+      "Power required and drag contributions",
+      19
+    ],
+    [
+      "Sensitivity to design assumptions",
+      20
+    ],
+    [
+      "Human power and fatigue model",
+      21
+    ],
+    [
+      "Ground start and the takeoff problem",
+      22
+    ],
+    [
+      "Climb power and energy deficit check",
+      23
+    ],
+    [
+      "Propeller geometry and operating point",
+      24
+    ],
+    [
+      "Transmission from pedals to propeller",
+      25
+    ],
+    [
+      "Long shaft and pusher bearing stations",
+      26
+    ],
+    [
+      "Elevator rudder and landing gear controls",
+      27
+    ],
+    [
+      "Wing loading and bending",
+      28
+    ],
+    [
+      "Structural sizing and the cost of stiffness",
+      29
+    ],
+    [
+      "Wing manufacture and quality control",
+      30
+    ],
+    [
+      "Three dimensional flow analysis and validity",
+      31
+    ],
+    [
+      "Fairing and aerodynamic optimisation programme",
+      32
+    ],
+    [
+      "Component cost estimate for both layouts",
+      33
+    ],
+    [
+      "Project budget and pusher cost premium",
+      34
+    ],
+    [
+      "Path toward a flight capable design",
+      35
+    ],
+    [
+      "The dedicated aircraft design application",
+      36
+    ],
+    [
+      "Assembly desk and component information",
+      37
+    ],
+    [
+      "Dedicated drivetrain view",
+      38
+    ],
+    [
+      "Cockpit view and analogue instruments",
+      39
+    ],
+    [
+      "Airport view and fatigue display",
+      40
+    ],
+    [
+      "Mass ledger and design studies",
+      41
+    ],
+    [
+      "Scenario comparison in the application",
+      42
+    ],
+    [
+      "Flow display for the two layouts",
+      43
+    ],
+    [
+      "Coupled flight sizing page",
+      44
+    ],
+    [
+      "Wing construction guide in the application",
+      45
+    ],
+    [
+      "Blade geometry stations",
+      46
+    ],
+    [
+      "Worked pusher operating point",
+      47
+    ],
+    [
+      "Turns gusts and control limits",
+      48
+    ],
+    [
+      "Verification and validation programme",
+      49
+    ],
+    [
+      "Component mass ledger 1",
+      50
+    ],
+    [
+      "Component mass ledger 2",
+      51
+    ],
+    [
+      "Component mass ledger 3",
+      52
+    ],
+    [
+      "Component mass ledger 4",
+      53
+    ],
+    [
+      "Component mass ledger 5",
+      54
+    ],
+    [
+      "Final concept selection",
+      55
+    ],
+    [
+      "Research references and scope of use",
+      56
+    ],
+    [
+      "Geometry sources and project records",
+      57
+    ],
+    [
+      "Price references and estimate basis 1",
+      58
+    ],
+    [
+      "Price references and estimate basis 2",
+      59
+    ],
+    [
+      "Appendix speed margin and endurance basis",
+      60
+    ],
+    [
+      "Appendix elevator control routing",
+      61
+    ]
+  ],
+  "figures": [
+    [
+      1,
+      "Three view of the selected pusher concept",
+      12
+    ],
+    [
+      2,
+      "Three view of the comparison tractor concept",
+      13
+    ],
+    [
+      3,
+      "Rounded tapered tip and chord distribution",
+      14
+    ],
+    [
+      4,
+      "Mass budget and the two mass cases",
+      15
+    ],
+    [
+      5,
+      "Centre of gravity and longitudinal trim",
+      17
+    ],
+    [
+      6,
+      "Power required and drag contributions",
+      19
+    ],
+    [
+      7,
+      "Sensitivity to design assumptions",
+      20
+    ],
+    [
+      8,
+      "Ground start and the takeoff problem",
+      22
+    ],
+    [
+      9,
+      "Climb power and energy deficit check",
+      23
+    ],
+    [
+      10,
+      "Propeller geometry and operating point",
+      24
+    ],
+    [
+      11,
+      "Wing loading and bending",
+      28
+    ],
+    [
+      12,
+      "Structural sizing and the cost of stiffness",
+      29
+    ],
+    [
+      13,
+      "Three dimensional flow analysis and validity",
+      31
+    ],
+    [
+      14,
+      "Assembly desk and component information",
+      37
+    ],
+    [
+      15,
+      "Dedicated drivetrain view",
+      38
+    ],
+    [
+      16,
+      "Cockpit view and analogue instruments",
+      39
+    ],
+    [
+      17,
+      "Airport view and fatigue display",
+      40
+    ],
+    [
+      18,
+      "Mass ledger and design studies",
+      41
+    ],
+    [
+      19,
+      "Scenario comparison in the application",
+      42
+    ],
+    [
+      20,
+      "Flow display for the two layouts",
+      43
+    ],
+    [
+      21,
+      "Coupled flight sizing page",
+      44
+    ],
+    [
+      22,
+      "Wing construction guide in the application",
+      45
+    ],
+    [
+      23,
+      "Appendix elevator control routing",
+      61
+    ]
+  ],
+  "tables": [
+    [
+      1,
+      "Abstract and principal finding",
+      2
+    ],
+    [
+      2,
+      "Nomenclature and principal units",
+      7
+    ],
+    [
+      3,
+      "Report basis and configuration control",
+      8
+    ],
+    [
+      4,
+      "Mission and design criteria",
+      9
+    ],
+    [
+      5,
+      "Comparison of the two architectures",
+      10
+    ],
+    [
+      6,
+      "Reference geometry definition",
+      11
+    ],
+    [
+      7,
+      "Mass budget and the two mass cases",
+      15
+    ],
+    [
+      8,
+      "Materials and the lightweight structure",
+      16
+    ],
+    [
+      9,
+      "Equilibrium and power equations",
+      18
+    ],
+    [
+      10,
+      "Power required and drag contributions",
+      19
+    ],
+    [
+      11,
+      "Human power and fatigue model",
+      21
+    ],
+    [
+      12,
+      "Transmission from pedals to propeller",
+      25
+    ],
+    [
+      13,
+      "Long shaft and pusher bearing stations",
+      26
+    ],
+    [
+      14,
+      "Elevator rudder and landing gear controls",
+      27
+    ],
+    [
+      15,
+      "Wing manufacture and quality control",
+      30
+    ],
+    [
+      16,
+      "Fairing and aerodynamic optimisation programme",
+      32
+    ],
+    [
+      17,
+      "Component cost estimate for both layouts",
+      33
+    ],
+    [
+      18,
+      "Project budget and pusher cost premium",
+      34
+    ],
+    [
+      19,
+      "Path toward a flight capable design",
+      35
+    ],
+    [
+      20,
+      "The dedicated aircraft design application",
+      36
+    ],
+    [
+      21,
+      "Blade geometry stations",
+      46
+    ],
+    [
+      22,
+      "Worked pusher operating point",
+      47
+    ],
+    [
+      23,
+      "Turns gusts and control limits",
+      48
+    ],
+    [
+      24,
+      "Verification and validation programme",
+      49
+    ],
+    [
+      25,
+      "Component mass ledger 1",
+      50
+    ],
+    [
+      26,
+      "Component mass ledger 2",
+      51
+    ],
+    [
+      27,
+      "Component mass ledger 3",
+      52
+    ],
+    [
+      28,
+      "Component mass ledger 4",
+      53
+    ],
+    [
+      29,
+      "Component mass ledger 5",
+      54
+    ],
+    [
+      30,
+      "Final concept selection",
+      55
+    ],
+    [
+      31,
+      "Appendix speed margin and endurance basis",
+      60
+    ]
+  ]
+}

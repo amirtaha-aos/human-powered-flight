@@ -1,0 +1,54 @@
+import {readFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {JSDOM} from 'jsdom';
+const source = await readFile(new URL('../../web-auth/feedback-ui.js',import.meta.url),'utf8');
+const {installFeedback}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+function mount(role='guest'){
+ const dom=new JSDOM('<!doctype html><html lang="fa"><head></head><body><header><div class="header-actions"></div></header></body></html>',{url:'https://humanpowerflight.pages.dev/team?lang=fa'});
+ const {window}=dom;
+ for(const key of ['window','document','location','MutationObserver'])globalThis[key]=window[key];
+ globalThis.addEventListener=window.addEventListener.bind(window);
+ window.HTMLDialogElement.prototype.showModal=function(){this.open=true};window.HTMLDialogElement.prototype.close=function(){this.open=false};
+ const dialog=installFeedback({role,username:role,csrf:'test-csrf'});
+ const form=dialog.querySelector('form'); const field=name=>form.elements.namedItem(name);
+ return {dom,window,dialog,form,field};
+}
+const tick=()=>new Promise(r=>setTimeout(r,0));
+const submit=ctx=>ctx.form.dispatchEvent(new ctx.window.Event('submit',{cancelable:true,bubbles:true}));
+const edit=(ctx,name,value)=>{ctx.field(name).value=value;ctx.field(name).dispatchEvent(new ctx.window.Event('input',{bubbles:true}));};
+let ctx=mount(); let calls=[];
+assert.equal(document.querySelector('.hpa-feedback-launch').textContent,'نظرات و پیشنهادها');
+assert.equal(document.querySelector('.hpa-feedback-inbox'),null);
+document.querySelector('.hpa-feedback-launch').click();assert(ctx.dialog.open);
+let globalShortcuts=0;document.addEventListener('keydown',()=>globalShortcuts++);document.addEventListener('keyup',()=>globalShortcuts++);
+for(const key of ['r','e','?','Tab','Escape'])for(const type of ['keydown','keyup']){
+ const event=new ctx.window.KeyboardEvent(type,{key,bubbles:true,cancelable:true});ctx.field('message').dispatchEvent(event);
+ assert.equal(event.defaultPrevented,false);
+}
+assert.equal(globalShortcuts,0);
+edit(ctx,'contact','@some_user');edit(ctx,'message','پیشنهاد آزمون برای تیم');ctx.field('messenger').value='bale';ctx.field('category').value='question';
+document.documentElement.lang='en';await tick();
+assert.equal(ctx.field('message').value,'پیشنهاد آزمون برای تیم');assert.equal(ctx.field('messenger').value,'bale');assert.equal(ctx.field('category').value,'question');assert.equal(ctx.dialog.dir,'ltr');
+ctx.dialog.querySelector('.hpa-feedback-close').click();assert(!ctx.dialog.open);
+document.querySelector('.hpa-feedback-launch').click();assert.equal(ctx.field('contact').value,'@some_user');
+globalThis.fetch=async(url,options)=>{calls.push({url,options});throw new Error('network');};
+submit(ctx);await tick();assert.equal(calls.length,1);const firstId=calls[0].options.body.get('submissionId');
+assert.equal(calls[0].url,'/auth/feedback');assert.equal(calls[0].options.credentials,'same-origin');assert.equal(calls[0].options.body.get('csrf'),'test-csrf');assert.equal(calls[0].options.body.get('page'),'/team');
+assert.match(ctx.dialog.querySelector('.hpa-feedback-status').textContent,/Could not connect/);
+let resolveRequest;globalThis.fetch=(url,options)=>{calls.push({url,options});return new Promise(resolve=>{resolveRequest=resolve});};
+submit(ctx);assert(ctx.dialog.querySelector('.hpa-feedback-submit').disabled);assert(ctx.dialog.querySelector('.hpa-feedback-close').disabled);
+const cancel=new ctx.window.Event('cancel',{cancelable:true});ctx.dialog.dispatchEvent(cancel);assert(cancel.defaultPrevented);assert(ctx.dialog.open);
+assert.equal(calls[1].options.body.get('submissionId'),firstId);submit(ctx);assert.equal(calls.length,2);
+resolveRequest(new Response(JSON.stringify({ok:true,id:'ref-123<script>'}),{status:201,headers:{'Content-Type':'application/json'}}));await tick();
+assert.equal(ctx.dialog.querySelectorAll('script').length,0);assert.match(ctx.dialog.querySelector('.hpa-feedback-status').textContent,/ref-123<script>/);assert(ctx.dialog.querySelector('.hpa-feedback-submit').hidden);
+ctx.dialog.querySelector('.hpa-feedback-another').click();assert.equal(ctx.field('message').value,'');assert.equal(ctx.field('contact').value,'@some_user');
+edit(ctx,'message','    ');submit(ctx);assert.equal(calls.length,2);
+edit(ctx,'message','Valid next message');edit(ctx,'contact','123notname');submit(ctx);assert.equal(calls.length,2);assert(ctx.field('contact').validationMessage);
+edit(ctx,'contact','@some_user');globalThis.fetch=async(url,options)=>{calls.push({url,options});return new Response(JSON.stringify({error:'authentication_required'}),{status:401});};
+submit(ctx);await tick();assert.notEqual(calls[2].options.body.get('submissionId'),firstId);assert(!ctx.dialog.querySelector('.hpa-feedback-signin').hidden);assert(ctx.dialog.querySelector('.hpa-feedback-submit').disabled);
+ctx.dom.window.close();ctx=mount('admin');assert.equal(document.querySelector('.hpa-feedback-inbox').getAttribute('href'),'/admin/feedback?lang=fa');
+document.documentElement.lang='en';await tick();assert.equal(document.querySelector('.hpa-feedback-inbox').getAttribute('href'),'/admin/feedback?lang=en');
+edit(ctx,'contact','test_name');edit(ctx,'message','Rate limit test');globalThis.fetch=async()=>new Response('{}',{status:429,headers:{'Retry-After':'600'}});submit(ctx);await tick();
+assert(ctx.dialog.querySelector('.hpa-feedback-submit').disabled);assert.match(ctx.dialog.querySelector('.hpa-feedback-status').textContent,/600 seconds/);
+console.log('PASS: guest/admin access, both languages, draft preservation, validation, CSRF/same-origin payload, idempotent retry, pending lock, safe success text, expired session, Retry-After.');
+process.exit(0);

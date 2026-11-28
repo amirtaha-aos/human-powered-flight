@@ -1,0 +1,20 @@
+{
+  "input": "/Users/amirtaha/Desktop/\u062a\u0645\u067e\u0644\u06cc\u062a \u0646\u0648\u0628\u0647\u0627\u0631\u06cc.docx",
+  "fonts_by_char_count": {},
+  "direct_run_formatting_runs": 0,
+  "direct_paragraph_formatting_paragraphs": 1,
+  "heading_like_paragraphs_not_heading_style": [],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 323,
+        "text": "",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

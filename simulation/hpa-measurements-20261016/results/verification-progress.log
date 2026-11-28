@@ -1,0 +1,11 @@
+main_application_unchanged True
+elliptical_wing_analytic True
+lifting_line_equation_residual True
+wing_16_to_48_harmonics True
+xfoil_panel_comparison_primary_sections True
+qprop_25_to_50_radial_stations True
+propeller_power_identity True
+propeller_efficiency_identity True
+beam_80_to_320_elements True
+beam_equilibrium True
+STABILITY {'speed': 8, 'wingLiftCurveSlope': np.float64(5.650917335299471), 'tailLiftCurveSlopeAssumed': 4.5182456141516125, 'downwashGradientAssumed': np.float64(0.10354605244105501), 'neutralPoint': np.float64(1.8291917250545588), 'cg': 1.7535231076371725, 'staticMargin': np.float64(0.0842277338955722), 'cgBounds': [1.6898177530979268, 1.9983905641473987], 'marginAtCGbounds': [np.float64(0.15513900243715614), np.float64(-0.18833745456114204)], 'pilotShift50mmCGshift': 0.03090302926963026, 'model': 'Rigid, symmetric, small perturbations; assumed tail slope and downwash; fuselage/dynamic/aeroelastic derivatives absent.'}

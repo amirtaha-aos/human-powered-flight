@@ -1,0 +1,579 @@
+{
+  "version": "report-cost-study-1",
+  "date": "2026-10-14",
+  "currency": "USD",
+  "estimate_class": "conceptual_order_of_magnitude_not_quote",
+  "rows": [
+    {
+      "id": "laminate",
+      "label": {
+        "fa": "الیاف و رزین بال و دم",
+        "en": "Wing/tail reinforcement and resin"
+      },
+      "usd": {
+        "tractor": {
+          "low": 2100,
+          "base": 3282,
+          "high": 5000
+        },
+        "pusher": {
+          "low": 2100,
+          "base": 3282,
+          "high": 5000
+        }
+      },
+      "basis": {
+        "fa": "دو رول CF363-B برابر ۲۲۸۶٫۹۰ دلار + سه کیت رزین برابر ۶۴۴٫۸۵ دلار + ۳۵۰ دلار الیاف خارج از محور و اقلام اتصال؛ جمع ۳۲۸۱٫۷۵، گرد شده. مقدار خرید شامل کوپن و برش است و جرم نصب‌شده نیست.",
+        "en": "2 × CF363-B rolls = $2,286.90 + 3 × resin kits = $644.85 + $350 off-axis/joint material allowance = $3,281.75, rounded. Purchased stock includes coupons and cutting; it is not installed mass."
+      },
+      "sources": [
+        "C4",
+        "C5"
+      ],
+      "status": "observed_anchors_plus_allowance"
+    },
+    {
+      "id": "foam",
+      "label": {
+        "fa": "فوم ریب، لبه‌ها و چسب‌ها",
+        "en": "Rib/edge foam and adhesives"
+      },
+      "usd": {
+        "tractor": {
+          "low": 450,
+          "base": 750,
+          "high": 1200
+        },
+        "pusher": {
+          "low": 450,
+          "base": 750,
+          "high": 1200
+        }
+      },
+      "basis": {
+        "fa": "۱۶ ورق H45 × ۲۸٫۵۰ = ۴۵۶ دلار؛ ۲۹۴ دلار برای چسب، ضخامت‌های دیگر و ضایعات. انتخاب نهایی فوم باز است.",
+        "en": "16 × H45 sheets at $28.50 = $456; $294 allowance for adhesives, other thicknesses and cutting. Final foam choice remains open."
+      },
+      "sources": [
+        "C3"
+      ],
+      "status": "observed_anchor_plus_allowance"
+    },
+    {
+      "id": "cover",
+      "label": {
+        "fa": "پوشش بال، بدنه و فیلم کابین",
+        "en": "Wing/body covering and cabin film"
+      },
+      "usd": {
+        "tractor": {
+          "low": 500,
+          "base": 1000,
+          "high": 3000
+        },
+        "pusher": {
+          "low": 500,
+          "base": 1000,
+          "high": 3000
+        }
+      },
+      "basis": {
+        "fa": "فرض خرید ۶۰ مترمربع فیلم مناسب، معادل میانگین هدف ۱۵ دلار بر مترمربع به‌علاوه ۱۰۰ دلار نوار و درزها؛ استعلام عمده لازم است. قیمت خرده‌فروشی باریک موجود بسیار بیشتر است.",
+        "en": "Allowance for 60 m² suitable film at a target sourcing average of $15/m² plus $100 tape/seams; bulk quotation required. Observed narrow hobby stock is substantially more expensive."
+      },
+      "sources": [
+        "C8"
+      ],
+      "status": "engineering_allowance"
+    },
+    {
+      "id": "frame",
+      "label": {
+        "fa": "لوله‌های بدنه و اتصالات ثابت",
+        "en": "Fuselage tubes and fixed fittings"
+      },
+      "usd": {
+        "tractor": {
+          "low": 550,
+          "base": 1100,
+          "high": 1800
+        },
+        "pusher": {
+          "low": 550,
+          "base": 1100,
+          "high": 1800
+        }
+      },
+      "basis": {
+        "fa": "بودجهٔ اولیه برای ۲۰ متر لولهٔ مقاطع مختلف با نرخ میانگین فرضی ۴۰ دلار بر متر و ۳۰۰ دلار اتصالات؛ شفت انتقال توان جداگانه آمده است.",
+        "en": "Allowance: 20 m mixed-section tubing at assumed $40/m plus $300 fittings. Propeller torque tubes are counted separately."
+      },
+      "sources": [
+        "C1"
+      ],
+      "status": "engineering_allowance"
+    },
+    {
+      "id": "prop",
+      "label": {
+        "fa": "پره‌ها، هاب و بالانس ملخ سفارشی",
+        "en": "Custom propeller blades, hub and balance"
+      },
+      "usd": {
+        "tractor": {
+          "low": 600,
+          "base": 1200,
+          "high": 2400
+        },
+        "pusher": {
+          "low": 600,
+          "base": 1200,
+          "high": 2400
+        }
+      },
+      "basis": {
+        "fa": "یک مجموعه ملخ دوپرهٔ ۲٫۷۲ متری؛ مواد اختصاصی ۶۰۰، هاب و اینسرت ۳۰۰، بالانس/پرداخت ۳۰۰ دلار فرض شده‌اند؛ دستمزد تیم جداست و قیمت سازنده نداریم.",
+        "en": "One custom 2.72 m two-blade assembly: $600 dedicated blade material, $300 hub/inserts, $300 balancing/finishing service allowance. Team labour is separate; no manufacturer quotation exists."
+      },
+      "sources": [],
+      "status": "engineering_allowance"
+    },
+    {
+      "id": "common_drive",
+      "label": {
+        "fa": "رکاب، دو تسمه، پولی و گیربکس",
+        "en": "Crank, two belts, pulleys and bevel gearbox"
+      },
+      "usd": {
+        "tractor": {
+          "low": 600,
+          "base": 1300,
+          "high": 2400
+        },
+        "pusher": {
+          "low": 600,
+          "base": 1300,
+          "high": 2400
+        }
+      },
+      "basis": {
+        "fa": "دو تسمهٔ تأییدنشده ۲×۲۰۰، چهار پولی/آداپتور ۴×۱۰۰، رکاب و یاتاقان واسط ۲۰۰، مجموعهٔ مخروطی ۳۰۰ دلار؛ این‌ها بودجه‌اند، نه فهرست قطعات تجاری سازگار.",
+        "en": "Two unselected belts 2×$200, four pulleys/adapters 4×$100, crank/intermediate bearings $200, bevel set $300. Budget allowances, not a compatible commercial parts list."
+      },
+      "sources": [
+        "C7"
+      ],
+      "status": "engineering_allowance"
+    },
+    {
+      "id": "layout_drive",
+      "label": {
+        "fa": "شفت، کوپلینگ، یاتاقان و پایهٔ مخصوص آرایش",
+        "en": "Layout-specific torque tubes, couplings, bearings and mounts"
+      },
+      "usd": {
+        "tractor": {
+          "low": 600,
+          "base": 1052,
+          "high": 1800
+        },
+        "pusher": {
+          "low": 900,
+          "base": 1598,
+          "high": 2800
+        }
+      },
+      "basis": {
+        "fa": "ملخ جلو: ۲ لولهٔ ۲ متری ۲۷۱٫۹۸ + سه بلبرینگ ۵۹٫۹۷ + کوپلینگ ۱۰۰ + اینسرت ۱۲۰ + پایه و خدمات ماشین‌کاری ۵۰۰ = ۱۰۵۱٫۹۵ دلار. ملخ عقب: ۴۰۷٫۹۷ + ۱۱۹٫۹۴ + ۲۰۰ + ۲۴۰ + ۶۳۰ = ۱۵۹۷٫۹۱ دلار.",
+        "en": "Tractor: 2 stock tubes $271.98 + 3 bearings $59.97 + coupling $100 + inserts $120 + mount/machining service $500 = $1,051.95. Pusher: $407.97 + $119.94 + $200 + $240 + $630 = $1,597.91."
+      },
+      "sources": [
+        "C1",
+        "C2"
+      ],
+      "status": "observed_anchors_plus_allowance"
+    },
+    {
+      "id": "gear",
+      "label": {
+        "fa": "ارابه، چرخ‌ها، کلاچ و محرک زمینی",
+        "en": "Landing gear, wheels, clutch and ground drive"
+      },
+      "usd": {
+        "tractor": {
+          "low": 400,
+          "base": 850,
+          "high": 1500
+        },
+        "pusher": {
+          "low": 400,
+          "base": 850,
+          "high": 1500
+        }
+      },
+      "basis": {
+        "fa": "سه چرخ و توپی ۳×۱۲۰، چهار بسته زنجیر معیار ۴×۱۷٫۶۰، کلاچ/چرخ‌زنجیر ۲۵۰، باقیماندهٔ ۱۶۹٫۶۰ برای محور و بست‌ها؛ طول و جرم زنجیر باید واقعی شوند.",
+        "en": "Three wheels/hubs 3×$120, four benchmark chain packs 4×$17.60, clutch/sprockets $250, remaining $169.60 for axle/fittings; actual chain length and mass must be selected."
+      },
+      "sources": [
+        "C6"
+      ],
+      "status": "engineering_allowance"
+    },
+    {
+      "id": "controls",
+      "label": {
+        "fa": "کابل‌های کنترل، مهار و یراق‌ها",
+        "en": "Control cables, bracing and hardware"
+      },
+      "usd": {
+        "tractor": {
+          "low": 300,
+          "base": 650,
+          "high": 1100
+        },
+        "pusher": {
+          "low": 300,
+          "base": 650,
+          "high": 1100
+        }
+      },
+      "basis": {
+        "fa": "۴۰ متر کابل/سیم با نرخ فرضی ۵ دلار و ۴۵۰ دلار ترمینال، ترنباکل، اهرم و لولا؛ مقاومت و گرید هنوز نهایی نیست.",
+        "en": "40 m cable/wire at assumed $5/m plus $450 terminals, turnbuckles, horns and hinges. Strength and grade not finalized."
+      },
+      "sources": [],
+      "status": "engineering_allowance"
+    },
+    {
+      "id": "instruments",
+      "label": {
+        "fa": "ابزار آنالوگ، صندلی و مهار خلبان",
+        "en": "Analog instruments, seat and pilot restraint"
+      },
+      "usd": {
+        "tractor": {
+          "low": 250,
+          "base": 500,
+          "high": 1000
+        },
+        "pusher": {
+          "low": 250,
+          "base": 500,
+          "high": 1000
+        }
+      },
+      "basis": {
+        "fa": "پیتوت و سرعت‌سنج کم‌سرعت ۲۵۰، دورسنج/نمایشگر ساده ۱۰۰، صندلی و مهار ۱۵۰ دلار؛ این اعداد سهم بودجه‌اند.",
+        "en": "Low-speed pitot/airspeed instrument $250, simple cadence/RPM indication $100, seat/restraint $150; budget allocations."
+      },
+      "sources": [],
+      "status": "engineering_allowance"
+    },
+    {
+      "id": "misc",
+      "label": {
+        "fa": "بست‌ها و اقلام کوچک",
+        "en": "Fasteners and minor consumables"
+      },
+      "usd": {
+        "tractor": {
+          "low": 250,
+          "base": 500,
+          "high": 900
+        },
+        "pusher": {
+          "low": 250,
+          "base": 500,
+          "high": 900
+        }
+      },
+      "basis": {
+        "fa": "یک سهم بودجهٔ مشخص برای پیچ، واشر، بوش، محافظ و اقلام کوچک؛ ابزار و مصرفی قالب جداست.",
+        "en": "Explicit allowance for screws, washers, bushings, guards and small parts. Tooling consumables are separate."
+      },
+      "sources": [],
+      "status": "engineering_allowance"
+    }
+  ],
+  "totals": {
+    "tractor": {
+      "low": {
+        "materials_components_usd": 6600,
+        "tooling_setup_usd": 1000,
+        "ground_test_setup_usd": 1000,
+        "cash_before_contingency_usd": 8600,
+        "contingency_fraction": 0.1,
+        "contingency_usd": 860,
+        "cash_budget_usd": 9460,
+        "team_labour_hours": 650,
+        "assumed_labour_rate_usd_per_h": 20,
+        "imputed_team_labour_usd": 13000,
+        "cash_plus_imputed_labour_usd": 22460
+      },
+      "base": {
+        "materials_components_usd": 12184,
+        "tooling_setup_usd": 2200,
+        "ground_test_setup_usd": 2500,
+        "cash_before_contingency_usd": 16884,
+        "contingency_fraction": 0.25,
+        "contingency_usd": 4221,
+        "cash_budget_usd": 21105,
+        "team_labour_hours": 850,
+        "assumed_labour_rate_usd_per_h": 25,
+        "imputed_team_labour_usd": 21250,
+        "cash_plus_imputed_labour_usd": 42355
+      },
+      "high": {
+        "materials_components_usd": 22100,
+        "tooling_setup_usd": 4500,
+        "ground_test_setup_usd": 6000,
+        "cash_before_contingency_usd": 32600,
+        "contingency_fraction": 0.4,
+        "contingency_usd": 13040,
+        "cash_budget_usd": 45640,
+        "team_labour_hours": 1200,
+        "assumed_labour_rate_usd_per_h": 35,
+        "imputed_team_labour_usd": 42000,
+        "cash_plus_imputed_labour_usd": 87640
+      }
+    },
+    "pusher": {
+      "low": {
+        "materials_components_usd": 6900,
+        "tooling_setup_usd": 1200,
+        "ground_test_setup_usd": 1200,
+        "cash_before_contingency_usd": 9300,
+        "contingency_fraction": 0.1,
+        "contingency_usd": 930,
+        "cash_budget_usd": 10230,
+        "team_labour_hours": 690,
+        "assumed_labour_rate_usd_per_h": 20,
+        "imputed_team_labour_usd": 13800,
+        "cash_plus_imputed_labour_usd": 24030
+      },
+      "base": {
+        "materials_components_usd": 12730,
+        "tooling_setup_usd": 2500,
+        "ground_test_setup_usd": 3000,
+        "cash_before_contingency_usd": 18230,
+        "contingency_fraction": 0.25,
+        "contingency_usd": 4558,
+        "cash_budget_usd": 22788,
+        "team_labour_hours": 930,
+        "assumed_labour_rate_usd_per_h": 25,
+        "imputed_team_labour_usd": 23250,
+        "cash_plus_imputed_labour_usd": 46038
+      },
+      "high": {
+        "materials_components_usd": 23100,
+        "tooling_setup_usd": 5200,
+        "ground_test_setup_usd": 7000,
+        "cash_before_contingency_usd": 35300,
+        "contingency_fraction": 0.4,
+        "contingency_usd": 14120,
+        "cash_budget_usd": 49420,
+        "team_labour_hours": 1340,
+        "assumed_labour_rate_usd_per_h": 35,
+        "imputed_team_labour_usd": 46900,
+        "cash_plus_imputed_labour_usd": 96320
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "C1",
+      "title": "Rock West Composites, P/N 46707, CFRP tube 27 × 30 × 2000 mm",
+      "url": "https://www.rockwestcomposites.com/46707.html",
+      "accessed": "2026-10-14",
+      "observation": "USD 135.99 each, quantity 1–5. Dimensional price anchor only; supplier warns calculated engineering properties are not guaranteed.",
+      "unit_price": 135.99,
+      "currency": "USD",
+      "unit": "2 m tube"
+    },
+    {
+      "id": "C2",
+      "title": "VXB, 6006-2RS bearing, 30 × 55 × 13 mm",
+      "url": "https://vxb.com/products/6006-2rs-bearing-30x55x13-sealed",
+      "accessed": "2026-10-14",
+      "observation": "USD 19.99 each observed retail. Price proxy for a 30 mm bore bearing; not a final aircraft bearing selection and not a substantiated 55 g assembly mass.",
+      "unit_price": 19.99,
+      "currency": "USD",
+      "unit": "bearing"
+    },
+    {
+      "id": "C3",
+      "title": "Aircraft Spruce, Divinycell H45 foam",
+      "url": "https://www.aircraftspruce.com/catalog/cmpages/divinycellfoam.php",
+      "accessed": "2026-10-14",
+      "observation": "P/N 01-00158: 1/8 × 32 × 48 in sheet, USD 28.50. H45 is a costing proxy; the aircraft foam grade and thickness remain to be selected.",
+      "unit_price": 28.5,
+      "currency": "USD",
+      "unit": "sheet"
+    },
+    {
+      "id": "C4",
+      "title": "Aircraft Spruce, Aeropoxy PR2032/PH3660 gallon kit",
+      "url": "https://www.aircraftspruce.com/catalog/pnpages/01-42150.php",
+      "accessed": "2026-10-14",
+      "observation": "P/N 01-42150: USD 214.95/kit. Not evidence of laminate strength in this aircraft.",
+      "unit_price": 214.95,
+      "currency": "USD",
+      "unit": "gallon kit"
+    },
+    {
+      "id": "C5",
+      "title": "CST, IM unidirectional carbon fabric CF363-B",
+      "url": "https://www.cstsales.com/a-carbon-fiber-unidirectional-fabric.html",
+      "accessed": "2026-10-14",
+      "observation": "4.3 oz/yd², 12 in wide, 300 ft roll: USD 1,143.45 per roll. Procurement proxy; final stacking sequence and grade are unresolved.",
+      "unit_price": 1143.45,
+      "currency": "USD",
+      "unit": "300 ft × 12 in roll"
+    },
+    {
+      "id": "C6",
+      "title": "KMC S1 single-speed bicycle chain",
+      "url": "https://kmcchain.us/products/s1",
+      "accessed": "2026-10-14",
+      "observation": "Dark Blue product variant displayed USD 17.60. Bicycle-chain cost benchmark only; actual long-chain length, joints, mass, fatigue and working load require selection.",
+      "unit_price": 17.6,
+      "currency": "USD",
+      "unit": "retail chain pack"
+    },
+    {
+      "id": "C7",
+      "title": "Universal Cycles, Gates CDX CenterTrack belts",
+      "url": "https://www.universalcycles.com/shopping/product_details.php?id=47339",
+      "accessed": "2026-10-14",
+      "observation": "Examples: 1452 mm USD 127; 1573 mm USD 134; 1914 mm USD 158. These are retail price anchors, not matching lengths for either current 3.38 m / 3.13 m belt path.",
+      "currency": "USD",
+      "status": "observed_nonmatching_sizes"
+    },
+    {
+      "id": "C8",
+      "title": "MicronWings, 10 micron aluminised Mylar",
+      "url": "https://micronwings.com/product/mylar-10-micron-aluminised/",
+      "accessed": "2026-10-14",
+      "observation": "AUD 22.50 per linear metre, 0.30 m width: AUD 75/m²; 13.6 g/m². Narrow hobby stock, not an economical wing-covering quote. USD covering budget is an explicit sourcing allowance, not converted from this product.",
+      "unit_price": 22.5,
+      "currency": "AUD",
+      "unit": "linear m × 0.30 m width"
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "citation": "Piotrowski, I.; Królikowski, M.; Urbanowicz, K. (2024). Design of a Human Muscle-Powered Flying Machine. Applied Sciences, 14(19), 8694.",
+      "doi": "10.3390/app14198694",
+      "url": "https://doi.org/10.3390/app14198694",
+      "verified_from": "User attachment applsci-14-08694-v2.pdf, pp. 1, 15, 22",
+      "application": {
+        "fa": "الهام انتقال توان: دو تسمهٔ CDX و کرانک ۱۷۲٫۵ میلی‌متر؛ اعداد نسبت و دندانهٔ پروژه انتخاب خود پروژه‌اند. مقاله ملخ ۲٫۸ متر در ۱۸۵ دور با رانش ۲۵ نیوتن در ۹٫۵ متر بر ثانیه را با JavaProp طراحی می‌کند؛ آن مشخصات نباید به مدل ۲٫۷۲ متری ما نسبت داده شود.",
+        "en": "Transmission inspiration: two CDX belts and 172.5 mm cranks; project ratios and tooth counts are its own choices. The paper designs a 2.8 m / 185 rpm propeller for 25 N at 9.5 m/s with JavaProp; those results do not validate our 2.72 m propeller."
+      }
+    },
+    {
+      "id": "R2",
+      "citation": "Vanderhoydonck, B.; Santo, G.; Vierendeels, J.; Degroote, J. (2016). Optimization of a Human-Powered Aircraft Using Fluid–Structure Interaction Simulations. Aerospace, 3(3), 26.",
+      "doi": "10.3390/aerospace3030026",
+      "url": "https://doi.org/10.3390/aerospace3030026",
+      "verified_from": "User attachment aerospace-03-00026.pdf, p. 1",
+      "application": {
+        "fa": "اهمیت خمش بال و اندرکنش سیال–سازه و سنجش توان خلبان؛ نمایش جریان پتانسیل برنامه معادل CFD/FSI مقاله نیست.",
+        "en": "Motivates wing deformation/FSI and measured pilot performance; dashboard potential-flow visualization is not equivalent to the paper’s CFD/FSI."
+      }
+    },
+    {
+      "id": "R3",
+      "citation": "Chorley, A.; Bott, R. P.; Marwood, S.; Lamb, K. L. (2020). Physiological and anthropometric determinants of critical power, W′ and the reconstitution of W′ in trained and untrained male cyclists. European Journal of Applied Physiology, 120, 2349–2359.",
+      "doi": "10.1007/s00421-020-04459-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32776219/",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560916/",
+      "verified_from": "PubMed citation; existing dashboard research-mean profiles",
+      "application": {
+        "fa": "پروفایل‌های میانگین پژوهش برای نمایش مدل CP/W′؛ دادهٔ خلبان تیم اندازه‌گیری نشده است. میانگین گروه ضمانت عملکرد فرد نیست.",
+        "en": "Research means illustrate CP/W′; team pilot data are unmeasured and group means do not guarantee individual performance."
+      }
+    },
+    {
+      "id": "R4",
+      "citation": "Sullivan, R. B.; Zerweckh, S. H. (1988). Flight test results for the Daedalus and Light Eagle human powered aircraft. NASA-CR-183305, 7 June 1988.",
+      "url": "https://ntrs.nasa.gov/citations/19890001519",
+      "pdf": "https://ntrs.nasa.gov/api/citations/19890001519/downloads/19890001519.pdf",
+      "application": {
+        "fa": "مرجع آزمون پرواز و انعطاف سازه؛ مبنایی برای لزوم بررسی دینامیک و آزمون، نه انتقال مستقیم عدد توان به طرح حاضر.",
+        "en": "Flight-test/flexible-aircraft reference; supports dynamic verification and tests, not direct transfer of historical power to this design."
+      }
+    },
+    {
+      "id": "R5",
+      "citation": "UIUC Airfoil Coordinates Database. FX 76-MP-140 coordinate file. Michael Selig / University of Illinois.",
+      "url": "https://m-selig.ae.illinois.edu/ads/coord/fx76mp140.dat",
+      "database_url": "https://m-selig.ae.illinois.edu/ads/coord_database.html",
+      "application": {
+        "fa": "فقط منبع هندسهٔ مقطع؛ مختصات به‌تنهایی پولار معتبر، CLmax، CD0 یا رفتار واماندگی را ثابت نمی‌کنند.",
+        "en": "Section-geometry source only; coordinates alone do not validate polars, CLmax, CD0 or stall behavior."
+      }
+    }
+  ],
+  "narrative": {
+    "purpose": {
+      "fa": "برآورد مرتبهٔ بزرگی برای یک نمونهٔ آزمایشی ۲۴ متری در مرحلهٔ طراحی مفهومی است؛ قیمت ساخت یک هواپیمای آمادهٔ پرواز نیست.",
+      "en": "Order-of-magnitude estimate for one 24 m experimental prototype at conceptual design stage; not a price for a flight-ready aircraft."
+    },
+    "price_basis": {
+      "fa": "دلار آمریکا، مشاهدهٔ صفحات فروشنده در ۱۴ اکتبر ۲۰۲۶. قیمت‌های مشاهده‌شده فقط لنگر برآوردند؛ هیچ استعلام رسمی دریافت نشده و بیشتر ردیف‌ها سهم بودجهٔ مهندسی‌اند. سناریوهای کم/مبنا/زیاد بازهٔ اطمینان آماری نیستند.",
+      "en": "USD, supplier pages accessed 14 October 2026. Observed prices are estimating anchors; no formal quotations were obtained and most rows contain engineering allowances. Low/base/high are planning scenarios, not statistical confidence intervals."
+    },
+    "exclusions": {
+      "fa": "حمل بین‌المللی، گمرک، مالیات، نرخ تبدیل تومان، اجارهٔ محل، بیمه، تأییدیه، آزمون پرواز، حق استفاده از فرودگاه و بازطراحی اساسی مستثنا هستند. هزینهٔ آزمون جدول فقط تجهیزات و خدمات پایهٔ زمینی است. امکان تأمین محلی باید جداگانه بررسی شود.",
+      "en": "International freight, customs, taxes, currency conversion, facility rent, insurance, approvals, flight testing, airfield access and major redesign are excluded. The testing allowance covers basic ground-test equipment/services only. Local procurement feasibility must be checked separately."
+    },
+    "labour": {
+      "fa": "بودجهٔ نقدی، کار داوطلبانهٔ تیم را صفر فرض می‌کند ولی ارزش اقتصادی آن را پنهان نمی‌کند: در سناریوی مبنا ۸۵۰ ساعت برای ملخ جلو و ۹۳۰ ساعت برای ملخ عقب با نرخ فرضی ۲۵ دلار بر ساعت جداگانه آمده است. این نرخ، دستمزد اعلام‌شدهٔ بازار ایران نیست. هزینهٔ ماشین‌کاری/بالانس بیرونی داخل ردیف قطعه است و این ساعات فقط کار تیم‌اند.",
+      "en": "Cash budget assumes volunteer team labour; its economic value is shown separately: base 850 h tractor and 930 h pusher at an assumed $25/h. This is not an Iranian market labour quote. Outside machining/balancing services are in component rows; these hours are team work only."
+    },
+    "material_warning": {
+      "fa": "قیمت یک کالای هم‌اندازه، صلاحیت آن برای پرواز یا دستیابی به جرم فعلی مدل را ثابت نمی‌کند. لامینیت، اتصالات و یاتاقان واقعی ممکن است وزن و هزینه را زیاد کنند. بودجهٔ مواد خریداری‌شده با جرم نصب‌شده برابر نیست.",
+      "en": "A dimensionally similar retail item neither establishes flight suitability nor proves the current model mass. Actual laminate, joints and bearings may increase mass and cost. Purchased-stock quantity is not installed mass."
+    },
+    "why_pusher_costs_more": {
+      "fa": "در همین جانمایی، ملخ عقب شفت طولانی‌تر، سه ایستگاه یاتاقان اضافی، یک کوپلینگ اضافی و نیاز بیشتر به هم‌محوری و آزمون ارتعاش دارد. با این حال ملخ جلو نیز پایهٔ دماغه می‌خواهد. بنابراین اختلاف هزینه، نتیجهٔ این طرح و فرض‌های ساخت است و قانون عمومی برای همهٔ هواپیماها نیست.",
+      "en": "In this packaging, the pusher requires a longer shaft, three additional shaft-bearing stations, one extra coupling and more alignment/vibration work. The tractor also needs a forward support. The premium follows this design and fabrication assumptions; it is not a universal rule for all aircraft."
+    },
+    "visibility": {
+      "fa": "ملخ جلو، توپی، شفت و پایه‌های جلویی در میدان دید روبه‌جلوی خلبان قرار می‌گیرند و بخشی از دید را محدود می‌کنند. دیسک گردان نباید به‌صورت یک صفحهٔ مات کامل فرض شود. میزان دقیق محدودیت باید با پاکت موقعیت چشم، میدان دید روی باند و آزمون کابین تعیین شود. ملخ عقب این انسداد مستقیم جلویی را حذف می‌کند.",
+      "en": "The tractor propeller, hub, shaft and forward supports lie in the pilot’s forward view and obstruct part of it. The rotating disk should not be treated as a fully opaque plate. Exact obstruction requires an eye-position envelope, runway sightline assessment and cockpit mock-up. A pusher removes this direct forward obstruction."
+    },
+    "selection": {
+      "fa": "با اولویت دید رو‌به‌جلو و یکپارچگی کابین، آرایش ملخ عقب به‌عنوان مبنای ادامهٔ طراحی انتخاب می‌شود و افزایش هزینهٔ آن پذیرفته می‌شود. این انتخاب به معنای برتری اثبات‌شدهٔ راندمان یا تأیید پرواز نیست؛ CG، ارتعاش شفت، تداخل جریان، فاصلهٔ ملخ و آزمون توان باید بسته شوند.",
+      "en": "With forward visibility and cockpit integration as priorities, the pusher is selected as the baseline for further design and its cost premium is accepted. This does not establish superior efficiency or flight readiness; CG, shaft dynamics, flow interference, propeller clearance and power testing remain open."
+    },
+    "belt_procurement": {
+      "fa": "دو مسیر تسمهٔ فعلی حدود ۳٫۳۸۳ و ۳٫۱۳۳ مترند؛ تقسیم بر گام ۱۱ میلی‌متر عدد صحیح نمی‌دهد. قیمت CDX با طول کوتاه‌تر فقط معیار هزینه است. فاصلهٔ محورها، تعداد دندانه و نوع تسمه باید با کاتالوگ واقعی بازطراحی شوند.",
+      "en": "The two current belt paths are about 3.383 m and 3.133 m; dividing by the 11 mm pitch does not give integers. Shorter CDX retail belts are cost benchmarks only. Shaft spacing, tooth counts and belt type must be reconciled with a real catalogue."
+    }
+  },
+  "model_comparison": {
+    "tractor": {
+      "installed_torque_tube_m": 2.235,
+      "stock_2m_tubes": 2,
+      "shaft_bearing_stations": 3,
+      "couplings": 1
+    },
+    "pusher": {
+      "installed_torque_tube_m": 5.685,
+      "stock_2m_tubes": 3,
+      "shaft_bearing_stations": 6,
+      "couplings": 2
+    },
+    "belt_paths_m": [
+      3.38256281547134,
+      3.1329984469494825
+    ],
+    "belt_pitch_m": 0.011
+  },
+  "pusher_base_cash_premium_usd": 1683,
+  "pusher_base_material_premium_usd": 546
+}

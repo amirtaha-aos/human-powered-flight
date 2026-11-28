@@ -1,0 +1,82 @@
+[
+  {
+    "id": "base",
+    "pedal": 450,
+    "rpm": 181.6,
+    "thrust": 43.2,
+    "climbRate": 0.09563296868590368,
+    "secondsTo5m": 52.28322479899133,
+    "etaMarginal": 0.7719910372569225,
+    "assumption": "Level-flight drag held constant for small-angle steady climb; no acceleration transient or control dynamics."
+  },
+  {
+    "id": "rough",
+    "pedal": 450,
+    "rpm": 184.8,
+    "thrust": 42.31,
+    "climbRate": -0.032279375004014586,
+    "secondsTo5m": null,
+    "etaMarginal": 0.7373119799361589,
+    "assumption": "Level-flight drag held constant for small-angle steady climb; no acceleration transient or control dynamics."
+  },
+  {
+    "id": "light4_wire50",
+    "pedal": 450,
+    "rpm": 181.6,
+    "thrust": 43.2,
+    "climbRate": 0.1157723931126973,
+    "secondsTo5m": 43.18818904549038,
+    "etaMarginal": 0.7743360679041468,
+    "assumption": "Level-flight drag held constant for small-angle steady climb; no acceleration transient or control dynamics."
+  },
+  {
+    "id": "hot_high",
+    "pedal": 450,
+    "rpm": 198.4,
+    "thrust": 38.43,
+    "climbRate": 0.06179851250945801,
+    "secondsTo5m": 80.90809627876999,
+    "etaMarginal": 0.772526702616872,
+    "assumption": "Level-flight drag held constant for small-angle steady climb; no acceleration transient or control dynamics."
+  },
+  {
+    "id": "bank10",
+    "pedal": 450,
+    "rpm": 181.6,
+    "thrust": 43.2,
+    "climbRate": 0.09362769303907736,
+    "secondsTo5m": 53.403003296398126,
+    "etaMarginal": 0.7719599392886001,
+    "assumption": "Level-flight drag held constant for small-angle steady climb; no acceleration transient or control dynamics."
+  },
+  {
+    "id": "drag015",
+    "pedal": 450,
+    "rpm": 181.6,
+    "thrust": 43.2,
+    "climbRate": 0.08198523910229717,
+    "secondsTo5m": 60.986588009595785,
+    "etaMarginal": 0.7684433767556444,
+    "assumption": "Level-flight drag held constant for small-angle steady climb; no acceleration transient or control dynamics."
+  },
+  {
+    "id": "torsionG5",
+    "pedal": 450,
+    "rpm": 181.6,
+    "thrust": 43.2,
+    "climbRate": 0.08416706866680108,
+    "secondsTo5m": 59.40565685843118,
+    "etaMarginal": 0.7688265271099274,
+    "assumption": "Level-flight drag held constant for small-angle steady climb; no acceleration transient or control dynamics."
+  },
+  {
+    "id": "torsionG10",
+    "pedal": 450,
+    "rpm": 181.6,
+    "thrust": 43.2,
+    "climbRate": 0.09279958571405458,
+    "secondsTo5m": 53.87955087867106,
+    "etaMarginal": 0.771854202654626,
+    "assumption": "Level-flight drag held constant for small-angle steady climb; no acceleration transient or control dynamics."
+  }
+]

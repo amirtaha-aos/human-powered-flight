@@ -1,0 +1,78 @@
+[
+  {
+    "foil": "fx76mp140",
+    "re": 500000,
+    "angles": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0
+    ],
+    "sufficientOverlap": true,
+    "maxCLDifference": 0.010299999999999976,
+    "maxCDRelativeDifference": 0.009463722397476282
+  },
+  {
+    "foil": "clarky",
+    "re": 200000,
+    "angles": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0
+    ],
+    "sufficientOverlap": true,
+    "maxCLDifference": 0.0010000000000000009,
+    "maxCDRelativeDifference": 0.0019646365422398837
+  },
+  {
+    "foil": "dae11",
+    "re": 500000,
+    "angles": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0
+    ],
+    "sufficientOverlap": true,
+    "maxCLDifference": 0.0009000000000001229,
+    "maxCDRelativeDifference": 0.013684210526315743
+  },
+  {
+    "foil": "dae51",
+    "re": 200000,
+    "angles": [
+      0.0
+    ],
+    "sufficientOverlap": false,
+    "maxCLDifference": 0.0,
+    "maxCDRelativeDifference": 0.0
+  }
+]

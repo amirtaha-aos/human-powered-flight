@@ -1,0 +1,1322 @@
+{
+  "cases": {
+    "pusher": {
+      "geometry": {
+        "span": 24,
+        "area": 19.07043997853954,
+        "AR": 30.203812845859233
+      },
+      "mass": 107.74763936468354,
+      "pilot": {
+        "id": "trained",
+        "fa": "دوچرخه‌سوار تمرین‌کرده · میانگین پژوهش",
+        "en": "Trained cyclists · research mean",
+        "mass": 72.7,
+        "cp": 301,
+        "wPrime": 12700,
+        "n": 9
+      },
+      "wingMass": 11.999999999999709,
+      "sparMass": 6.470977149640444,
+      "wireMass": 0.8757143881364577,
+      "unknown": 4.6833791302809935,
+      "cg": 1.7562847061919533,
+      "cgBounds": [
+        1.6867388056726174,
+        2.023601761313152
+      ],
+      "stall": 7.766452547995857,
+      "point": {
+        "v": 9.319743057595028,
+        "q": 53.20028652899933,
+        "wingLift": 1069.1454912116674,
+        "tailLift": -12.141149044121919,
+        "cl": 1.053809536865732,
+        "tailCL": -0.11410792907575613,
+        "drag": 30.25084458887036,
+        "inducedWing": 13.969098008274212,
+        "inducedTail": 0.10766283048943275,
+        "profileDrag": 14.203740195293422,
+        "wireDrag": 1.9703435548132937,
+        "thrust": 30.250844588866983,
+        "power": 353.64761180358073,
+        "momentResidual": 7.105427357601002e-15,
+        "forceResidual": 0,
+        "valid": true,
+        "ReRoot": 630756.0909145654,
+        "ReTip": 0
+      },
+      "staticMargin": 0.2076018184533723,
+      "staticMarginBounds": [
+        -0.1200590421031832,
+        0.29284692038678484
+      ],
+      "tailVolume": 0.6363153224515552,
+      "prop": {
+        "rpm": 230,
+        "advanceRatio": 0.8938372497693441,
+        "tipSpeed": 34.05635596538829,
+        "shaftPower": 327.82569632968074,
+        "torque": 13.610890446107295,
+        "thrust": 30.250844588866983,
+        "idealDiskPower": 288.6664152895081
+      },
+      "stress": {
+        "combinedMPa": 288.9258051326581,
+        "bendingMPa": 274.7147457959077,
+        "deflection": 1.7747149574342673,
+        "wireUltimate": 5793.6306814367545,
+        "rootCompression": 3754.343996012536,
+        "sparMass": 6.470977149640444,
+        "wires": [
+          {
+            "y": 6,
+            "reaction": 907.2997990363629,
+            "tension": 3862.4204542911693,
+            "compression": 3754.343996012536,
+            "length": 6.172722251972788,
+            "verticalDisplacement": 0.20676409227314274
+          }
+        ],
+        "tensionOnlyValid": true,
+        "stressPass": false,
+        "deflectionPass": false
+      },
+      "run": {
+        "reached": true,
+        "time": 79.2750000000009,
+        "distance": 601.294036563417,
+        "speed": 9.319854628787532,
+        "reserve": 8815.524999998846,
+        "heat": 173.41612865925612,
+        "stop": "rotation-speed"
+      },
+      "reserveAfterMission": -31921.593039932617,
+      "gates": {
+        "power": false,
+        "rotation": true,
+        "energy": false,
+        "structureScreen": false,
+        "massClosed": false,
+        "stabilityValidated": false,
+        "propellerValidated": false,
+        "flightReady": false
+      },
+      "extra": {
+        "shaft": {
+          "od": 0.03,
+          "id": 0.027,
+          "torque": 13.467018617437068,
+          "tauMPa": 7.386617838262863,
+          "twistDegPerM": 5.642960360113463,
+          "assumedG": 5000000000,
+          "area": 0.0001343030859409637
+        },
+        "crankTorque": 33.42253804929802,
+        "meanTangentialPedalForce": 193.7538437640465,
+        "gear": {
+          "frontLoad": 426.37181112841245,
+          "rearEach": 315.3162655195665,
+          "staticTipAngle": 17.56630833900772
+        },
+        "gust": [
+          {
+            "u": 1,
+            "n": 1.606915625021948
+          },
+          {
+            "u": 2,
+            "n": 2.213831250043896
+          }
+        ],
+        "bank30Load": 1.1547005383792515,
+        "wireRequiredUltimateStressMPa": 1180.2687505913925,
+        "lateralEIRequired": 82165.22873492278
+      }
+    },
+    "tractor": {
+      "geometry": {
+        "span": 24,
+        "area": 19.07043997853954,
+        "AR": 30.203812845859233
+      },
+      "mass": 107.59980966739671,
+      "pilot": {
+        "id": "trained",
+        "fa": "دوچرخه‌سوار تمرین‌کرده · میانگین پژوهش",
+        "en": "Trained cyclists · research mean",
+        "mass": 72.7,
+        "cp": 301,
+        "wPrime": 12700,
+        "n": 9
+      },
+      "wingMass": 11.999999999999709,
+      "sparMass": 6.470977149640444,
+      "wireMass": 0.8757143881364577,
+      "unknown": 4.6833791302809935,
+      "cg": 1.5947801957685055,
+      "cgBounds": [
+        1.52513874722308,
+        1.8624645136149849
+      ],
+      "stall": 7.891648419578257,
+      "point": {
+        "v": 9.469978103493908,
+        "q": 54.92929723440062,
+        "wingLift": 1103.9331348728517,
+        "tailLift": -48.379002035689844,
+        "cl": 1.053848091711336,
+        "tailCL": -0.44037521387941114,
+        "drag": 32.779546753119845,
+        "inducedWing": 14.42414944996068,
+        "inducedTail": 1.6556554076071661,
+        "profileDrag": 14.665362123607931,
+        "wireDrag": 2.034379771944072,
+        "thrust": 32.77954675311386,
+        "power": 388.520917985943,
+        "momentResidual": 0,
+        "forceResidual": 0,
+        "valid": true,
+        "ReRoot": 640923.9324187711,
+        "ReTip": 0
+      },
+      "staticMargin": 0.4055641476624808,
+      "staticMarginBounds": [
+        0.07745311896921094,
+        0.4909263665095103
+      ],
+      "tailVolume": 0.6363153224515552,
+      "prop": {
+        "rpm": 230,
+        "advanceRatio": 0.9082459817928938,
+        "tipSpeed": 34.09777494591549,
+        "shaftPower": 360.9553372029249,
+        "torque": 14.986389430760193,
+        "thrust": 32.77954675311386,
+        "idealDiskPower": 318.1969244851432
+      },
+      "stress": {
+        "combinedMPa": 298.32681559951686,
+        "bendingMPa": 283.6533596363778,
+        "deflection": 1.8324602802615941,
+        "wireUltimate": 5982.142685936632,
+        "rootCompression": 3876.502095343592,
+        "sparMass": 6.470977149640444,
+        "wires": [
+          {
+            "y": 6,
+            "reaction": 936.8213397080348,
+            "tension": 3988.095123957755,
+            "compression": 3876.502095343592,
+            "length": 6.172722251972788,
+            "verticalDisplacement": 0.21349174124426115
+          }
+        ],
+        "tensionOnlyValid": true,
+        "stressPass": false,
+        "deflectionPass": false
+      },
+      "run": {
+        "reached": true,
+        "time": 132.32500000001295,
+        "distance": 1101.7554999107404,
+        "speed": 9.46999208600593,
+        "reserve": 6216.074999998074,
+        "heat": 173.11839711107933,
+        "stop": "rotation-speed"
+      },
+      "reserveAfterMission": -57234.034818804976,
+      "gates": {
+        "power": false,
+        "rotation": true,
+        "energy": false,
+        "structureScreen": false,
+        "massClosed": false,
+        "stabilityValidated": false,
+        "propellerValidated": false,
+        "flightReady": false
+      },
+      "extra": {
+        "shaft": {
+          "od": 0.03,
+          "id": 0.027,
+          "torque": 13.467018617437068,
+          "tauMPa": 7.386617838262863,
+          "twistDegPerM": 5.642960360113463,
+          "assumedG": 5000000000,
+          "area": 0.0001343030859409637
+        },
+        "crankTorque": 33.42253804929802,
+        "meanTangentialPedalForce": 193.7538437640465,
+        "gear": {
+          "frontLoad": 580.765696028593,
+          "rearEach": 237.39421840428446,
+          "staticTipAngle": 13.469561494663584
+        },
+        "gust": [
+          {
+            "u": 1,
+            "n": 1.61754642953566
+          },
+          {
+            "u": 2,
+            "n": 2.23509285907132
+          }
+        ],
+        "bank30Load": 1.1547005383792515,
+        "wireRequiredUltimateStressMPa": 1218.6721007972385,
+        "lateralEIRequired": 84838.7046295185
+      }
+    },
+    "pusher-refined": {
+      "geometry": {
+        "span": 32,
+        "area": 28,
+        "AR": 36.57142857142857
+      },
+      "mass": 117.62600903246309,
+      "pilot": {
+        "id": "trained",
+        "fa": "دوچرخه‌سوار تمرین‌کرده · میانگین پژوهش",
+        "en": "Trained cyclists · research mean",
+        "mass": 72.7,
+        "cp": 301,
+        "wPrime": 12700,
+        "n": 9
+      },
+      "wingMass": 20.767951278095005,
+      "sparMass": 12.650013779837279,
+      "wireMass": 1.986132777820723,
+      "unknown": 4.6833791302809935,
+      "cg": 1.7535231076371725,
+      "cgBounds": [
+        1.6898177530979268,
+        1.9983905641473987
+      ],
+      "stall": 6.705449685216619,
+      "point": {
+        "v": 8.046539622259942,
+        "q": 39.657414934216995,
+        "wingLift": 1171.7941228911097,
+        "tailLift": -17.882974282646714,
+        "cl": 1.0552828562495462,
+        "tailCL": -0.22546822974102912,
+        "drag": 32.01923744520661,
+        "inducedWing": 12.662208911155464,
+        "inducedTail": 0.3133396011855431,
+        "profileDrag": 15.545706654213062,
+        "wireDrag": 3.4979822786525463,
+        "thrust": 32.019237445206535,
+        "power": 323.92174146548314,
+        "momentResidual": 2.842170943040401e-14,
+        "forceResidual": 0,
+        "valid": true,
+        "ReRoot": 599687.8499437503,
+        "ReTip": 0
+      },
+      "staticMargin": 0.0842584147671406,
+      "staticMarginBounds": [
+        -0.18830677368957363,
+        0.15516968330872458
+      ],
+      "tailVolume": 0.3935650103730971,
+      "prop": {
+        "rpm": 230,
+        "advanceRatio": 0.7717269458689202,
+        "tipSpeed": 33.730173003918125,
+        "shaftPower": 299.586119508488,
+        "torque": 12.438420469955261,
+        "thrust": 32.019237445206535,
+        "idealDiskPower": 266.3029716240462
+      },
+      "stress": {
+        "combinedMPa": 145.9665897849098,
+        "bendingMPa": 128.78353691741478,
+        "deflection": 0.6968298057447542,
+        "wireUltimate": 8309.1986797324,
+        "rootCompression": 5486.397957996959,
+        "sparMass": 12.650013779837279,
+        "wires": [
+          {
+            "y": 10.4,
+            "reaction": 764.9304845284221,
+            "tension": 5539.465786488267,
+            "compression": 5486.397957996959,
+            "length": 10.500595221224366,
+            "verticalDisplacement": 0.4378262004939019
+          }
+        ],
+        "tensionOnlyValid": true,
+        "stressPass": true,
+        "deflectionPass": true
+      },
+      "run": {
+        "reached": true,
+        "time": 46.749999999998415,
+        "distance": 281.2617153665174,
+        "speed": 8.04674024891197,
+        "reserve": 10409.24999999932,
+        "heat": 193.94435340191674,
+        "stop": "rotation-speed"
+      },
+      "reserveAfterMission": -11647.93246556339,
+      "gates": {
+        "power": false,
+        "rotation": true,
+        "energy": false,
+        "structureScreen": true,
+        "massClosed": false,
+        "stabilityValidated": false,
+        "propellerValidated": false,
+        "flightReady": false
+      },
+      "extra": {
+        "shaft": {
+          "od": 0.03,
+          "id": 0.027,
+          "torque": 13.467018617437068,
+          "tauMPa": 7.386617838262863,
+          "twistDegPerM": 5.642960360113463,
+          "assumedG": 5000000000,
+          "area": 0.0001343030859409637
+        },
+        "crankTorque": 33.42253804929802,
+        "meanTangentialPedalForce": 193.7538437640465,
+        "gear": {
+          "frontLoad": 468.3587851759342,
+          "rearEach": 342.77618171626443,
+          "staticTipAngle": 16.433438428715025
+        },
+        "gust": [
+          {
+            "u": 1,
+            "n": 1.7124542453864353
+          },
+          {
+            "u": 2,
+            "n": 2.4249084907728706
+          }
+        ],
+        "bank30Load": 1.1547005383792515,
+        "wireRequiredUltimateStressMPa": 863.6408444160404,
+        "lateralEIRequired": 213461.12065426822
+      }
+    },
+    "tractor-refined": {
+      "geometry": {
+        "span": 32,
+        "area": 28,
+        "AR": 36.57142857142857
+      },
+      "mass": 117.47817933517626,
+      "pilot": {
+        "id": "trained",
+        "fa": "دوچرخه‌سوار تمرین‌کرده · میانگین پژوهش",
+        "en": "Trained cyclists · research mean",
+        "mass": 72.7,
+        "cp": 301,
+        "wPrime": 12700,
+        "n": 9
+      },
+      "wingMass": 20.767951278095005,
+      "sparMass": 12.650013779837279,
+      "wireMass": 1.986132777820723,
+      "unknown": 4.6833791302809935,
+      "cg": 1.605595527157008,
+      "cgBounds": [
+        1.541810008426162,
+        1.8507711147786978
+      ],
+      "stall": 6.804735230423548,
+      "point": {
+        "v": 8.165682276508257,
+        "q": 40.84049981253966,
+        "wingLift": 1206.8180908500397,
+        "tailLift": -54.35715157196045,
+        "cl": 1.0553408087467506,
+        "tailCL": -0.665480978703285,
+        "drag": 35.46434060604132,
+        "inducedWing": 13.041388128237235,
+        "inducedTail": 2.811140271111199,
+        "profileDrag": 16.00947592651555,
+        "wireDrag": 3.602336280177336,
+        "thrust": 35.46434060604089,
+        "power": 363.023913751249,
+        "momentResidual": 0,
+        "forceResidual": 0,
+        "valid": true,
+        "ReRoot": 608567.2447540496,
+        "ReTip": 0
+      },
+      "staticMargin": 0.24891855142289893,
+      "staticMarginBounds": [
+        -0.0239896218291916,
+        0.31991905178116625
+      ],
+      "tailVolume": 0.3935650103730971,
+      "prop": {
+        "rpm": 230,
+        "advanceRatio": 0.7831536710206127,
+        "tipSpeed": 33.758793491807864,
+        "shaftPower": 336.7331831799656,
+        "torque": 13.980717549433093,
+        "thrust": 35.46434060604089,
+        "idealDiskPower": 300.0332311277932
+      },
+      "stress": {
+        "combinedMPa": 150.32941177200723,
+        "bendingMPa": 132.632771507792,
+        "deflection": 0.7176574787228516,
+        "wireUltimate": 8557.553832432182,
+        "rootCompression": 5650.381905805748,
+        "sparMass": 12.650013779837279,
+        "wires": [
+          {
+            "y": 10.4,
+            "reaction": 787.7936310979168,
+            "tension": 5705.035888288121,
+            "compression": 5650.381905805748,
+            "length": 10.500595221224366,
+            "verticalDisplacement": 0.45091246754211384
+          }
+        ],
+        "tensionOnlyValid": true,
+        "stressPass": true,
+        "deflectionPass": true
+      },
+      "run": {
+        "reached": true,
+        "time": 51.47499999999815,
+        "distance": 319.82919481633667,
+        "speed": 8.165934328698539,
+        "reserve": 10177.724999999251,
+        "heat": 193.63173554746922,
+        "stop": "rotation-speed"
+      },
+      "reserveAfterMission": -37408.06573963021,
+      "gates": {
+        "power": false,
+        "rotation": true,
+        "energy": false,
+        "structureScreen": true,
+        "massClosed": false,
+        "stabilityValidated": false,
+        "propellerValidated": false,
+        "flightReady": false
+      },
+      "extra": {
+        "shaft": {
+          "od": 0.03,
+          "id": 0.027,
+          "torque": 13.467018617437068,
+          "tauMPa": 7.386617838262863,
+          "twistDegPerM": 5.642960360113463,
+          "assumedG": 5000000000,
+          "area": 0.0001343030859409637
+        },
+        "crankTorque": 33.42253804929802,
+        "meanTangentialPedalForce": 193.7538437640465,
+        "gear": {
+          "frontLoad": 622.7526700761148,
+          "rearEach": 264.8541346009822,
+          "staticTipAngle": 12.890971052520259
+        },
+        "gust": [
+          {
+            "u": 1,
+            "n": 1.723913135358882
+          },
+          {
+            "u": 2,
+            "n": 2.447826270717764
+          }
+        ],
+        "bank30Load": 1.1547005383792515,
+        "wireRequiredUltimateStressMPa": 889.4543629104161,
+        "lateralEIRequired": 219841.29896735487
+      }
+    }
+  },
+  "ref": {
+    "requiredCP": 359.913046072759,
+    "targetCD0": 0.00919858384132385,
+    "sensitivity": [
+      {
+        "id": "nominal",
+        "power": 323.92174146548314,
+        "mass": 117.62600903246309,
+        "staticMargin": 0.0842584147671406,
+        "stress": 145.9665897849098,
+        "deflection": 0.6968298057447542,
+        "screen": true
+      },
+      {
+        "id": "drag20",
+        "power": 354.88329677286856,
+        "mass": 117.62600903246309,
+        "staticMargin": 0.0842584147671406,
+        "stress": 146.02540436005754,
+        "deflection": 0.6971105806058762,
+        "screen": true
+      },
+      {
+        "id": "prop75",
+        "power": 371.4302635473814,
+        "mass": 117.62600903246309,
+        "staticMargin": 0.0842584147671406,
+        "stress": 145.9665897849098,
+        "deflection": 0.6968298057447542,
+        "screen": true
+      },
+      {
+        "id": "density",
+        "power": 347.5784661925445,
+        "mass": 117.62600903246309,
+        "staticMargin": 0.0842584147671406,
+        "stress": 145.96658978490984,
+        "deflection": 0.6968298057447551,
+        "screen": true
+      },
+      {
+        "id": "heavy",
+        "power": 347.66944040143244,
+        "mass": 122.62600903246309,
+        "staticMargin": 0.102572917753978,
+        "stress": 152.7059871488192,
+        "deflection": 0.7290030103311564,
+        "screen": true
+      },
+      {
+        "id": "forward",
+        "power": 337.91345331314915,
+        "mass": 117.62600903246309,
+        "staticMargin": 0.15516968330872458,
+        "stress": 147.91972065015926,
+        "deflection": 0.7061538558813738,
+        "screen": true
+      },
+      {
+        "id": "aft",
+        "power": 321.4194358927216,
+        "mass": 117.62600903246309,
+        "staticMargin": -0.18830677368957363,
+        "stress": 138.7776025651997,
+        "deflection": 0.6625103044452194,
+        "screen": true
+      }
+    ],
+    "trials": [
+      {
+        "design": "baseline",
+        "constant": {
+          "policy": "constant350",
+          "excessEnergy": 4383.8666666664485,
+          "liftoff": {
+            "time": 79.93333333334301,
+            "distance": 607.3277500385921,
+            "remaining": 8783.266666662596
+          },
+          "reached5": null,
+          "maxHeight": 0.13099036433637445,
+          "exhaustion": null,
+          "remaining": 8316.133333328777,
+          "stop": "ground-contact",
+          "time": 89.4583333333506,
+          "distance": 695.6193183862736,
+          "finiteReserve": true,
+          "physicalValidation": false
+        },
+        "staged": {
+          "policy": "staged",
+          "excessEnergy": 12700.000000001373,
+          "liftoff": {
+            "time": 30.699999999998898,
+            "distance": 201.14372750974414,
+            "remaining": 8125.699999999553
+          },
+          "reached5": null,
+          "maxHeight": 3.3903070187685898,
+          "exhaustion": 102.85000000002792,
+          "remaining": 0,
+          "stop": "ground-contact",
+          "time": 186.60833333332795,
+          "distance": 1653.7478195557048,
+          "finiteReserve": true,
+          "physicalValidation": false
+        }
+      },
+      {
+        "design": "refined",
+        "constant": {
+          "policy": "constant350",
+          "excessEnergy": 12700,
+          "liftoff": {
+            "time": 47.38333333333129,
+            "distance": 286.28697404050763,
+            "remaining": 10378.216666664253
+          },
+          "reached5": null,
+          "maxHeight": 3.914323828778298,
+          "exhaustion": 259.1999999999286,
+          "remaining": 0,
+          "stop": "ground-contact",
+          "time": 502.2666666663742,
+          "distance": 3946.0365329849005,
+          "finiteReserve": true,
+          "physicalValidation": false
+        },
+        "staged": {
+          "policy": "staged",
+          "excessEnergy": 12699.999999997175,
+          "liftoff": {
+            "time": 24.649999999999242,
+            "distance": 135.68156679299992,
+            "remaining": 9027.149999999641
+          },
+          "reached5": null,
+          "maxHeight": 4.662575855401564,
+          "exhaustion": 133.51666666670957,
+          "remaining": 0,
+          "stop": "ground-contact",
+          "time": 422.6749999997799,
+          "distance": 3338.0486475235793,
+          "finiteReserve": true,
+          "physicalValidation": false
+        }
+      }
+    ]
+  },
+  "sizing": {
+    "candidate": {
+      "geometry": {
+        "span": 30,
+        "area": 22,
+        "AR": 40.90909090909091
+      },
+      "mass": 113.36243850819218,
+      "pilot": {
+        "id": "trained",
+        "fa": "دوچرخه‌سوار تمرین‌کرده · میانگین پژوهش",
+        "en": "Trained cyclists · research mean",
+        "mass": 72.7,
+        "cp": 301,
+        "wPrime": 12700,
+        "n": 9
+      },
+      "wingMass": 16.19139448295769,
+      "sparMass": 9.856055800254207,
+      "wireMass": 2.2991190486871393,
+      "unknown": 4.6833791302809935,
+      "cg": 1.7533051259009342,
+      "cgBounds": [
+        1.6872038078006883,
+        2.007382067348755
+      ],
+      "stall": 7.408296643428355,
+      "point": {
+        "v": 8.889955972114025,
+        "q": 48.40668177650207,
+        "wingLift": 1121.5642480030647,
+        "tailLift": -9.478726237699142,
+        "cl": 1.0531643818601006,
+        "tailCL": -0.09790720918925262,
+        "drag": 31.13018556600138,
+        "inducedWing": 10.812638729647203,
+        "inducedTail": 0.07211985268263335,
+        "profileDrag": 14.909257987162638,
+        "wireDrag": 5.336168996508905,
+        "thrust": 31.130185566000783,
+        "power": 347.3022999821751,
+        "momentResidual": -7.105427357601002e-15,
+        "forceResidual": 0,
+        "valid": true,
+        "ReRoot": 551529.2666861718,
+        "ReTip": 330917.560011703
+      },
+      "staticMargin": 0.18227602996895065,
+      "staticMarginBounds": [
+        -0.15712173968305465,
+        0.2705746367076836
+      ],
+      "tailVolume": 0.601113172541744,
+      "prop": {
+        "rpm": 230,
+        "advanceRatio": 0.8526172607526238,
+        "tipSpeed": 33.94125937804568,
+        "shaftPower": 321.7976500993454,
+        "torque": 13.360613918782686,
+        "thrust": 31.130185566000783,
+        "idealDiskPower": 284.2022861975313
+      },
+      "stress": {
+        "combinedMPa": 165.12211421504713,
+        "bendingMPa": 152.49765171912188,
+        "deflection": 1.3450316903012909,
+        "wireUltimate": 4959.3100290698385,
+        "rootCompression": 4923.018002746952,
+        "sparMass": 9.856055800254207,
+        "wires": [
+          {
+            "y": 5,
+            "reaction": 478.79846137852115,
+            "tension": 1719.0536089593654,
+            "compression": 1651.0291771673144,
+            "length": 5.206006146750117,
+            "verticalDisplacement": 0.04545674984758111
+          },
+          {
+            "y": 10,
+            "reaction": 474.4383797090475,
+            "tension": 3306.206686046559,
+            "compression": 3271.988825579638,
+            "length": 10.104578170314682,
+            "verticalDisplacement": 0.32935630579159025
+          }
+        ],
+        "tensionOnlyValid": true,
+        "stressPass": true,
+        "deflectionPass": false
+      },
+      "run": {
+        "reached": false,
+        "time": 149.3000000000168,
+        "distance": 1190.0465445924785,
+        "speed": 8.877885979942096,
+        "reserve": 5384.299999997827,
+        "heat": 184.96918396099426,
+        "stop": "runway"
+      },
+      "reserveAfterMission": -31555.87645233588,
+      "gates": {
+        "power": false,
+        "rotation": false,
+        "energy": false,
+        "structureScreen": false,
+        "massClosed": false,
+        "stabilityValidated": false,
+        "propellerValidated": false,
+        "flightReady": false
+      },
+      "extra": {
+        "shaft": {
+          "od": 0.03,
+          "id": 0.027,
+          "torque": 13.467018617437068,
+          "tauMPa": 7.386617838262863,
+          "twistDegPerM": 5.642960360113463,
+          "assumedG": 5000000000,
+          "area": 0.0001343030859409637
+        },
+        "crankTorque": 33.42253804929802,
+        "meanTangentialPedalForce": 193.7538437640465,
+        "gear": {
+          "frontLoad": 451.60263830215814,
+          "rearEach": 330.2414417316037,
+          "staticTipAngle": 16.92252311252289
+        },
+        "gust": [
+          {
+            "u": 1,
+            "n": 1.6452686724155832
+          },
+          {
+            "u": 2,
+            "n": 2.2905373448311663
+          }
+        ],
+        "bank30Load": 1.1547005383792515,
+        "wireRequiredUltimateStressMPa": 701.5988492903787,
+        "lateralEIRequired": 168347.0287566649
+      }
+    },
+    "structural": {
+      "geometry": {
+        "span": 30,
+        "area": 22,
+        "AR": 40.90909090909091
+      },
+      "mass": 129.1061477727477,
+      "pilot": {
+        "id": "trained",
+        "fa": "دوچرخه‌سوار تمرین‌کرده · میانگین پژوهش",
+        "en": "Trained cyclists · research mean",
+        "mass": 72.7,
+        "cp": 301,
+        "wPrime": 12700,
+        "n": 9
+      },
+      "wingMass": 30.61356670964542,
+      "sparMass": 24.278228026941935,
+      "wireMass": 3.620656086554914,
+      "unknown": 4.6833791302809935,
+      "cg": 1.7470563479115426,
+      "cgBounds": [
+        1.6890156834062438,
+        1.9701501521037854
+      ],
+      "stall": 7.909509619296738,
+      "point": {
+        "v": 9.491411543156085,
+        "q": 55.1782220124534,
+        "wingLift": 1278.4999778709123,
+        "tailLift": -11.96866822025733,
+        "cl": 1.053198766438194,
+        "tailCL": -0.10845463829512367,
+        "drag": 37.53195923329708,
+        "inducedWing": 12.326007838759512,
+        "inducedTail": 0.1008751370629862,
+        "profileDrag": 16.99489237983565,
+        "wireDrag": 8.110183877638931,
+        "thrust": 37.531959233296675,
+        "power": 444.5915190992764,
+        "momentResidual": 0,
+        "forceResidual": 0,
+        "valid": true,
+        "ReRoot": 588843.3266299643,
+        "ReTip": 353305.9959779786
+      },
+      "staticMargin": 0.19062319166164446,
+      "staticMarginBounds": [
+        -0.10738708481036825,
+        0.2681543204998916
+      ],
+      "tailVolume": 0.601113172541744,
+      "prop": {
+        "rpm": 230,
+        "advanceRatio": 0.9103016185891385,
+        "tipSpeed": 34.10373387274778,
+        "shaftPower": 414.22240826059164,
+        "torque": 17.197967951504946,
+        "thrust": 37.531959233296675,
+        "idealDiskPower": 366.36787664449287
+      },
+      "stress": {
+        "combinedMPa": 78.71001213931855,
+        "bendingMPa": 73.05444297727003,
+        "deflection": 0.7417296410520211,
+        "wireUltimate": 5503.912563008744,
+        "rootCompression": 5611.875038613824,
+        "sparMass": 24.278228026941935,
+        "wires": [
+          {
+            "y": 5,
+            "reaction": 574.3668843148323,
+            "tension": 2062.1776070570554,
+            "compression": 1980.5754631545944,
+            "length": 5.206006146750117,
+            "verticalDisplacement": 0.030673091731640192
+          },
+          {
+            "y": 10,
+            "reaction": 526.5384384415881,
+            "tension": 3669.275042005829,
+            "compression": 3631.299575459229,
+            "length": 10.104578170314682,
+            "verticalDisplacement": 0.2056074167417035
+          }
+        ],
+        "tensionOnlyValid": true,
+        "stressPass": true,
+        "deflectionPass": true
+      },
+      "run": {
+        "reached": false,
+        "time": 162.57500000001983,
+        "distance": 1190.1442647505712,
+        "speed": 8.099423672841075,
+        "reserve": 4733.824999997634,
+        "heat": 218.98208490396118,
+        "stop": "runway"
+      },
+      "reserveAfterMission": -96390.28545176095,
+      "gates": {
+        "power": false,
+        "rotation": false,
+        "energy": false,
+        "structureScreen": true,
+        "massClosed": false,
+        "stabilityValidated": false,
+        "propellerValidated": false,
+        "flightReady": false
+      },
+      "extra": {
+        "shaft": {
+          "od": 0.03,
+          "id": 0.027,
+          "torque": 13.467018617437068,
+          "tauMPa": 7.386617838262863,
+          "twistDegPerM": 5.642960360113463,
+          "assumedG": 5000000000,
+          "area": 0.0001343030859409637
+        },
+        "crankTorque": 33.42253804929802,
+        "meanTangentialPedalForce": 193.7538437640465,
+        "gear": {
+          "frontLoad": 521.5157426159498,
+          "rearEach": 372.5077835173526,
+          "staticTipAngle": 15.393153616700804
+        },
+        "gust": [
+          {
+            "u": 1,
+            "n": 1.604914551248962
+          },
+          {
+            "u": 2,
+            "n": 2.209829102497924
+          }
+        ],
+        "bank30Load": 1.1547005383792515,
+        "wireRequiredUltimateStressMPa": 437.98744537421226,
+        "lateralEIRequired": 191903.11471076938
+      }
+    },
+    "targetCD0": 0.007450784742832185,
+    "requiredMass": 95.60132574275693
+  },
+  "endurance": {
+    "revision": "P",
+    "studyDate": "2026-10-17",
+    "layout": "pusher",
+    "span": 32,
+    "area": 28,
+    "propDiameter": 2.72,
+    "speed": 8,
+    "altitude": 0,
+    "temperature": 15,
+    "pilotMass": 72.7,
+    "cp": 301,
+    "wPrime": 12700,
+    "groundSeconds": 12.3,
+    "groundPower": 301,
+    "climbHeight": 5,
+    "climbPower": 450,
+    "reserveFraction": 0.2,
+    "installationFactor": 0.95,
+    "mechanicalEfficiency": 0.95,
+    "extraCdA": 0.1,
+    "validation": "Numerical design study; no physical flight validation. Fairing drag factor and net mass reduction are targets; CG and mass allocation remain open.",
+    "pilotSource": "https://doi.org/10.1007/s00421-020-04459-6",
+    "cases": [
+      {
+        "id": "base",
+        "mass": 117.62600903246309,
+        "power": 307.05540166204986,
+        "drag": 29.406006407351466,
+        "climbRate": 0.09563296868590368,
+        "climbSeconds": 52.28322479899133,
+        "shearGPa": null,
+        "wireDragFactor": 1,
+        "massReduction": 0,
+        "results": [
+          {
+            "caseId": "base",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 7790.200495049708,
+            "afterGround": 12700,
+            "afterClimb": 4909.799504950292,
+            "power": 307.05540166204986,
+            "climbSeconds": 52.28322479899133,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 443.78322479899134,
+            "cruiseSeconds": 391.5,
+            "remaining": 2539.109754257994,
+            "targetMet": false,
+            "targetReserve": null
+          },
+          {
+            "caseId": "base",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0.05,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 7790.200495049708,
+            "afterGround": 12700,
+            "afterClimb": 4909.799504950292,
+            "power": 307.05540166204986,
+            "climbSeconds": 52.28322479899133,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 389.53322479899134,
+            "cruiseSeconds": 337.25,
+            "remaining": 2538.816799731595,
+            "targetMet": false,
+            "targetReserve": null
+          },
+          {
+            "caseId": "base",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0.1,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 7790.200495049708,
+            "afterGround": 12700,
+            "afterClimb": 4909.799504950292,
+            "power": 307.05540166204986,
+            "climbSeconds": 52.28322479899133,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 354.03322479899134,
+            "cruiseSeconds": 301.75,
+            "remaining": 2538.9884334472513,
+            "targetMet": false,
+            "targetReserve": null
+          }
+        ]
+      },
+      {
+        "id": "torsionG10",
+        "mass": 117.62600903246309,
+        "power": 311.2659279778394,
+        "drag": 29.814690432288224,
+        "climbRate": 0.09279958571405458,
+        "climbSeconds": 53.87955087867106,
+        "shearGPa": 10,
+        "wireDragFactor": 1,
+        "massReduction": 0,
+        "twistTip": -3.5648117294390063,
+        "results": [
+          {
+            "caseId": "torsionG10",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 8028.053080921988,
+            "afterGround": 12700,
+            "afterClimb": 4671.946919078012,
+            "power": 311.2659279778394,
+            "climbSeconds": 53.87955087867106,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 261.62955087867107,
+            "cruiseSeconds": 207.75,
+            "remaining": 2539.200381681861,
+            "targetMet": false,
+            "targetReserve": null
+          },
+          {
+            "caseId": "torsionG10",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0.05,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 8028.053080921988,
+            "afterGround": 12700,
+            "afterClimb": 4671.946919078012,
+            "power": 311.2659279778394,
+            "climbSeconds": 53.87955087867106,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 248.62955087867107,
+            "cruiseSeconds": 194.75,
+            "remaining": 2539.497349784486,
+            "targetMet": false,
+            "targetReserve": null
+          },
+          {
+            "caseId": "torsionG10",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0.1,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 8028.053080921988,
+            "afterGround": 12700,
+            "afterClimb": 4671.946919078012,
+            "power": 311.2659279778394,
+            "climbSeconds": 53.87955087867106,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 237.87955087867107,
+            "cruiseSeconds": 184,
+            "remaining": 2539.6657198815615,
+            "targetMet": false,
+            "targetReserve": null
+          }
+        ]
+      },
+      {
+        "id": "torsionG5",
+        "mass": 117.62600903246309,
+        "power": 323.67590027700834,
+        "drag": 31.059835139960526,
+        "climbRate": 0.08416706866680108,
+        "climbSeconds": 59.40565685843118,
+        "shearGPa": 5,
+        "wireDragFactor": 1,
+        "massReduction": 0,
+        "twistTip": -7.326135274376128,
+        "results": [
+          {
+            "caseId": "torsionG5",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 8851.442871906245,
+            "afterGround": 12700,
+            "afterClimb": 3848.5571280937547,
+            "power": 323.67590027700834,
+            "climbSeconds": 59.40565685843118,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 117.15565685843117,
+            "cruiseSeconds": 57.75,
+            "remaining": 2539.0238870965068,
+            "targetMet": false,
+            "targetReserve": null
+          },
+          {
+            "caseId": "torsionG5",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0.05,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 8851.442871906245,
+            "afterGround": 12700,
+            "afterClimb": 3848.5571280937547,
+            "power": 323.67590027700834,
+            "climbSeconds": 59.40565685843118,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 116.15565685843117,
+            "cruiseSeconds": 56.75,
+            "remaining": 2537.9559990361495,
+            "targetMet": false,
+            "targetReserve": null
+          },
+          {
+            "caseId": "torsionG5",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0.1,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 8851.442871906245,
+            "afterGround": 12700,
+            "afterClimb": 3848.5571280937547,
+            "power": 323.67590027700834,
+            "climbSeconds": 59.40565685843118,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 115.15565685843117,
+            "cruiseSeconds": 55.75,
+            "remaining": 2537.9579624400653,
+            "targetMet": false,
+            "targetReserve": null
+          }
+        ]
+      },
+      {
+        "id": "endurance30",
+        "mass": 113.62600903246309,
+        "power": 287.6648199445984,
+        "drag": 27.485753090848245,
+        "climbRate": 0.11278122290161839,
+        "climbSeconds": 44.333621070606874,
+        "shearGPa": 10,
+        "wireDragFactor": 0.5,
+        "massReduction": 4,
+        "twistTip": -3.6209529341880944,
+        "results": [
+          {
+            "caseId": "endurance30",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 6605.709539520424,
+            "afterGround": 12700,
+            "afterClimb": 6094.290460479576,
+            "power": 287.6648199445984,
+            "climbSeconds": 44.333621070606874,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "horizon",
+            "airborneSeconds": 7244.333621070607,
+            "cruiseSeconds": 7200,
+            "remaining": 6094.290460479576,
+            "targetMet": true,
+            "targetReserve": 6094.290460479576
+          },
+          {
+            "caseId": "endurance30",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0.05,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 6605.709539520424,
+            "afterGround": 12700,
+            "afterClimb": 6094.290460479576,
+            "power": 287.6648199445984,
+            "climbSeconds": 44.333621070606874,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 5455.333621070607,
+            "cruiseSeconds": 5411,
+            "remaining": 2539.9345028329753,
+            "targetMet": true,
+            "targetReserve": 6094.290460479576
+          },
+          {
+            "caseId": "endurance30",
+            "cp": 301,
+            "wPrime": 12700,
+            "drop": 0.1,
+            "targetMinutes": 30,
+            "floor": 2540,
+            "groundCost": 0,
+            "climbCost": 6605.709539520424,
+            "afterGround": 12700,
+            "afterClimb": 6094.290460479576,
+            "power": 287.6648199445984,
+            "climbSeconds": 44.333621070606874,
+            "physicalValidation": false,
+            "assistedStart": true,
+            "stage": "reserve_limit",
+            "airborneSeconds": 2504.833621070607,
+            "cruiseSeconds": 2460.5,
+            "remaining": 2538.7064003100386,
+            "targetMet": true,
+            "targetReserve": 5807.915144463319
+          }
+        ]
+      }
+    ]
+  }
+}

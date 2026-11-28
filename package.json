@@ -1,0 +1,20 @@
+{
+  "name": "human-powered-flight",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Academic human-powered aircraft design, analysis and interactive 3D studio.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "python3 -B hpa3d/app.py",
+    "export": "python3 -B hpa3d/export_web.py --output output/hpa_free_site/dist",
+    "build:private": "npm run export && python3 -B hpa3d/web-auth/build.py",
+    "test": "node scripts/test-project.mjs",
+    "test:dom": "node hpa3d/test_build_cost_dom.mjs && node hpa3d/reviews/guest-feedback-20261024/hpa-feedback-ui-qa.mjs && node hpa3d/reviews/guest-feedback-20261024/hpa-auth-ui-qa.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  }
+}

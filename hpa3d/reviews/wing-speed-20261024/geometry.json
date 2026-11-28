@@ -1,0 +1,74 @@
+{
+  "span": 32,
+  "area": 28,
+  "rootChord": 1.1011806766719512,
+  "tipCapStart": 15.333333333333332,
+  "capLength": 0.6666666666666666,
+  "capStartChord": 0.6790614172810366,
+  "tipChordAtEndpoint": 0,
+  "tipTaperAtCapStart": 0.6166666666666667,
+  "referenceTrapezoidTipChord": 0.6607084060031707,
+  "mac": 0.8983812565966005,
+  "meanGeometricChord": 0.875,
+  "aspectRatio": 36.57142857142857,
+  "rootIncidence": 3,
+  "endpointIncidence": 1,
+  "washout": 2,
+  "dihedral": 0,
+  "stations": [
+    {
+      "y_m": 0,
+      "chord_m": 1.1011806766719512,
+      "incidence_deg": 3.0
+    },
+    {
+      "y_m": 5.333333333333333,
+      "chord_m": 0.9543565864490244,
+      "incidence_deg": 2.3333333333333335
+    },
+    {
+      "y_m": 10.666666666666666,
+      "chord_m": 0.8075324962260976,
+      "incidence_deg": 1.6666666666666667
+    },
+    {
+      "y_m": 10.4,
+      "chord_m": 0.8148737007372439,
+      "incidence_deg": 1.7
+    },
+    {
+      "y_m": 14.4,
+      "chord_m": 0.7047556330700486,
+      "incidence_deg": 1.2
+    },
+    {
+      "y_m": 15.333333333333332,
+      "chord_m": 0.6790614172810366,
+      "incidence_deg": 1.0833333333333333
+    },
+    {
+      "y_m": 15.5,
+      "chord_m": 0.6530558333558695,
+      "incidence_deg": 1.0625
+    },
+    {
+      "y_m": 15.8,
+      "chord_m": 0.47577218085549916,
+      "incidence_deg": 1.0249999999999997
+    },
+    {
+      "y_m": 15.95,
+      "chord_m": 0.2515704750519305,
+      "incidence_deg": 1.0062499999999999
+    },
+    {
+      "y_m": 16,
+      "chord_m": 0.0,
+      "incidence_deg": 1.0
+    }
+  ],
+  "numericalArea": 27.999999037168344,
+  "numericalMac": 0.8983812872987743,
+  "projectedAreaNote": "Specified area integrates section chord; top-view projection additionally multiplies local chord by cos(incidence).",
+  "projectedArea": 27.979996447675294
+}

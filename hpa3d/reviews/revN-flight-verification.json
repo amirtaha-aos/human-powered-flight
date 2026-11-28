@@ -1,0 +1,321 @@
+{
+  "revision": "N",
+  "generatedAt": "2026-11-28T10:11:53.697Z",
+  "scope": "Numerical verification of a preliminary rigid point-mass model; not aircraft or flight-test validation.",
+  "checks": [
+    "lift vector does no work in climb/descent/bank",
+    "pusher: airport, design-study and sizing agree",
+    "pusher: independently recomputed lift and drag",
+    "pusher: trimmed steady flight has no artificial climb or speed gain",
+    "pusher: full dt consumed and converges",
+    "pusher: zero pedal power cannot launch; in-air energy decreases",
+    "pusher: manual signs, no hidden height assistance, envelope stop",
+    "pusher: signed steering and turn symmetry",
+    "pusher: both runway ends and touchdown terminate",
+    "pusher: no double allocation of pedal power",
+    "pusher: mass and drag changes affect performance in expected directions",
+    "pusher: trained 350 W does not establish sustained flight",
+    "tractor: airport, design-study and sizing agree",
+    "tractor: independently recomputed lift and drag",
+    "tractor: trimmed steady flight has no artificial climb or speed gain",
+    "tractor: full dt consumed and converges",
+    "tractor: zero pedal power cannot launch; in-air energy decreases",
+    "tractor: manual signs, no hidden height assistance, envelope stop",
+    "tractor: signed steering and turn symmetry",
+    "tractor: both runway ends and touchdown terminate",
+    "tractor: no double allocation of pedal power",
+    "tractor: mass and drag changes affect performance in expected directions",
+    "tractor: trained 350 W does not establish sustained flight",
+    "invalid numerical inputs cannot corrupt state",
+    "pilot W-prime energy is finite and independent of integration interval"
+  ],
+  "scenarios": [
+    {
+      "layout": "pusher",
+      "profile": "trained",
+      "power": 0,
+      "mass": 107.74763936468382,
+      "referencePower": 353.64761180358073,
+      "cp": 301,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 899.9999999993458,
+      "stop": "900s horizon",
+      "reserve": 12700
+    },
+    {
+      "layout": "pusher",
+      "profile": "trained",
+      "power": 250,
+      "mass": 107.74763936468382,
+      "referencePower": 353.64761180358073,
+      "cp": 301,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 175.27500000000492,
+      "stop": "runway",
+      "reserve": 12700
+    },
+    {
+      "layout": "pusher",
+      "profile": "trained",
+      "power": 350,
+      "mass": 107.74763936468382,
+      "referencePower": 353.64761180358073,
+      "cp": 301,
+      "liftoff": {
+        "time": 79.92500000000967,
+        "distance": 607.2500620515152
+      },
+      "maxHeight": 0.13099036433637445,
+      "time": 89.4583333333506,
+      "stop": "ground-contact",
+      "reserve": 8316.541666671874
+    },
+    {
+      "layout": "pusher",
+      "profile": "trained",
+      "power": 450,
+      "mass": 107.74763936468382,
+      "referencePower": 353.64761180358073,
+      "cp": 301,
+      "liftoff": {
+        "time": 30.699999999998898,
+        "distance": 201.14372750974414
+      },
+      "maxHeight": 4.109249717111295,
+      "time": 186.59999999999462,
+      "stop": "ground-contact",
+      "reserve": 0
+    },
+    {
+      "layout": "pusher",
+      "profile": "trained",
+      "power": 600,
+      "mass": 107.74763936468382,
+      "referencePower": 353.64761180358073,
+      "cp": 301,
+      "liftoff": {
+        "time": 18.73333333333291,
+        "distance": 115.53837375151573
+      },
+      "maxHeight": 4.464448396638758,
+      "time": 155.60833333335614,
+      "stop": "ground-contact",
+      "reserve": 0
+    },
+    {
+      "layout": "pusher",
+      "profile": "untrained",
+      "power": 0,
+      "mass": 111.34763936468381,
+      "referencePower": 373.3034935614796,
+      "cp": 242,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 899.9999999993458,
+      "stop": "900s horizon",
+      "reserve": 9600
+    },
+    {
+      "layout": "pusher",
+      "profile": "untrained",
+      "power": 250,
+      "mass": 111.34763936468381,
+      "referencePower": 373.3034935614796,
+      "cp": 242,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 178.64166666666853,
+      "stop": "runway",
+      "reserve": 8170.866666648759
+    },
+    {
+      "layout": "pusher",
+      "profile": "untrained",
+      "power": 350,
+      "mass": 111.34763936468381,
+      "referencePower": 373.3034935614796,
+      "cp": 242,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 153.8750000000244,
+      "stop": "runway",
+      "reserve": 0
+    },
+    {
+      "layout": "pusher",
+      "profile": "untrained",
+      "power": 450,
+      "mass": 111.34763936468381,
+      "referencePower": 373.3034935614796,
+      "cp": 242,
+      "liftoff": {
+        "time": 35.024999999998656,
+        "distance": 237.21957744572632
+      },
+      "maxHeight": 0.6946987752101234,
+      "time": 53.33333333333095,
+      "stop": "ground-contact",
+      "reserve": 0
+    },
+    {
+      "layout": "pusher",
+      "profile": "untrained",
+      "power": 600,
+      "mass": 111.34763936468381,
+      "referencePower": 373.3034935614796,
+      "cp": 242,
+      "liftoff": {
+        "time": 20.53333333333281,
+        "distance": 129.8129683720024
+      },
+      "maxHeight": 1.1969718973286319,
+      "time": 38.83333333333177,
+      "stop": "ground-contact",
+      "reserve": 0
+    },
+    {
+      "layout": "tractor",
+      "profile": "trained",
+      "power": 0,
+      "mass": 107.599809667397,
+      "referencePower": 388.520917985943,
+      "cp": 301,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 899.9999999993458,
+      "stop": "900s horizon",
+      "reserve": 12700
+    },
+    {
+      "layout": "tractor",
+      "profile": "trained",
+      "power": 250,
+      "mass": 107.599809667397,
+      "referencePower": 388.520917985943,
+      "cp": 301,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 175.13333333333838,
+      "stop": "runway",
+      "reserve": 12700
+    },
+    {
+      "layout": "tractor",
+      "profile": "trained",
+      "power": 350,
+      "mass": 107.599809667397,
+      "referencePower": 388.520917985943,
+      "cp": 301,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 141.65833333336883,
+      "stop": "runway",
+      "reserve": 5758.741666669493
+    },
+    {
+      "layout": "tractor",
+      "profile": "trained",
+      "power": 450,
+      "mass": 107.599809667397,
+      "referencePower": 388.520917985943,
+      "cp": 301,
+      "liftoff": {
+        "time": 32.29999999999881,
+        "distance": 216.4430010574688
+      },
+      "maxHeight": 2.5367067808823305,
+      "time": 123.25000000004415,
+      "stop": "ground-contact",
+      "reserve": 0
+    },
+    {
+      "layout": "tractor",
+      "profile": "trained",
+      "power": 600,
+      "mass": 107.599809667397,
+      "referencePower": 388.520917985943,
+      "cp": 301,
+      "liftoff": {
+        "time": 19.34166666666621,
+        "distance": 121.43246376403069
+      },
+      "maxHeight": 3.8615014769907097,
+      "time": 99.87500000002555,
+      "stop": "ground-contact",
+      "reserve": 0
+    },
+    {
+      "layout": "tractor",
+      "profile": "untrained",
+      "power": 0,
+      "mass": 111.19980966739699,
+      "referencePower": 410.22593147113184,
+      "cp": 242,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 899.9999999993458,
+      "stop": "900s horizon",
+      "reserve": 9600
+    },
+    {
+      "layout": "tractor",
+      "profile": "untrained",
+      "power": 250,
+      "mass": 111.19980966739699,
+      "referencePower": 410.22593147113184,
+      "cp": 242,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 178.500000000002,
+      "stop": "runway",
+      "reserve": 8171.999999982091
+    },
+    {
+      "layout": "tractor",
+      "profile": "untrained",
+      "power": 350,
+      "mass": 111.19980966739699,
+      "referencePower": 410.22593147113184,
+      "cp": 242,
+      "liftoff": null,
+      "maxHeight": 0,
+      "time": 153.75833333335783,
+      "stop": "runway",
+      "reserve": 0
+    },
+    {
+      "layout": "tractor",
+      "profile": "untrained",
+      "power": 450,
+      "mass": 111.19980966739699,
+      "referencePower": 410.22593147113184,
+      "cp": 242,
+      "liftoff": {
+        "time": 37.033333333331875,
+        "distance": 256.7141086656967
+      },
+      "maxHeight": 0.3160784206699624,
+      "time": 48.99166666666453,
+      "stop": "ground-contact",
+      "reserve": 0
+    },
+    {
+      "layout": "tractor",
+      "profile": "untrained",
+      "power": 600,
+      "mass": 111.19980966739699,
+      "referencePower": 410.22593147113184,
+      "cp": 242,
+      "liftoff": {
+        "time": 21.216666666666104,
+        "distance": 136.5344307458761
+      },
+      "maxHeight": 0.8944532640473563,
+      "time": 34.00833333333205,
+      "stop": "ground-contact",
+      "reserve": 0
+    }
+  ]
+}

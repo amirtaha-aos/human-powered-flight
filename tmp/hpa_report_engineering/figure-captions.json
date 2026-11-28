@@ -1,0 +1,93 @@
+[
+  {
+    "id": "01_power_drag",
+    "en": "Steady trimmed power and drag by component at each layout’s V≥1.2Vs operating point. Dotted segments exceed assumed CL limits.",
+    "fa": "توان تریم‌شده و سهم مؤلفه‌های پسا در نقطهٔ کاری هر آرایش با شرط V≥1.2Vs؛ خطوط نقطه‌چین خارج از حد فرضی ضریب برآ هستند.",
+    "note": "L2 geometry; trained research mean; unmeasured CD0 / efficiencies; wire drag explicit; no installation correction.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/01_power_drag.png"
+  },
+  {
+    "id": "02_ground_pilot",
+    "en": "Ground-speed threshold and W′ depletion at 350 W request; threshold arrival is not a simulated liftoff.",
+    "fa": "شتاب زمینی و کاهش ذخیرهٔ W′ در درخواست ۳۵۰ وات؛ رسیدن به سرعت هدف به معنی حل دوران دماغه و اثبات برخاست نیست.",
+    "note": "No wind; level dry runway assumption; no pilot measurement; M control-mass locations; reaching a speed threshold does not establish elevator authority or lift-off.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/02_ground_pilot.png"
+  },
+  {
+    "id": "03_cg_trim",
+    "en": "Sensitivity to locating reserve and equipment mass; moving CG aft can reduce trim drag but may remove static margin.",
+    "fa": "حساسیت به محل جرم ذخیره و تجهیزات؛ انتقال CG به عقب می‌تواند پسای تریم را کم کند اما حاشیهٔ پایداری را از بین ببرد.",
+    "note": "x increases aft from the fuselage nose. All other mass centroids held fixed; uncertainty in those centroids is not included.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/03_cg_trim.png"
+  },
+  {
+    "id": "04_wing_bending",
+    "en": "Equivalent tapered-tube beam with elastic tension cables. Both baseline layouts exceed the assumed stress and displacement screens.",
+    "fa": "تیر معادل لوله‌ای با مهار کششی ارتجاعی؛ هر دو آرایش از حدود فرضی تنش و تغییرشکل عبور می‌کنند.",
+    "note": "E=70 GPa assumed; cable E=100 GPa; 0.6 mm wall; 2.5 mm cable. Large deflection invalidates a final small-deflection strength claim.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/04_wing_bending.png"
+  },
+  {
+    "id": "05_stress_mass",
+    "en": "Strength/stiffness demand and the mass–power penalty of increasing the trial spar wall.",
+    "fa": "نیاز مقاومتی و سختی و افزایش جرم و توان در اثر ضخیم‌کردن تیر گزینهٔ آزمایشی.",
+    "note": "Passing a beam screen does not close compression buckling, torsion, panel joints, negative loads or flutter.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/05_stress_mass.png"
+  },
+  {
+    "id": "06_mass_budget",
+    "en": "Grouped current L2 mass ledger; common pilot omitted to reveal equipment differences.",
+    "fa": "بودجهٔ جرم ویرایش L2 بر حسب زیرسامانه؛ جرم مشترک خلبان برای روشن‌شدن تفاوت تجهیزات در نمودار نیامده است.",
+    "note": "60 kg reference totals: tractor 94.824 kg; pusher 94.972 kg. Sizing adds trained-pilot mass and replaces the wire allowance.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/06_mass_budget.png"
+  },
+  {
+    "id": "07_prop_shaft",
+    "en": "Shared preliminary propeller geometry and uniform-tube torsional screening at 350 W pedal input.",
+    "fa": "هندسهٔ اولیهٔ مشترک ملخ و غربال پیچش لولهٔ انتقال در ورودی رکاب ۳۵۰ وات.",
+    "note": "Shaft OD/ID=30/27 mm; G=5 GPa assumed; bearings do not remove accumulated torque-tube twist. End joints not modeled.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/07_prop_shaft.png"
+  },
+  {
+    "id": "08_sensitivity",
+    "en": "One-at-a-time sensitivities. The zero-Cm case is a counterfactual, and the aft-mass case can be statically unstable.",
+    "fa": "حساسیت تک‌پارامتری؛ حالت Cm صفر فقط یک فرض مقایسه‌ای است و جانمایی جرم در انتهای عقب می‌تواند ناپایداری ایستا ایجاد کند.",
+    "note": "Do not combine these changes as achieved improvements. Required section polars, pilot measurements and drivetrain tests remain open.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/08_sensitivity.png"
+  },
+  {
+    "id": "09_lifting_line",
+    "en": "Common 9.5 m/s, 350 W comparison using the app’s linear lifting-line and prescribed actuator-flow model; mesh sensitivity is disclosed.",
+    "fa": "مقایسه در سرعت مشترک ۹٫۵ متر بر ثانیه و توان ۳۵۰ وات با مدل خط برآ و جریان تجویزی دیسک محرک؛ حساسیت شبکه نیز نمایش داده شده است.",
+    "note": "Not viscous CFD. 48-strip loading shown; 96-strip tip Cl fails the linear-screen threshold. No separation, stall or turbulent wake prediction.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/09_lifting_line.png"
+  },
+  {
+    "id": "10_climb_energy",
+    "en": "Climb power and a 600 s energy diagnostic, not an endurance target; the post-ground phases are hypothetical needs, not achieved flight.",
+    "fa": "توان صعود و بررسی تشخیصی انرژی در ۶۰۰ ثانیه، نه هدف مداومت؛ مراحل پس از حرکت زمینی فقط نیاز فرضی‌اند و پرواز محقق‌شده را نشان نمی‌دهند.",
+    "note": "CP/W′ model has no recovery. Segment demands must be summed; the diagnostic scenario exceeds available reserve in both layouts.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/10_climb_energy.png"
+  },
+  {
+    "id": "11_tractor_geometry",
+    "en": "L2 three-view concept envelope for the tractor; schematic hardware and centreline dimensions, not manufacturing drawings.",
+    "fa": "نمای سه‌جهتهٔ مفهومی آرایش ملخ جلو در ویرایش L2؛ تجهیزات شماتیک و ابعاد محوری‌اند و نقشهٔ ساخت نیستند.",
+    "note": "SI dimensions; area 19.07044 m²; MAC 0.815835 m; wing airfoil FX 76-MP-140; no certified clearances or structural release.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/11_tractor_geometry.png"
+  },
+  {
+    "id": "11_pusher_geometry",
+    "en": "L2 three-view concept envelope for the pusher; schematic hardware and centreline dimensions, not manufacturing drawings.",
+    "fa": "نمای سه‌جهتهٔ مفهومی آرایش ملخ عقب در ویرایش L2؛ تجهیزات شماتیک و ابعاد محوری‌اند و نقشهٔ ساخت نیستند.",
+    "note": "SI dimensions; area 19.07044 m²; MAC 0.815835 m; wing airfoil FX 76-MP-140; no certified clearances or structural release.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/11_pusher_geometry.png"
+  },
+  {
+    "id": "12_rounded_tip",
+    "en": "Exact scalar chord law of the current rounded tip; no mass reduction or drag improvement is credited.",
+    "fa": "قانون دقیق وتر نوک گرد فعلی؛ هیچ کاهش جرم یا بهبود پسا صرفاً به دلیل این تغییر شکل منظور نشده است.",
+    "note": "Planar tip has zero vertical winglet height. Zero chord at the mathematical endpoint is not a finite low-Re airfoil section.",
+    "path": "/Users/amirtaha/Documents/New project/tmp/hpa_report_engineering/figures/12_rounded_tip.png"
+  }
+]

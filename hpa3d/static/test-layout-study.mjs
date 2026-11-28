@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {study,configuration} from './design-study.mjs';
+const a=JSON.parse(readFileSync(new URL('../reviews/pusher-revJ-ledger.json',import.meta.url))),b=JSON.parse(readFileSync(new URL('../reviews/tractor-revJ-ledger.json',import.meta.url)));
+const rear=study({},a.mass_properties),front=study({},b.mass_properties);
+assert.equal(front.config.mass,b.flight_mass+front.config.wireDelta);assert.equal(configuration({},b.flight_mass).mass,b.flight_mass);
+assert(Math.abs(front.cg.known-(b.mass_properties.known_cg[0]*b.mass_properties.known_mass+front.config.wireMass*1.67-.8*1.55)/(b.mass_properties.known_mass+front.config.wireDelta))<1e-12);
+assert(front.level>rear.level,'forward-CG trim load outweighs the small tractor mass advantage');assert(front.run.liftoff.distance>rear.run.liftoff.distance);
+assert(study({propMass:1.8},b.mass_properties).cg.known<front.cg.known);
+assert(study({propMass:1.8},a.mass_properties).cg.known>rear.cg.known);
+assert.equal(study({pilot:80},b.mass_properties).config.mass,b.flight_mass+20+front.config.wireDelta);
+assert(Math.abs(front.cg.bounds[0]-front.config.cgBounds[0])<1e-12);
+writeFileSync(new URL('../reviews/revJ-layout-study-results.json',import.meta.url),JSON.stringify({rear,front},null,2));
+console.log('PASS: selected-layout mass, CG, flight configuration, prop mass moment sign and ground run.');
+console.log({rear:{mass:rear.config.mass,power:rear.level,run:rear.run.liftoff.distance},front:{mass:front.config.mass,power:front.level,run:front.run.liftoff.distance}});

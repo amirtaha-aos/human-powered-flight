@@ -1,0 +1,183 @@
+{
+  "mass": 113.62600903246359,
+  "g": 9.81,
+  "rho": 1.225,
+  "area": 28,
+  "span": 32,
+  "cd0": 0.0126,
+  "e": 0.85,
+  "clmax": 1.5,
+  "etaM": 0.95,
+  "etaP": 0.8,
+  "diameter": 2.72,
+  "rolling": 0.02,
+  "referenceSpeed": 8.61111111111111,
+  "wallMM": 0.8,
+  "braceCount": 1,
+  "cableE": 100000000000,
+  "cableDiameterMM": 3.5,
+  "wireCd": 1.2,
+  "cm": -0.2431167758816938,
+  "tailClmax": 1,
+  "tailArea": 2,
+  "tailSpan": 3.2,
+  "tailE": 0.8,
+  "tailX": 6.55,
+  "wingX": 1.6,
+  "pilot": "trained",
+  "unknownX": 1.6,
+  "loadFactor": 2,
+  "allowable": 200000000,
+  "E": 70000000000,
+  "deflectionFraction": 0.05,
+  "climb": 0.1,
+  "runway": 1190,
+  "requested": 350,
+  "cruiseSeconds": 600,
+  "speedMargin": 1.2,
+  "cpFraction": 0.9,
+  "braceFractions": [
+    0.65
+  ],
+  "currentPointedTip": true,
+  "profile": {
+    "id": "trained",
+    "fa": "دوچرخه‌سوار تمرین‌کرده · میانگین پژوهش",
+    "en": "Trained cyclists · research mean",
+    "mass": 72.7,
+    "cp": 301,
+    "wPrime": 12700,
+    "n": 9
+  },
+  "wingMass": 20.767951278095005,
+  "sparMass": 12.650013779837279,
+  "wireDelta": 1.186132777820723,
+  "wireMass": 1.986132777820723,
+  "wireDragArea": 0.044102499929142336,
+  "unknown": 4.6833791302809935,
+  "cg": 1.7535231076371725,
+  "cgBounds": [
+    1.6898177530979268,
+    1.9983905641473987
+  ],
+  "mac": 0.8983812565965787,
+  "rootChord": 1.1011806766719245,
+  "tipChord": 0,
+  "cgZ": 1.127194599377123,
+  "wheelDrive": {
+    "installed": true,
+    "ratio": 2,
+    "driver_teeth": 40,
+    "driven_teeth": 20,
+    "pitch": 0.0127,
+    "radius": 0.14,
+    "driven_axle": "rear",
+    "front_x": 1.1,
+    "rear_x": 2.2,
+    "track": 1.3,
+    "efficiency": 0.9,
+    "share": 0.3,
+    "traction_coefficient": 0.5,
+    "normal_fraction": 0.594111916033793,
+    "clutch": "controlled slipping clutch + hub freewheel",
+    "mass": 1.6666935795731836,
+    "chain_length": 4.216935795731836
+  },
+  "cadence": 100,
+  "wingIncidence": 0.05235994924384879,
+  "alphaZero": -0.16111978113045042,
+  "cgVector": [
+    1.7535231076371725,
+    0.0,
+    1.127194599377123
+  ],
+  "inertia": [
+    [
+      1515.3418811392455,
+      -0.09921530839848959,
+      -33.45953659760163
+    ],
+    [
+      -0.09921530839848959,
+      200.56582269326321,
+      -0.2892701442116504
+    ],
+    [
+      -33.45953659760163,
+      -0.2892701442116504,
+      1643.8623785227423
+    ]
+  ],
+  "wingZ": 2.0,
+  "tailZ": 1.8,
+  "finX": 6.55,
+  "finZ": 2.32,
+  "finArea": 0.949,
+  "finSpan": 1.3,
+  "elevatorEffectiveness": 0.55,
+  "rudderEffectiveness": 0.45,
+  "aileronDerivative": 0.22,
+  "rollDamping": -0.5,
+  "rollSideslip": 0.0,
+  "pitchDampingExtra": 0.0,
+  "elevatorLimit": 0.3490658503988659,
+  "aileronLimit": 0.3490658503988659,
+  "rudderLimit": 0.4363323129985824,
+  "controlRate": 1.0471975511965976,
+  "controlLag": 0.18,
+  "propRPM": 230,
+  "noseX": 1.1,
+  "rearX": 2.2,
+  "track": 1.3,
+  "gearSpringNpm": 20000,
+  "gearDampingNspm": 1800,
+  "unknowns": [
+    "low-Re polar and stall",
+    "wing flexibility and flutter",
+    "inertia measurements",
+    "control effectiveness and hinge forces",
+    "gear spring/friction",
+    "installed propeller map",
+    "actual pilot CP/W-prime"
+  ],
+  "aeroSource": "Thin-airfoil zero lift and quarter-chord moment from project airfoil coordinates; finite-wing slopes; assumed controls/damping. Not CFD or wind-tunnel data.",
+  "id": "ideas80",
+  "jsbsimModel": "hpa_ideas80",
+  "forceLocations": {
+    "wing": [
+      1.6,
+      0,
+      2
+    ],
+    "tail": [
+      6.55,
+      0,
+      1.8
+    ],
+    "fin": [
+      6.55,
+      0,
+      2.32
+    ],
+    "parasite": [
+      1.7535231076371725,
+      0,
+      1.127194599377123
+    ],
+    "propeller": [
+      7.65,
+      0,
+      1.85
+    ],
+    "wheel": [
+      2.2,
+      0,
+      0
+    ],
+    "launcher": [
+      1.7535231076371725,
+      0,
+      1.127194599377123
+    ]
+  }
+}

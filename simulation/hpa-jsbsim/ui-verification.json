@@ -1,0 +1,10 @@
+{
+  "scenarioSelection": true,
+  "seek": true,
+  "playPause": true,
+  "orbitCamera": true,
+  "modelRendered": true,
+  "testedIn": "Codex in-app browser",
+  "mainPanelModified": false,
+  "date": "2026-10-16"
+}

@@ -1,0 +1,83 @@
+{
+  "reference_sha256": "3a3b9c3c222ed91fc6635ff018bf26e9578435ae9e8d30143ddefab87d40954c",
+  "editions": {
+    "FA": {
+      "preserved_package_parts": 63,
+      "inherited_styles_unchanged": 78,
+      "sections": 2,
+      "valid_internal_links": 212,
+      "figures": 22,
+      "tables": 30,
+      "authors_verified": 5,
+      "bytes": 4012769,
+      "sha256": "64dc306afa248e1a597262dd0ab4d9340d2b7cdaad976d73d2297eb9b5a20f2e",
+      "pdf": {
+        "pages": 59,
+        "fonts": [
+          "/BAAAAA+BNazanin",
+          "/CAAAAA+BNazanin",
+          "/DAAAAA+Arial-BoldMT",
+          "/EAAAAA+BNazanin",
+          "/FAAAAA+TimesNewRomanPS-BoldMT",
+          "/GAAAAA+ArialMT",
+          "/HAAAAA+BNazanin",
+          "/IAAAAA+TimesNewRomanPSMT",
+          "/JAAAAA+BNazanin",
+          "/KAAAAA+TimesNewRomanPSMT",
+          "/LAAAAA+BNazanin",
+          "/MAAAAA+TimesNewRomanPSMT",
+          "/NAAAAA+BNazanin",
+          "/OAAAAA+TimesNewRomanPS-BoldMT",
+          "/PAAAAA+BNazanin",
+          "/QAAAAA+TimesNewRomanPSMT",
+          "/RAAAAA+TimesNewRomanPSMT",
+          "/SAAAAA+LiberationSerif",
+          "/TAAAAA+TimesNewRomanPS-BoldMT",
+          "/UAAAAA+LinuxLibertineG",
+          "/VAAAAA+TimesNewRomanPS-BoldMT",
+          "/WAAAAA+TimesNewRomanPSMT"
+        ],
+        "bytes": 3646595,
+        "sha256": "a9fd83cd7bc1e0b8acd45d7ff0112699eb3b193e25b02744c5a54dee9e3c679d"
+      },
+      "visual_qa": "Every page inspected at original render resolution across revisions; final changed page 31 re-inspected; all other final page PNGs pixel-identical to inspected render."
+    },
+    "EN": {
+      "preserved_package_parts": 63,
+      "inherited_styles_unchanged": 78,
+      "sections": 2,
+      "valid_internal_links": 212,
+      "figures": 22,
+      "tables": 30,
+      "authors_verified": 5,
+      "bytes": 4017561,
+      "sha256": "cc4885c093b5b860d07b5ea9d34494d6abaa9508731fc0dcf267d0f3d66a7f09",
+      "pdf": {
+        "pages": 59,
+        "fonts": [
+          "/BAAAAA+TimesNewRomanPS-BoldMT",
+          "/CAAAAA+TimesNewRomanPS-BoldMT",
+          "/DAAAAA+TimesNewRomanPSMT",
+          "/EAAAAA+TimesNewRomanPS-BoldMT",
+          "/FAAAAA+TimesNewRomanPSMT",
+          "/GAAAAA+TimesNewRomanPSMT",
+          "/HAAAAA+TimesNewRomanPS-BoldMT",
+          "/IAAAAA+TimesNewRomanPS-BoldMT",
+          "/JAAAAA+TimesNewRomanPS-BoldMT",
+          "/KAAAAA+TimesNewRomanPSMT",
+          "/LAAAAA+TimesNewRomanPSMT",
+          "/MAAAAA+LiberationSerif",
+          "/NAAAAA+LinuxLibertineG",
+          "/OAAAAA+TimesNewRomanPSMT"
+        ],
+        "bytes": 3518133,
+        "sha256": "105f92313ad055138696b76c53ef2b7c2bfadb5a569f42c2a3e5c0ad45f2ba48"
+      },
+      "visual_qa": "Every page inspected at original render resolution across revisions; final changed page 31 re-inspected; all other final page PNGs pixel-identical to inspected render."
+    }
+  },
+  "mass_ledger_sum_kg": {
+    "tractor": 90.14071614897954,
+    "pusher": 90.28854584626636
+  }
+}

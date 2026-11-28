@@ -1,0 +1,38 @@
+{
+  "revision": "P",
+  "assetBuild": "c222511e7f6e",
+  "production": "https://humanpowerflight.pages.dev/endurance",
+  "deployment": "https://9c34ffbf.humanpowerflight.pages.dev",
+  "verifiedAtUtc": "2026-10-17T06:55:35.124281+00:00",
+  "numericalMissionComparisons": 30,
+  "existingFlightReviewGroups": 25,
+  "existingFlightScenarios": 20,
+  "modelRefinementExportUnitTests": 10,
+  "localPrivateAuthTests": "passed",
+  "liveChecks": 68,
+  "liveStatus": "passed",
+  "browser": {
+    "localWebGL": "passed",
+    "desktopLanguages": [
+      "fa",
+      "en"
+    ],
+    "mobileViewport": {
+      "width": 390,
+      "height": 844,
+      "languages": [
+        "fa",
+        "en"
+      ],
+      "horizontalOverflow": false
+    },
+    "fourCases": true,
+    "assemblyControls": true,
+    "energyRecalculation": true,
+    "navigationRoundTrip": true,
+    "productionAssets": "authenticated HTTP byte match",
+    "productionBrowser": "existing session expired; login screen shown with optional page as return target"
+  },
+  "physicalFlightValidated": false,
+  "originalModelSourceUnchanged": true
+}

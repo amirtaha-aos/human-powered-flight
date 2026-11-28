@@ -1,0 +1,30 @@
+[
+  {
+    "verticalGust": 0.25,
+    "alphaStepDeg": 1.7899106082460694,
+    "quasiSteadyDeltaLoadFactor": 0.1809500380013048,
+    "maxEffectiveAlpha": 4.307162856879071,
+    "outsidePreviouslyScreened9deg": false
+  },
+  {
+    "verticalGust": 0.5,
+    "alphaStepDeg": 3.576334374997351,
+    "quasiSteadyDeltaLoadFactor": 0.3248144994265083,
+    "maxEffectiveAlpha": 6.093586623630353,
+    "outsidePreviouslyScreened9deg": false
+  },
+  {
+    "verticalGust": 1.0,
+    "alphaStepDeg": 7.125016348901798,
+    "quasiSteadyDeltaLoadFactor": 0.5039750106239873,
+    "maxEffectiveAlpha": 9.6422685975348,
+    "outsidePreviouslyScreened9deg": true
+  },
+  {
+    "verticalGust": 1.5,
+    "alphaStepDeg": 10.619655276155134,
+    "quasiSteadyDeltaLoadFactor": 0.6020201005200806,
+    "maxEffectiveAlpha": 13.136907524788136,
+    "outsidePreviouslyScreened9deg": true
+  }
+]

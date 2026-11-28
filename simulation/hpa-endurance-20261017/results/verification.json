@@ -1,0 +1,123 @@
+[
+  {
+    "name": "sea-level density",
+    "pass_": true,
+    "detail": 1.225000018124288
+  },
+  {
+    "name": "thermal/altitude sensitivity",
+    "pass_": true,
+    "detail": 0.9716837299908749
+  },
+  {
+    "name": "constant-power Wprime analytic solution",
+    "pass_": true,
+    "detail": {
+      "analytic": 350.3448275862069,
+      "numeric": 350.5
+    }
+  },
+  {
+    "name": "time-step convergence",
+    "pass_": true,
+    "detail": 0.125
+  },
+  {
+    "name": "subcritical power is censored, not infinite endurance",
+    "pass_": true,
+    "detail": "horizon_not_endurance_limit"
+  },
+  {
+    "name": "negative climb margin rejected",
+    "pass_": true,
+    "detail": "cannot_climb"
+  },
+  {
+    "name": "force closure",
+    "pass_": true,
+    "detail": 1.3505996321327984e-10
+  },
+  {
+    "name": "moment closure",
+    "pass_": true,
+    "detail": 4.447997525858227e-11
+  },
+  {
+    "name": "propeller T balances D",
+    "pass_": true,
+    "detail": {
+      "thrust": 29.41,
+      "drag": 29.406006407351466
+    }
+  },
+  {
+    "name": "propeller torque-power identity",
+    "pass_": true,
+    "detail": {
+      "power": 270.8,
+      "torqueRPM": 270.72999323550914
+    }
+  },
+  {
+    "name": "beam mesh convergence",
+    "pass_": true,
+    "detail": {
+      "buckling": 2.3118837249036517e-05,
+      "modes": 0.0003303884892845721
+    }
+  },
+  {
+    "name": "ground/climb/cruise Wprime ledger",
+    "pass_": true,
+    "detail": 2539.109754257994
+  },
+  {
+    "name": "inverse target closes forward mission",
+    "pass_": true,
+    "detail": 1800.0
+  },
+  {
+    "name": "accepted torsion cases converge",
+    "pass_": true,
+    "detail": 3
+  },
+  {
+    "name": "invalid coupled states excluded from missions",
+    "pass_": true,
+    "detail": 5
+  },
+  {
+    "name": "candidate 30-minute cruise retains selected reserve",
+    "pass_": true,
+    "detail": {
+      "remaining": 5807.915144463319,
+      "targetCruiseSeconds": 1800
+    }
+  },
+  {
+    "name": "wheel speed ratio closure",
+    "pass_": true,
+    "detail": 2.932153143350474
+  },
+  {
+    "name": "ground helper work closure",
+    "pass_": true,
+    "detail": 3201.428999077413
+  },
+  {
+    "name": "main panel unchanged",
+    "pass_": true,
+    "detail": {
+      "files": 162,
+      "changed": []
+    }
+  },
+  {
+    "name": "prior study unchanged",
+    "pass_": true,
+    "detail": {
+      "files": 436,
+      "changed": []
+    }
+  }
+]

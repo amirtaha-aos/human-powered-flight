@@ -1,0 +1,8 @@
+{
+  "cruiseReMin": 35955.0,
+  "cruiseReMax": 247490.0,
+  "thrustWeightedLowReFraction": 0.03140427994123232,
+  "bladeCDplus25percentPedal": 295.3157894736842,
+  "installationFactor90Pedal": 323.2573099415204,
+  "installationFactor95Pedal": 306.6121883656509
+}

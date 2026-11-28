@@ -1,0 +1,178 @@
+{
+  "passed": true,
+  "checks": "geometry/ledger coupling, independent moments, power parity, honest assumptions, combined loading, cable compatibility, finite energy, time-step convergence, event priority",
+  "results": [
+    {
+      "layout": "pusher",
+      "powerBefore": 353.64761180358073,
+      "powerAfter": 323.92174146548314,
+      "mass": 117.62600903246309,
+      "stress": 145.9665897849098,
+      "deflection": 0.6968298057447542,
+      "trials": [
+        {
+          "design": "baseline",
+          "constant": {
+            "policy": "constant350",
+            "excessEnergy": 4383.8666666664485,
+            "liftoff": {
+              "time": 79.93333333334301,
+              "distance": 607.3277500385921,
+              "remaining": 8783.266666662596
+            },
+            "reached5": null,
+            "maxHeight": 0.13099036433637445,
+            "exhaustion": null,
+            "remaining": 8316.133333328777,
+            "stop": "ground-contact",
+            "time": 89.4583333333506,
+            "distance": 695.6193183862736,
+            "finiteReserve": true,
+            "physicalValidation": false
+          },
+          "staged": {
+            "policy": "staged",
+            "excessEnergy": 12700.000000001373,
+            "liftoff": {
+              "time": 30.699999999998898,
+              "distance": 201.14372750974414,
+              "remaining": 8125.699999999553
+            },
+            "reached5": null,
+            "maxHeight": 3.3903070187685898,
+            "exhaustion": 102.85000000002792,
+            "remaining": 0,
+            "stop": "ground-contact",
+            "time": 186.60833333332795,
+            "distance": 1653.7478195557048,
+            "finiteReserve": true,
+            "physicalValidation": false
+          }
+        },
+        {
+          "design": "refined",
+          "constant": {
+            "policy": "constant350",
+            "excessEnergy": 12700,
+            "liftoff": {
+              "time": 47.38333333333129,
+              "distance": 286.28697404050763,
+              "remaining": 10378.216666664253
+            },
+            "reached5": null,
+            "maxHeight": 3.914323828778298,
+            "exhaustion": 259.1999999999286,
+            "remaining": 0,
+            "stop": "ground-contact",
+            "time": 502.2666666663742,
+            "distance": 3946.0365329849005,
+            "finiteReserve": true,
+            "physicalValidation": false
+          },
+          "staged": {
+            "policy": "staged",
+            "excessEnergy": 12699.999999997175,
+            "liftoff": {
+              "time": 24.649999999999242,
+              "distance": 135.68156679299992,
+              "remaining": 9027.149999999641
+            },
+            "reached5": null,
+            "maxHeight": 4.662575855401564,
+            "exhaustion": 133.51666666670957,
+            "remaining": 0,
+            "stop": "ground-contact",
+            "time": 422.6749999997799,
+            "distance": 3338.0486475235793,
+            "finiteReserve": true,
+            "physicalValidation": false
+          }
+        }
+      ]
+    },
+    {
+      "layout": "tractor",
+      "powerBefore": 388.520917985943,
+      "powerAfter": 363.023913751249,
+      "mass": 117.47817933517626,
+      "stress": 150.32941177200723,
+      "deflection": 0.7176574787228516,
+      "trials": [
+        {
+          "design": "baseline",
+          "constant": {
+            "policy": "constant350",
+            "excessEnergy": 6941.666666666259,
+            "liftoff": null,
+            "reached5": null,
+            "maxHeight": 0,
+            "exhaustion": null,
+            "remaining": 5758.333333328829,
+            "stop": "runway",
+            "time": 141.65833333336883,
+            "distance": 1190.0257337954183,
+            "finiteReserve": true,
+            "physicalValidation": false
+          },
+          "staged": {
+            "policy": "staged",
+            "excessEnergy": 12700.000000000156,
+            "liftoff": {
+              "time": 32.29999999999881,
+              "distance": 216.4430010574688,
+              "remaining": 7887.29999999953
+            },
+            "reached5": null,
+            "maxHeight": 2.5010592551837414,
+            "exhaustion": 85.76666666668099,
+            "remaining": 0,
+            "stop": "ground-contact",
+            "time": 123.25000000004415,
+            "distance": 1077.3138707037333,
+            "finiteReserve": true,
+            "physicalValidation": false
+          }
+        },
+        {
+          "design": "refined",
+          "constant": {
+            "policy": "constant350",
+            "excessEnergy": 2806.0666666665657,
+            "liftoff": {
+              "time": 52.01666666666436,
+              "distance": 324.1757815956326,
+              "remaining": 10151.183333330684
+            },
+            "reached5": null,
+            "maxHeight": 0.10543035295747663,
+            "exhaustion": null,
+            "remaining": 9893.933333330417,
+            "stop": "ground-contact",
+            "time": 57.258333333330725,
+            "distance": 366.6300177677395,
+            "finiteReserve": true,
+            "physicalValidation": false
+          },
+          "staged": {
+            "policy": "staged",
+            "excessEnergy": 12699.999999998592,
+            "liftoff": {
+              "time": 25.583333333332522,
+              "distance": 143.42729068664465,
+              "remaining": 8888.083333332961
+            },
+            "reached5": null,
+            "maxHeight": 3.1030725285817855,
+            "exhaustion": 98.43333333335774,
+            "remaining": 0,
+            "stop": "ground-contact",
+            "time": 170.25833333334282,
+            "distance": 1324.4337905972843,
+            "finiteReserve": true,
+            "physicalValidation": false
+          }
+        }
+      ]
+    }
+  ]
+}

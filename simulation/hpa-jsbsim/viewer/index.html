@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human Powered Flight · JSBSim</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<header><div><span class="eyebrow">HUMAN POWERED FLIGHT / INDEPENDENT STUDY</span><h1>آزمون پرواز <bdi>JSBSim</bdi></h1></div><span class="tag">مدل محاسباتی · تأیید پرواز واقعی نیست</span></header>
+<main>
+ <section class="view">
+  <div id="scene" aria-label="نمای سه‌بعدی بازپخش پرواز"></div>
+  <div class="scene-caption"><span id="phase">در حال بارگذاری…</span><small>گردش ۳۶۰ درجه با کشیدن ماوس · بزرگ‌نمایی با اسکرول</small></div>
+  <div class="camera-controls"><button id="follow" aria-pressed="true">دنبال‌کردن هواپیما</button><button id="reset">بازنشانی دوربین</button></div>
+  <div class="telemetry">
+   <div><small>ارتفاع مرجع بدنه</small><strong id="height">—</strong><span>m AGL</span></div>
+   <div><small>سرعت هوایی</small><strong id="speed">—</strong><span>m/s</span></div>
+   <div><small>توان رکاب</small><strong id="power">—</strong><span>W</span></div>
+   <div><small>ذخیرهٔ بالاتر از CP</small><strong id="reserve">—</strong><span>kJ / 12.7</span></div>
+  </div>
+ </section>
+ <aside>
+  <label for="scenario">سناریوی محاسباتی</label><select id="scenario" disabled></select>
+  <p id="description"></p>
+  <div class="result"><span>نتیجهٔ همین اجرا</span><strong id="result">در حال خواندن داده‌ها</strong><p id="summary"></p></div>
+  <dl><div><dt>توان تریم افقی</dt><dd id="trim">—</dd></div><div><dt>جرم کل</dt><dd id="mass">—</dd></div><div><dt>زمان جدا شدن از زمین</dt><dd id="liftoff">—</dd></div><div><dt>مسافت تا جدا شدن</dt><dd id="distance">—</dd></div><div><dt>زاویهٔ الویتور</dt><dd id="elevator">—</dd></div><div><dt>زاویهٔ رول / پیچ</dt><dd id="angles">—</dd></div><div><dt>کمک زمینی در این لحظه</dt><dd id="helper">—</dd></div></dl>
+  <div class="chart-heading"><span>ارتفاع در طول آزمون</span><span dir="ltr">m / min</span></div>
+  <canvas id="chart" aria-label="نمودار ارتفاع بر حسب زمان"></canvas>
+  <details><summary>فرض‌ها و مرز اعتبار</summary><p>JSBSim حرکت شش‌درجه‌آزادی، گرانش و تماس سه چرخ را حل می‌کند. نیروهای آیرودینامیکی و ملخ با مدل مهندسی ساده‌شده محاسبه شده‌اند؛ قطبی آزمایش‌شده و نقشهٔ واقعی ملخ نداریم.</p><p>باد صفر، چگالی ثابت ۱٫۲۲۵، بال صلب، بدون اثر زمین و انعطاف بال. کنترل‌کنندهٔ کمکی ایده‌آل با محدودیت دامنه و نرخ سطوح استفاده شده است. توان CP برابر ۳۰۱ وات و ذخیرهٔ W′ برابر ۱۲٫۷ کیلوژول، فرض نمونه‌اند؛ دادهٔ خلبان تیم نیستند. مدل خستگی بلندمدت زیر CP ندارد.</p><p>کمک ۶۰ نیوتنی فقط هنگام تماس چرخ‌ها اعمال می‌شود. این مدل، طراحی مهندسی سامانهٔ پرتاب نیست. هندسه در سناریوهای هدف ثابت است و کاهش وزن و پسا هنوز تحقق فیزیکی ندارند. اتمام زمان آزمون به معنی تأیید ایمنی نیست.</p><a href="../README_FA.md" target="_blank">شرح کامل و روش اجرای مجدد</a></details>
+ </aside>
+</main>
+<footer>
+ <div class="playback"><button id="play" disabled>پخش</button><output id="time">00:00 / 00:00</output><input id="seek" type="range" min="0" max="1" value="0" step="0.1" aria-label="زمان بازپخش"><label for="rate">سرعت پخش</label><select id="rate"><option value="1">1×</option><option value="4" selected>4×</option><option value="16">16×</option><option value="60">60×</option></select></div>
+ <p>بازپخش خروجی محاسبه‌شدهٔ JSBSim؛ کنترل زندهٔ هواپیما نیست. هندسهٔ نمایشی، طرح ملخ عقب با دهانهٔ ۳۲ متر است. پنل اصلی تغییر نکرده است.</p>
+</footer>
+<div id="error" role="alert" hidden></div><script type="module" src="viewer.js"></script>
+</body></html>

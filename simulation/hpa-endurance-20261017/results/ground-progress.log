@@ -1,0 +1,12 @@
+{'power': 301, 'wheelDrive': False, 'helperForce': 0, 'reachable': False, 'minimumNetForce': -5.477169315942607, 'firstNonpositiveSpeed': 7.2}
+{'power': 301, 'wheelDrive': False, 'helperForce': 60, 'reachable': True, 'minimumNetForce': 54.52283068405738, 'time': 12.560051392639375, 'distance': 54.313494713193556, 'helperWork': 3258.8096827916133, 'clutchHeat': 0.0}
+{'power': 301, 'wheelDrive': True, 'helperForce': 0, 'reachable': False, 'minimumNetForce': -5.477169315942607, 'firstNonpositiveSpeed': 7.2}
+{'power': 301, 'wheelDrive': True, 'helperForce': 60, 'reachable': True, 'minimumNetForce': 54.52283068405738, 'time': 11.917451409256492, 'distance': 53.357149984623554, 'helperWork': 3201.428999077413, 'clutchHeat': 133.0109708860287}
+{'power': 350, 'wheelDrive': False, 'helperForce': 0, 'reachable': False, 'minimumNetForce': -0.6571693159426104, 'firstNonpositiveSpeed': 8.0}
+{'power': 350, 'wheelDrive': False, 'helperForce': 60, 'reachable': True, 'minimumNetForce': 59.342830684057404, 'time': 11.683229085213089, 'distance': 50.28221857248208, 'helperWork': 3016.933114348925, 'clutchHeat': 0.0}
+{'power': 350, 'wheelDrive': True, 'helperForce': 0, 'reachable': False, 'minimumNetForce': -0.6571693159426104, 'firstNonpositiveSpeed': 8.0}
+{'power': 350, 'wheelDrive': True, 'helperForce': 60, 'reachable': True, 'minimumNetForce': 59.342830684057404, 'time': 11.01345549297321, 'distance': 49.28611678445987, 'helperWork': 2957.1670070675923, 'clutchHeat': 142.91917677127495}
+{'power': 450, 'wheelDrive': False, 'helperForce': 0, 'reachable': True, 'minimumNetForce': 8.91283068405739, 'time': 34.278901378435606, 'distance': 171.2664247689239, 'helperWork': 0.0, 'clutchHeat': 0.0}
+{'power': 450, 'wheelDrive': False, 'helperForce': 60, 'reachable': True, 'minimumNetForce': 68.9128306840574, 'time': 10.300074864666088, 'distance': 43.949287507911535, 'helperWork': 2636.957250474692, 'clutchHeat': 0.0}
+{'power': 450, 'wheelDrive': True, 'helperForce': 0, 'reachable': True, 'minimumNetForce': 8.91283068405739, 'time': 31.0788009535117, 'distance': 166.46655525461318, 'helperWork': 0.0, 'clutchHeat': 298.09218511133554}
+{'power': 450, 'wheelDrive': True, 'helperForce': 60, 'reachable': True, 'minimumNetForce': 68.9128306840574, 'time': 9.596239779902003, 'distance': 42.90399371882751, 'helperWork': 2574.2396231296507, 'clutchHeat': 159.6676179772349}

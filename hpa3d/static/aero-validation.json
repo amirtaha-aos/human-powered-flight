@@ -1,0 +1,54 @@
+{
+  "version": "HPA-FLOW-1.3",
+  "runAt": "2026-11-28T10:11:51.061Z",
+  "scope": "Numerical verification, not experimental validation. Mesh refinement is reported, not certified converged.",
+  "checks": [
+    {
+      "name": "Actuator momentum and power conservation",
+      "passed": true,
+      "thrust": 29.996791079736443
+    },
+    {
+      "name": "Elliptic circulation analytical induced drag and downwash",
+      "passed": true,
+      "relativeError": 0.006161881174494788,
+      "computedDrag": 0.390295256862172,
+      "analyticDrag": 0.39271512077179516
+    },
+    {
+      "name": "tractor force, moment, symmetry and mesh refinement",
+      "passed": true,
+      "convergence": [
+        10.03319249003201,
+        10.318965320601196,
+        10.457872482944644
+      ],
+      "inducedDrag": 10.457872482944644,
+      "equivalentPedalW": 262.42482547283805
+    },
+    {
+      "name": "pusher force, moment, symmetry and mesh refinement",
+      "passed": true,
+      "convergence": [
+        10.194557226935759,
+        10.481666501475488,
+        10.621927081124491
+      ],
+      "inducedDrag": 10.621927081124491,
+      "equivalentPedalW": 264.3651144726145
+    },
+    {
+      "name": "Propeller-off layouts agree at the same mass/CG",
+      "passed": true
+    },
+    {
+      "name": "Low-speed run is flagged rather than declared flyable",
+      "passed": true,
+      "maxCl": 2.2107799252413107
+    },
+    {
+      "name": "Assumption sensitivity and invalid input rejection",
+      "passed": true
+    }
+  ]
+}

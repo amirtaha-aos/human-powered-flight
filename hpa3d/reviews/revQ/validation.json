@@ -1,0 +1,45 @@
+{
+  "revision": "Q",
+  "deployment": "https://c4c849c3.humanpowerflight.pages.dev",
+  "production": "https://humanpowerflight.pages.dev/",
+  "verifiedAtUtc": "2026-10-17T08:02:41.197008+00:00",
+  "liveCheckCount": 98,
+  "liveStatus": "passed",
+  "localTests": [
+    "authentication regression (five accounts)",
+    "activity security, deduplication, wall-time cap and retention",
+    "clock idle/hidden/unfocused/suspension behavior"
+  ],
+  "browser": {
+    "languages": [
+      "fa",
+      "en"
+    ],
+    "introMobileWidth": 390,
+    "adminMobileWidth": 390,
+    "horizontalOverflow": false,
+    "productionProfessorLogin": true,
+    "productionBilingualIntro": true,
+    "browserLogs": "no errors or warnings",
+    "productionTestSession": "signed out"
+  },
+  "pdfs": {
+    "FA": {
+      "pages": 8,
+      "sha256": "e676e2c7847387a1a9edffd0455ba1f1b03721916f50d2a696c432c3d0ce277f",
+      "visuallyReviewed": true
+    },
+    "EN": {
+      "pages": 8,
+      "sha256": "ad47497cf68a5ffc78e0f04ec9bdbedaad026e85b48d8e38cc271cfd04748fd5",
+      "visuallyReviewed": true
+    }
+  },
+  "timingIsApproximate": true,
+  "retention": "90 days; purge on professor login or admin report request",
+  "liveActivity": {
+    "browserVisitsPersisted": true,
+    "finalMobileFixDeployed": true,
+    "administratorOnlyReport": true
+  }
+}

@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {config,initialFlight,stepFlight} from './flight-physics.mjs';
+import {defaults,configuration,study,groundRun,quoteTotal,parameters} from './design-study.mjs';
+const model=JSON.parse(readFileSync(new URL('../reviews/pusher-revJ-ledger.json',import.meta.url))),ledger=model.mass_properties;
+
+const baseline=study(defaults,ledger),heavy=study({pilot:80},ledger),lessEff=study({etaP:.70},ledger),controls=study({controlsMass:1.1},ledger),tips=study({wingletMass:.5},ledger),light=study({wingMass:10,cd0:.012,etaP:.82},ledger);
+assert.equal(baseline.config.mass,model.flight_mass+baseline.config.wireDelta);assert(baseline.level>259.296);
+assert.equal(heavy.config.mass,model.flight_mass+20+heavy.config.wireDelta);assert(heavy.level>baseline.level);assert(heavy.cg.known<baseline.cg.known);
+assert(lessEff.level>baseline.level);assert(controls.level>baseline.level);assert(tips.level>baseline.level);
+assert(Math.abs(controls.config.mass-(model.flight_mass+.3+controls.config.wireDelta))<1e-9);assert(Math.abs(baseline.cg.known-(ledger.known_cg[0]*ledger.known_mass+baseline.config.wireMass*1.67-.8*1.55)/(ledger.known_mass+baseline.config.wireDelta))<1e-12);
+const extraProp=study({propMass:1.8},ledger);assert(extraProp.cg.known>baseline.cg.known);
+assert(light.level<baseline.level);assert.equal(groundRun({power:0}).liftoff,null);
+const fine=groundRun(defaults,1/240),coarse=groundRun(defaults,1/60);assert(Math.abs(fine.liftoff.distance-coarse.liftoff.distance)<1);
+assert.equal(config.mass,92);assert.equal(config.etaP,.86);
+assert(configuration({pilot:80}).referenceSpeed>configuration(defaults).referenceSpeed);
+assert.throws(()=>parameters({pilot:NaN}));assert.throws(()=>parameters({etaP:1.1}));
+assert.deepEqual(quoteTotal([{quantity:1,unitPrice:''},{quantity:2,unitPrice:30}]),{total:60,missing:1,complete:false});
+assert.equal(quoteTotal([{quantity:1,unitPrice:0}]).complete,true);assert.throws(()=>quoteTotal([{quantity:1,unitPrice:-1}]));
+const report={tests:'PASS: current ledger, mass/CG accounting, physical trends, zero power, timestep convergence, parameter isolation, input bounds, incomplete quotes',baseline,heavy,lessEff,controls,tips,light};
+writeFileSync(new URL('../reviews/revJ-design-study-results.json',import.meta.url),JSON.stringify(report,null,2));
+console.log(report.tests);console.table(Object.fromEntries(Object.entries(report).filter(([k])=>k!=='tests').map(([k,r])=>[k,{mass:r.config.mass,power:r.level,liftoff_m:r.run.liftoff?.distance,CG:r.cg.known}])));

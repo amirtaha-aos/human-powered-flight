@@ -1,0 +1,149 @@
+{
+  "revision": "H",
+  "layouts": {
+    "tractor": {
+      "allocated_empty": 28.2797185533504,
+      "empty_target": 30.963097683631393,
+      "reserve_unallocated": 2.6833791302809935,
+      "equipment_unlocated": 2.0,
+      "known_mass": 88.27971855335039,
+      "total_target": 92.96309768363139,
+      "known_cg": [
+        1.610975436681222,
+        0.0024403474191266104,
+        1.1024945859351445
+      ],
+      "cg_x_bounds": [
+        1.5298162570976803,
+        1.9202527761474173
+      ],
+      "mac": 0.8166666666666667,
+      "mac_le_x": 1.3958333333333335,
+      "known_cg_percent_mac": 26.34393102219042,
+      "drive_mass": 3.3984776459480006,
+      "previous_drive_budget": 2.6,
+      "scenarios": [
+        {
+          "pilot": 55,
+          "mass": 87.96309768363139,
+          "cg_x_bounds": [
+            1.5400373760573838,
+            1.9526670948312814
+          ]
+        },
+        {
+          "pilot": 60,
+          "mass": 92.96309768363139,
+          "cg_x_bounds": [
+            1.5298162570976803,
+            1.9202527761474173
+          ]
+        },
+        {
+          "pilot": 80,
+          "mass": 112.96309768363139,
+          "cg_x_bounds": [
+            1.4979799741371547,
+            1.8192901099598295
+          ]
+        }
+      ],
+      "approved_cg_limits": null,
+      "study_centroids": {
+        "pilot": 1.35,
+        "propeller": -0.4,
+        "controls": 2.14375,
+        "wing": 1.705
+      },
+      "status": "preliminary_unclosed",
+      "notes": "حدود CG فقط اثر محل نامعلوم ذخیره و تجهیزات در x=۰ تا ۷٫۷۵ m را نشان می‌دهد؛ خطای سایر جرم‌ها و مراکز جرم در آن منظور نشده است.",
+      "wheel_drive": {
+        "installed": true,
+        "ratio": 2.0,
+        "driver_teeth": 40,
+        "driven_teeth": 20,
+        "pitch": 0.0127,
+        "radius": 0.18,
+        "efficiency": 0.9,
+        "share": 0.3,
+        "traction_coefficient": 0.5,
+        "normal_fraction": 0.45,
+        "clutch": "controlled slipping clutch + hub freewheel",
+        "mass": 0.9003642789644756,
+        "chain_length": 2.253642789644755
+      }
+    },
+    "pusher": {
+      "allocated_empty": 28.42754825063722,
+      "empty_target": 31.110927380918213,
+      "reserve_unallocated": 2.6833791302809935,
+      "equipment_unlocated": 2.0,
+      "known_mass": 88.42754825063722,
+      "total_target": 93.11092738091821,
+      "known_cg": [
+        1.8077391822732352,
+        0.0024362677422908167,
+        1.1069697480886125
+      ],
+      "cg_x_bounds": [
+        1.716811852931816,
+        2.1066284864960965
+      ],
+      "mac": 0.8166666666666667,
+      "mac_le_x": 1.3958333333333335,
+      "known_cg_percent_mac": 50.43745089060021,
+      "drive_mass": 4.40483068034212,
+      "previous_drive_budget": 2.6,
+      "scenarios": [
+        {
+          "pilot": 55,
+          "mass": 88.11092738091821,
+          "cg_x_bounds": [
+            1.7376271969439172,
+            2.149564618766335
+          ]
+        },
+        {
+          "pilot": 60,
+          "mass": 93.11092738091821,
+          "cg_x_bounds": [
+            1.716811852931816,
+            2.1066284864960965
+          ]
+        },
+        {
+          "pilot": 80,
+          "mass": 113.11092738091821,
+          "cg_x_bounds": [
+            1.6519530702438232,
+            1.9728432715719828
+          ]
+        }
+      ],
+      "approved_cg_limits": null,
+      "study_centroids": {
+        "pilot": 1.35,
+        "propeller": 7.65,
+        "controls": 2.14375,
+        "wing": 1.705
+      },
+      "status": "preliminary_unclosed",
+      "notes": "حدود CG فقط اثر محل نامعلوم ذخیره و تجهیزات در x=۰ تا ۷٫۷۵ m را نشان می‌دهد؛ خطای سایر جرم‌ها و مراکز جرم در آن منظور نشده است.",
+      "wheel_drive": {
+        "installed": true,
+        "ratio": 2.0,
+        "driver_teeth": 40,
+        "driven_teeth": 20,
+        "pitch": 0.0127,
+        "radius": 0.18,
+        "efficiency": 0.9,
+        "share": 0.3,
+        "traction_coefficient": 0.5,
+        "normal_fraction": 0.35660074338796816,
+        "clutch": "controlled slipping clutch + hub freewheel",
+        "mass": 0.9003642789644756,
+        "chain_length": 2.253642789644755
+      }
+    }
+  }
+}

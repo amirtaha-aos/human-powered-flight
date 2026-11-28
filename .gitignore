@@ -1,0 +1,46 @@
+# Dependencies and local runtimes
+node_modules/
+.venv*/
+.deps/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+.mpl/
+mplconfig/
+font-cache/
+fontcache/
+# Personal configuration, accounts and databases
+.env
+.env.*
+!.env.example
+.dev.vars*
+.wrangler/
+*accounts-private*
+*PRIVATE*
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.p12
+*.pfx
+*cookies*
+*session-token*
+# Never commit generated authenticated worker/account seeds
+/output/hpa_private_site/
+/output/hpa_free_site/
+_worker.js
+.hpa-static-export
+/tmp/hpa-auth-preview*
+/tmp/hpa-admin-preview*
+/tmp/test-run*
+/tmp/ci-*
+# Downloaded dependencies, paper copies and generated native outputs
+/simulation/hpa-measurements-20261016/tools/
+/simulation/hpa-measurements-20261016/papers/
+*.xpl
+*.app/
+*.dmg
+*.zip
+BNazanin.ttf

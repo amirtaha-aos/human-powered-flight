@@ -1,0 +1,11 @@
+{
+  "duration_seconds": 720,
+  "spoken_word_count": 1250,
+  "full_pdf_pages": 11,
+  "cue_pdf_pages": 1,
+  "all_rendered_pages_visually_reviewed": true,
+  "persian_font": "B Nazanin",
+  "source": "Current local panel source and recalculated model outputs",
+  "live_browser_interaction_verified": false,
+  "panel_modified_for_this_request": false
+}

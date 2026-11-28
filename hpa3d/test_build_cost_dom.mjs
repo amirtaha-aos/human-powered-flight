@@ -1,0 +1,71 @@
+// DOM integration test only: does not claim browser layout/visual verification.
+// npm --prefix /tmp/hpa-build-cost-qa install --ignore-scripts jsdom@26.1.0
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);
+const {JSDOM}=require(process.env.HPA_JSDOM_PATH||'jsdom');
+const root=new URL('./static/',import.meta.url);
+const dom=new JSDOM(readFileSync(new URL('business.html',root),'utf8'),{url:'https://example.test/business?lang=fa'});
+for(const key of ['document','location','localStorage','history','NodeFilter'])globalThis[key]=dom.window[key];
+globalThis.fetch=async path=>({ok:true,json:async()=>JSON.parse(readFileSync(new URL(path,root)))});
+const $=s=>document.querySelector(s),event=type=>new dom.window.Event(type,{bubbles:true});
+const change=(selector,value)=>{const el=$(selector);el.value=String(value);el.dispatchEvent(event('change'));};
+const checks=[];
+function check(condition,name){assert.ok(condition,name);checks.push(name);}
+
+await import('./static/business-ui.js');
+check(document.documentElement.dir==='rtl','Persian page direction');
+check($('#build-title').textContent.includes('هزینهٔ ساخت'),'Persian section rendered through the real business entry point');
+check(document.querySelectorAll('[data-material]').length===4,'Four material choices rendered');
+check(document.querySelectorAll('[data-material][aria-pressed=true]').length===1,'One accessible selected material');
+check($('#build-summary').textContent.includes('۱۰۳٬۵۰۰'),'Persian baseline 103,500');
+check($('[data-aircraft-cost="parts"]').textContent.includes('۳۰٬۰۰۰'),'Aircraft parts subtotal visible in Persian');
+check($('[data-aircraft-cost="direct"]').textContent.includes('۶۸٬۰۰۰'),'Aircraft direct build estimate visible in Persian');
+check(document.querySelectorAll('[data-aircraft-route]').length===4,'All four aircraft-only estimates shown');
+check($('.build-aircraft-bridge').textContent.includes('۹٬۰۰۰'),'Difference from factory payroll reconciled on page');
+const financeBefore=$('#kpis').textContent;
+change('#build-units',1);
+check($('#build-summary').textContent.includes('۵۱۳٬۰۰۰'),'One-unit cost includes retained payroll');
+check($('[data-aircraft-cost="direct"]').textContent.includes('۶۸٬۰۰۰'),'Aircraft direct build subtotal does not acquire idle team payroll');
+check($('#kpis').textContent===financeBefore,'Manufacturing controls leave academy finances alone');
+change('#business-language','en');
+check(document.documentElement.dir==='ltr','English page direction');
+check($('#build-units').value==='1','Inputs survive language switching');
+check($('#build-summary').textContent.includes('513,000'),'English currency renders');
+check($('a[href="#build-cost"]').textContent==='Aircraft build cost','Navigation translation switches');
+check($('#aircraft-only-title').textContent==='Just the aircraft.','Aircraft-only heading switches to English');
+check($('[data-aircraft-cost="parts"]').textContent.includes('30,000'),'Aircraft-only currency switches to English');
+$('[data-build-action="reset"]').click();
+check($('#build-units').value==='8','Reset restores input');
+check($('#build-summary').textContent.includes('103,500'),'Reset restores cost');
+$('[data-material="carbon"]').click();
+check($('#build-summary').textContent.includes('122,500'),'Selecting carbon recalculates');
+check($('[data-aircraft-cost="parts"]').textContent.includes('38,000')&&$('[data-aircraft-cost="direct"]').textContent.includes('84,750'),'Aircraft-only estimates follow material selection');
+check($('#build-summary').textContent.includes('108,000'),'Negative annual surplus stays visible');
+check(document.activeElement.dataset.material==='carbon','Selection retains keyboard focus');
+change('#build-procurementChange',25);
+check($('#build-summary').textContent.includes('136,250'),'Procurement controls update external cost only');
+check($('[data-aircraft-cost="direct"]').textContent.includes('97,500'),'Aircraft-only subtotal follows procurement stress');
+const lastValid=$('#build-summary').textContent;
+change('#build-units',0);
+check(!$('#build-cost-form').checkValidity(),'Invalid volume is reported by the form');
+check($('#build-summary').textContent===lastValid,'Invalid values do not publish an invalid result');
+change('#build-units',8);
+change('#business-language','fa');
+check($('[data-material="carbon"]').getAttribute('aria-pressed')==='true','Language switch preserves material');
+check($('#build-detail').textContent.includes('رادر و الویتور'),'Breakdown follows no-aileron equipped-aircraft scope');
+check(!$('#build-cost').textContent.includes('undefined')&&!$('#build-cost').textContent.includes('NaN'),'No missing translations or invalid numeric output');
+check(document.querySelectorAll('.build-sources a[href^="https://"]').length===5,'Supplier references present');
+
+// Test both JSON exports without a real browser download or external network.
+const blobs=[];URL.createObjectURL=blob=>{blobs.push(blob);return 'blob:test';};URL.revokeObjectURL=()=>{};
+dom.window.HTMLAnchorElement.prototype.click=function(){};
+$('[data-build-action="export"]').click();
+const build=JSON.parse(await blobs.at(-1).text());
+check(build.selected==='carbon'&&build.results[0].input.procurementChange===25,'Manufacturing export uses current controls');
+check(build.results.find(r=>r.id==='carbon').aircraftOnly.directBuildCost===97500,'Manufacturing export includes aircraft-only scope and costs');
+$('#export-model').click();
+const all=JSON.parse(await blobs.at(-1).text());
+check(all.aircraftManufacturing.selected==='carbon'&&Number.isFinite(all.result.cash),'Business export includes independent manufacturing snapshot');
+console.log(JSON.stringify({type:'DOM integration, not visual browser QA',passed:checks.length,checks},null,2));

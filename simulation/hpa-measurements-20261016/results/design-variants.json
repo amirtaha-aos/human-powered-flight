@@ -1,0 +1,98 @@
+[
+  {
+    "mass": 117.62600903246309,
+    "ncrit": 9,
+    "wireDragFactor": 1,
+    "pedalPower": 291.6315789473684,
+    "rpm": 166.8,
+    "drag": 29.374770837240753
+  },
+  {
+    "mass": 117.62600903246309,
+    "ncrit": 9,
+    "wireDragFactor": 0.5,
+    "pedalPower": 275.10526315789474,
+    "rpm": 164.8,
+    "drag": 27.645952840018374
+  },
+  {
+    "mass": 117.62600903246309,
+    "ncrit": "trip05",
+    "wireDragFactor": 1,
+    "pedalPower": 475.2105263157895,
+    "rpm": 189.3,
+    "drag": 46.92058631093765
+  },
+  {
+    "mass": 117.62600903246309,
+    "ncrit": "trip05",
+    "wireDragFactor": 0.5,
+    "pedalPower": 457.3157894736842,
+    "rpm": 187.6,
+    "drag": 45.19176831371527
+  },
+  {
+    "mass": 113.62600903246309,
+    "ncrit": 9,
+    "wireDragFactor": 1,
+    "pedalPower": 285.94736842105266,
+    "rpm": 166.1,
+    "drag": 28.77319412075867
+  },
+  {
+    "mass": 113.62600903246309,
+    "ncrit": 9,
+    "wireDragFactor": 0.5,
+    "pedalPower": 269.3157894736842,
+    "rpm": 164.1,
+    "drag": 27.044376123536292
+  },
+  {
+    "mass": 113.62600903246309,
+    "ncrit": "trip05",
+    "wireDragFactor": 1,
+    "pedalPower": 454.3684210526316,
+    "rpm": 187.3,
+    "drag": 44.90019742712975
+  },
+  {
+    "mass": 113.62600903246309,
+    "ncrit": "trip05",
+    "wireDragFactor": 0.5,
+    "pedalPower": 436.5789473684211,
+    "rpm": 185.6,
+    "drag": 43.17137942990737
+  },
+  {
+    "mass": 109.62600903246309,
+    "ncrit": 9,
+    "wireDragFactor": 1,
+    "pedalPower": 280.2631578947369,
+    "rpm": 165.5,
+    "drag": 28.189980042401874
+  },
+  {
+    "mass": 109.62600903246309,
+    "ncrit": 9,
+    "wireDragFactor": 0.5,
+    "pedalPower": 263.7368421052632,
+    "rpm": 163.5,
+    "drag": 26.461162045179496
+  },
+  {
+    "mass": 109.62600903246309,
+    "ncrit": "trip05",
+    "wireDragFactor": 1,
+    "pedalPower": 434.89473684210526,
+    "rpm": 185.4,
+    "drag": 43.005267397750224
+  },
+  {
+    "mass": 109.62600903246309,
+    "ncrit": "trip05",
+    "wireDragFactor": 0.5,
+    "pedalPower": 417.1052631578948,
+    "rpm": 183.7,
+    "drag": 41.276449400527845
+  }
+]

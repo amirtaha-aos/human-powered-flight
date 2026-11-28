@@ -1,0 +1,36 @@
+{
+  "deployment": "https://d1d17ed9.humanpowerflight.pages.dev",
+  "checks": [
+    {
+      "path": "/login?lang=fa",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/login?lang=en",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/admin/feedback",
+      "status": 401,
+      "passed": true
+    },
+    {
+      "path": "/auth/me",
+      "status": 401,
+      "passed": true
+    },
+    {
+      "path": "/feedback-ui.js",
+      "status": 401,
+      "passed": true
+    },
+    {
+      "path": "/feedback-ui.css",
+      "status": 401,
+      "passed": true
+    }
+  ],
+  "production_writes": 0
+}

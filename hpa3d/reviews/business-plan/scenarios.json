@@ -1,0 +1,742 @@
+{
+  "base": {
+    "lines": [
+      {
+        "name": "Discovery simulator",
+        "qty": 1800,
+        "price": 120,
+        "variable": 30,
+        "revenue": 216000,
+        "direct": 54000,
+        "contribution": 162000
+      },
+      {
+        "name": "Ground readiness course",
+        "qty": 180,
+        "price": 900,
+        "variable": 250,
+        "revenue": 162000,
+        "direct": 45000,
+        "contribution": 117000
+      },
+      {
+        "name": "Corporate STEM day",
+        "qty": 24,
+        "price": 4500,
+        "variable": 1500,
+        "revenue": 108000,
+        "direct": 36000,
+        "contribution": 72000
+      },
+      {
+        "name": "Sponsorship target",
+        "qty": 1,
+        "price": 50000,
+        "variable": 0,
+        "revenue": 50000,
+        "direct": 0,
+        "contribution": 50000
+      },
+      {
+        "name": "Conditional flight programme",
+        "qty": 0,
+        "price": 900,
+        "variable": 400,
+        "revenue": 0,
+        "direct": 0,
+        "contribution": 0
+      }
+    ],
+    "revenue": 536000,
+    "direct": 135000,
+    "contribution": 401000,
+    "fixed": 260000,
+    "replacement": 20000,
+    "ebitda": 141000,
+    "cash": 121000,
+    "initial": 650000,
+    "years": [
+      {
+        "year": 1,
+        "revenue": 187600,
+        "contribution": 140350,
+        "ebitda": -67650,
+        "cash": -87650,
+        "cumulative": -737650
+      },
+      {
+        "year": 2,
+        "revenue": 321600,
+        "contribution": 240600,
+        "ebitda": 6600,
+        "cash": -13400,
+        "cumulative": -751050
+      },
+      {
+        "year": 3,
+        "revenue": 455600,
+        "contribution": 340850,
+        "ebitda": 80850,
+        "cash": 60850,
+        "cumulative": -690200
+      },
+      {
+        "year": 4,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": -569200
+      },
+      {
+        "year": 5,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": -448200
+      },
+      {
+        "year": 6,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": -327200
+      },
+      {
+        "year": 7,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": -206200
+      },
+      {
+        "year": 8,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": -85200
+      },
+      {
+        "year": 9,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": 35800
+      },
+      {
+        "year": 10,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": 156800
+      }
+    ],
+    "npv": -302574.09546826215,
+    "payback": 8.704132231404959,
+    "peak": 751050,
+    "stationHours": 3432,
+    "usedHours": 2664,
+    "flights": 0,
+    "breakEvenRevenue": 347531.17206982546,
+    "cashBreakEvenRevenue": 374264.3391521197,
+    "capacityLimited": false
+  },
+  "ground": {
+    "lines": [
+      {
+        "name": "Discovery simulator",
+        "qty": 1800,
+        "price": 120,
+        "variable": 30,
+        "revenue": 216000,
+        "direct": 54000,
+        "contribution": 162000
+      },
+      {
+        "name": "Ground readiness course",
+        "qty": 180,
+        "price": 900,
+        "variable": 250,
+        "revenue": 162000,
+        "direct": 45000,
+        "contribution": 117000
+      },
+      {
+        "name": "Corporate STEM day",
+        "qty": 24,
+        "price": 4500,
+        "variable": 1500,
+        "revenue": 108000,
+        "direct": 36000,
+        "contribution": 72000
+      },
+      {
+        "name": "Sponsorship target",
+        "qty": 1,
+        "price": 50000,
+        "variable": 0,
+        "revenue": 50000,
+        "direct": 0,
+        "contribution": 50000
+      },
+      {
+        "name": "Conditional flight programme",
+        "qty": 0,
+        "price": 900,
+        "variable": 400,
+        "revenue": 0,
+        "direct": 0,
+        "contribution": 0
+      }
+    ],
+    "revenue": 536000,
+    "direct": 135000,
+    "contribution": 401000,
+    "fixed": 260000,
+    "replacement": 20000,
+    "ebitda": 141000,
+    "cash": 121000,
+    "initial": 160000,
+    "years": [
+      {
+        "year": 1,
+        "revenue": 187600,
+        "contribution": 140350,
+        "ebitda": -67650,
+        "cash": -87650,
+        "cumulative": -247650
+      },
+      {
+        "year": 2,
+        "revenue": 321600,
+        "contribution": 240600,
+        "ebitda": 6600,
+        "cash": -13400,
+        "cumulative": -261050
+      },
+      {
+        "year": 3,
+        "revenue": 455600,
+        "contribution": 340850,
+        "ebitda": 80850,
+        "cash": 60850,
+        "cumulative": -200200
+      },
+      {
+        "year": 4,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": -79200
+      },
+      {
+        "year": 5,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": 41800
+      },
+      {
+        "year": 6,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": 162800
+      },
+      {
+        "year": 7,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": 283800
+      },
+      {
+        "year": 8,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": 404800
+      },
+      {
+        "year": 9,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": 525800
+      },
+      {
+        "year": 10,
+        "revenue": 536000,
+        "contribution": 401000,
+        "ebitda": 141000,
+        "cash": 121000,
+        "cumulative": 646800
+      }
+    ],
+    "npv": 187425.90453173773,
+    "payback": 4.654545454545454,
+    "peak": 261050,
+    "stationHours": 3432,
+    "usedHours": 2664,
+    "flights": 0,
+    "breakEvenRevenue": 347531.17206982546,
+    "cashBreakEvenRevenue": 374264.3391521197,
+    "capacityLimited": false
+  },
+  "flight": {
+    "lines": [
+      {
+        "name": "Discovery simulator",
+        "qty": 1800,
+        "price": 120,
+        "variable": 30,
+        "revenue": 216000,
+        "direct": 54000,
+        "contribution": 162000
+      },
+      {
+        "name": "Ground readiness course",
+        "qty": 180,
+        "price": 900,
+        "variable": 250,
+        "revenue": 162000,
+        "direct": 45000,
+        "contribution": 117000
+      },
+      {
+        "name": "Corporate STEM day",
+        "qty": 24,
+        "price": 4500,
+        "variable": 1500,
+        "revenue": 108000,
+        "direct": 36000,
+        "contribution": 72000
+      },
+      {
+        "name": "Sponsorship target",
+        "qty": 1,
+        "price": 50000,
+        "variable": 0,
+        "revenue": 50000,
+        "direct": 0,
+        "contribution": 50000
+      },
+      {
+        "name": "Conditional flight programme",
+        "qty": 160,
+        "price": 900,
+        "variable": 400,
+        "revenue": 144000,
+        "direct": 64000,
+        "contribution": 80000
+      }
+    ],
+    "revenue": 680000,
+    "direct": 199000,
+    "contribution": 481000,
+    "fixed": 260000,
+    "replacement": 20000,
+    "ebitda": 221000,
+    "cash": 201000,
+    "initial": 650000,
+    "years": [
+      {
+        "year": 1,
+        "revenue": 187600,
+        "contribution": 140350,
+        "ebitda": -67650,
+        "cash": -87650,
+        "cumulative": -737650
+      },
+      {
+        "year": 2,
+        "revenue": 321600,
+        "contribution": 240600,
+        "ebitda": 6600,
+        "cash": -13400,
+        "cumulative": -751050
+      },
+      {
+        "year": 3,
+        "revenue": 578000,
+        "contribution": 408850,
+        "ebitda": 148850,
+        "cash": 128850,
+        "cumulative": -622200
+      },
+      {
+        "year": 4,
+        "revenue": 680000,
+        "contribution": 481000,
+        "ebitda": 221000,
+        "cash": 201000,
+        "cumulative": -421200
+      },
+      {
+        "year": 5,
+        "revenue": 680000,
+        "contribution": 481000,
+        "ebitda": 221000,
+        "cash": 201000,
+        "cumulative": -220200
+      },
+      {
+        "year": 6,
+        "revenue": 680000,
+        "contribution": 481000,
+        "ebitda": 221000,
+        "cash": 201000,
+        "cumulative": -19200
+      },
+      {
+        "year": 7,
+        "revenue": 680000,
+        "contribution": 481000,
+        "ebitda": 221000,
+        "cash": 201000,
+        "cumulative": 181800
+      },
+      {
+        "year": 8,
+        "revenue": 680000,
+        "contribution": 481000,
+        "ebitda": 221000,
+        "cash": 201000,
+        "cumulative": 382800
+      },
+      {
+        "year": 9,
+        "revenue": 680000,
+        "contribution": 481000,
+        "ebitda": 221000,
+        "cash": 201000,
+        "cumulative": 583800
+      },
+      {
+        "year": 10,
+        "revenue": 680000,
+        "contribution": 481000,
+        "ebitda": 221000,
+        "cash": 201000,
+        "cumulative": 784800
+      }
+    ],
+    "npv": 5698.302198192912,
+    "payback": 6.095522388059702,
+    "peak": 751050,
+    "stationHours": 3432,
+    "usedHours": 2664,
+    "flights": 160,
+    "breakEvenRevenue": 367567.5675675676,
+    "cashBreakEvenRevenue": 395841.9958419958,
+    "capacityLimited": false
+  },
+  "down": {
+    "lines": [
+      {
+        "name": "Discovery simulator",
+        "qty": 1080,
+        "price": 108,
+        "variable": 34.5,
+        "revenue": 116640,
+        "direct": 37260,
+        "contribution": 79380
+      },
+      {
+        "name": "Ground readiness course",
+        "qty": 108,
+        "price": 810,
+        "variable": 287.5,
+        "revenue": 87480,
+        "direct": 31050,
+        "contribution": 56430
+      },
+      {
+        "name": "Corporate STEM day",
+        "qty": 14,
+        "price": 4050,
+        "variable": 1724.9999999999998,
+        "revenue": 56700,
+        "direct": 24149.999999999996,
+        "contribution": 32550
+      },
+      {
+        "name": "Sponsorship target",
+        "qty": 1,
+        "price": 30000,
+        "variable": 0,
+        "revenue": 30000,
+        "direct": 0,
+        "contribution": 30000
+      },
+      {
+        "name": "Conditional flight programme",
+        "qty": 0,
+        "price": 810,
+        "variable": 459.99999999999994,
+        "revenue": 0,
+        "direct": 0,
+        "contribution": 0
+      }
+    ],
+    "revenue": 290820,
+    "direct": 92460,
+    "contribution": 198360,
+    "fixed": 299000,
+    "replacement": 23000,
+    "ebitda": -100640,
+    "cash": -123640,
+    "initial": 650000,
+    "years": [
+      {
+        "year": 1,
+        "revenue": 101787,
+        "contribution": 69426,
+        "ebitda": -169774,
+        "cash": -192774,
+        "cumulative": -842774
+      },
+      {
+        "year": 2,
+        "revenue": 174492,
+        "contribution": 119016,
+        "ebitda": -150084,
+        "cash": -173084,
+        "cumulative": -1015858
+      },
+      {
+        "year": 3,
+        "revenue": 247197,
+        "contribution": 168606,
+        "ebitda": -130394,
+        "cash": -153394,
+        "cumulative": -1169252
+      },
+      {
+        "year": 4,
+        "revenue": 290820,
+        "contribution": 198360,
+        "ebitda": -100640,
+        "cash": -123640,
+        "cumulative": -1292892
+      },
+      {
+        "year": 5,
+        "revenue": 290820,
+        "contribution": 198360,
+        "ebitda": -100640,
+        "cash": -123640,
+        "cumulative": -1416532
+      },
+      {
+        "year": 6,
+        "revenue": 290820,
+        "contribution": 198360,
+        "ebitda": -100640,
+        "cash": -123640,
+        "cumulative": -1540172
+      },
+      {
+        "year": 7,
+        "revenue": 290820,
+        "contribution": 198360,
+        "ebitda": -100640,
+        "cash": -123640,
+        "cumulative": -1663812
+      },
+      {
+        "year": 8,
+        "revenue": 290820,
+        "contribution": 198360,
+        "ebitda": -100640,
+        "cash": -123640,
+        "cumulative": -1787452
+      },
+      {
+        "year": 9,
+        "revenue": 290820,
+        "contribution": 198360,
+        "ebitda": -100640,
+        "cash": -123640,
+        "cumulative": -1911092
+      },
+      {
+        "year": 10,
+        "revenue": 290820,
+        "contribution": 198360,
+        "ebitda": -100640,
+        "cash": -123640,
+        "cumulative": -2034732
+      }
+    ],
+    "npv": -1470915.1245220779,
+    "payback": null,
+    "peak": 2034732,
+    "stationHours": 3432,
+    "usedHours": 1596,
+    "flights": 0,
+    "breakEvenRevenue": 438370.53841500304,
+    "cashBreakEvenRevenue": 472091.349062311,
+    "capacityLimited": false
+  },
+  "up": {
+    "lines": [
+      {
+        "name": "Discovery simulator",
+        "qty": 2310,
+        "price": 132,
+        "variable": 30,
+        "revenue": 304920,
+        "direct": 69300,
+        "contribution": 235620
+      },
+      {
+        "name": "Ground readiness course",
+        "qty": 234,
+        "price": 990.0000000000001,
+        "variable": 250,
+        "revenue": 231660.00000000003,
+        "direct": 58500,
+        "contribution": 173160.00000000003
+      },
+      {
+        "name": "Corporate STEM day",
+        "qty": 31,
+        "price": 4950,
+        "variable": 1500,
+        "revenue": 153450,
+        "direct": 46500,
+        "contribution": 106950
+      },
+      {
+        "name": "Sponsorship target",
+        "qty": 1,
+        "price": 65000,
+        "variable": 0,
+        "revenue": 65000,
+        "direct": 0,
+        "contribution": 65000
+      },
+      {
+        "name": "Conditional flight programme",
+        "qty": 0,
+        "price": 990.0000000000001,
+        "variable": 400,
+        "revenue": 0,
+        "direct": 0,
+        "contribution": 0
+      }
+    ],
+    "revenue": 755030,
+    "direct": 174300,
+    "contribution": 580730,
+    "fixed": 260000,
+    "replacement": 20000,
+    "ebitda": 320730,
+    "cash": 300730,
+    "initial": 650000,
+    "years": [
+      {
+        "year": 1,
+        "revenue": 264260.5,
+        "contribution": 203255.5,
+        "ebitda": -4744.5,
+        "cash": -24744.5,
+        "cumulative": -674744.5
+      },
+      {
+        "year": 2,
+        "revenue": 453018,
+        "contribution": 348438,
+        "ebitda": 114438,
+        "cash": 94438,
+        "cumulative": -580306.5
+      },
+      {
+        "year": 3,
+        "revenue": 641775.5,
+        "contribution": 493620.5,
+        "ebitda": 233620.5,
+        "cash": 213620.5,
+        "cumulative": -366686
+      },
+      {
+        "year": 4,
+        "revenue": 755030,
+        "contribution": 580730,
+        "ebitda": 320730,
+        "cash": 300730,
+        "cumulative": -65956
+      },
+      {
+        "year": 5,
+        "revenue": 755030,
+        "contribution": 580730,
+        "ebitda": 320730,
+        "cash": 300730,
+        "cumulative": 234774
+      },
+      {
+        "year": 6,
+        "revenue": 755030,
+        "contribution": 580730,
+        "ebitda": 320730,
+        "cash": 300730,
+        "cumulative": 535504
+      },
+      {
+        "year": 7,
+        "revenue": 755030,
+        "contribution": 580730,
+        "ebitda": 320730,
+        "cash": 300730,
+        "cumulative": 836234
+      },
+      {
+        "year": 8,
+        "revenue": 755030,
+        "contribution": 580730,
+        "ebitda": 320730,
+        "cash": 300730,
+        "cumulative": 1136964
+      },
+      {
+        "year": 9,
+        "revenue": 755030,
+        "contribution": 580730,
+        "ebitda": 320730,
+        "cash": 300730,
+        "cumulative": 1437694
+      },
+      {
+        "year": 10,
+        "revenue": 755030,
+        "contribution": 580730,
+        "ebitda": 320730,
+        "cash": 300730,
+        "cumulative": 1738424
+      }
+    ],
+    "npv": 532131.7983064841,
+    "payback": 4.219319655504938,
+    "peak": 674744.5,
+    "stationHours": 3432,
+    "usedHours": 3432,
+    "flights": 0,
+    "breakEvenRevenue": 338036.2647013242,
+    "cashBreakEvenRevenue": 364039.0542937338,
+    "capacityLimited": true
+  }
+}

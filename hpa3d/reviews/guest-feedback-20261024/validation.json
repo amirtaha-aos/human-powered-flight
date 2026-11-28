@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-24",
+  "production": "https://humanpowerflight.pages.dev",
+  "deployment": "https://d1d17ed9.humanpowerflight.pages.dev",
+  "features": [
+    "No-password guest entry with independent eight-hour sessions",
+    "Guest view of project assets; admin inbox and activity restricted",
+    "Telegram/Bale handle + criticism/suggestion/question",
+    "Private bilingual admin inbox, pagination and new/reviewed status",
+    "CSRF/origin validation, input limits, escaped output, idempotent retries, submission throttling",
+    "FA/EN responsive dialog, draft retention and keyboard isolation"
+  ],
+  "tests": {
+    "guest_feedback_http": 101,
+    "existing_auth": "passed",
+    "existing_activity": "passed",
+    "feedback_DOM": "passed",
+    "auth_UI_DOM": "passed",
+    "browser_visual": "not run: local browser disabled in Work settings",
+    "production_write_flow": "passed after explicit user approval",
+    "production_checks": 29,
+    "test_message": "One explicitly labelled technical test remains in Reviewed"
+  },
+  "source_sha256": {
+    "worker.mjs": "117248aae0e450475ddef8710836f1bc96b625d00441965c446b70cfb6f664db",
+    "feedback-server.inc.js": "baf5e6f9f566aa91934731ab95638dae064b7b9302f23f98a1dc93525b9c87ef",
+    "feedback-ui.js": "aa94a896a54cf9abed1c925fcf8f6f2f3baa00e4965cd08effe27f7dc52d80bd",
+    "feedback-ui.css": "ee5190f202d09bd95f2f438a29ffbc018fa68a3e3007f8edd97151654fa0e4fb",
+    "auth-ui.js": "f9fbd129c9ee1f9c4744eb1e52ab627b18a8887365f59d2d1652d718636d209d",
+    "build.py": "5fca2f0da48d0990e0b678f6d373215acd3c325525bbf1b0ffb469db1db5ea43",
+    "test-feedback.mjs": "cc838835634909c13e1e4bb7d984797ab97bd5e5d9f2b91d0f571c6dbe5043fa"
+  }
+}

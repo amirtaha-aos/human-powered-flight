@@ -1,0 +1,50 @@
+{"case": "current-self", "stop": "ground-contact", "liftoff": {"t": 40.741666666665, "distance": 232.24373424855855, "v": 7.79465406613065, "reserve": 10703.658333335705}, "outcome": {"holdsHeightForThisRun": false, "finalHeightM": 0.019844553848612723, "finalSpeedMps": 7.876701802967158, "last60sHeightSlopeMps": -0.006433396515720577, "sustainedFlightProven": false}, "reserve": 2127.4666666682006}
+{"case": "current-assist", "stop": "ground-contact", "liftoff": {"t": 13.099999999999897, "distance": 60.68582690421195, "v": 7.857716517391257, "reserve": 12438.008333333308}, "outcome": {"holdsHeightForThisRun": false, "finalHeightM": 0.019826623401536736, "finalSpeedMps": 7.8767015774479905, "last60sHeightSlopeMps": -0.006433367683517748, "sustainedFlightProven": false}, "reserve": 3941.283333332478}
+{"case": "ideas80-self", "stop": "horizon", "liftoff": {"t": 34.15833333333204, "distance": 187.13651296683918, "v": 7.673698136490355, "reserve": 11026.241666668655}, "outcome": {"holdsHeightForThisRun": true, "finalHeightM": 5.983743122453741, "finalSpeedMps": 7.959282361218056, "last60sHeightSlopeMps": 0.0006106516765416357, "sustainedFlightProven": false}, "reserve": 3637.0833333346}
+{"case": "ideas80-assist", "stop": "horizon", "liftoff": {"t": 12.241666666666612, "distance": 55.40082080990884, "v": 7.735185573940677, "reserve": 12456.63333333331}, "outcome": {"holdsHeightForThisRun": true, "finalHeightM": 5.996591786375203, "finalSpeedMps": 7.9599631281664145, "last60sHeightSlopeMps": 0.0005885229201381274, "sustainedFlightProven": false}, "reserve": 5134.524999999261}
+{"case": "ideas75-assist", "stop": "horizon", "liftoff": {"t": 12.658333333333255, "distance": 58.22196618483311, "v": 7.717689876952676, "reserve": 12419.383333333306}, "outcome": {"holdsHeightForThisRun": false, "finalHeightM": 1.763138498591556, "finalSpeedMps": 7.7435175897929875, "last60sHeightSlopeMps": -0.0023992494610759084, "sustainedFlightProven": false}, "reserve": 3545.1916666657726}
+{"case": "target80-self", "stop": "horizon", "liftoff": {"t": 30.466666666665578, "distance": 161.95069167132039, "v": 7.690535798882586, "reserve": 11207.133333335107}, "outcome": {"holdsHeightForThisRun": true, "finalHeightM": 6.140969256872339, "finalSpeedMps": 7.9670179485905726, "last60sHeightSlopeMps": 0.0008156336513607593, "sustainedFlightProven": false}, "reserve": 5060.8833333345065}
+{"case": "target80-assist", "stop": "horizon", "liftoff": {"t": 11.899999999999965, "distance": 53.0449906693671, "v": 7.749907592142728, "reserve": 12488.916666666646}, "outcome": {"holdsHeightForThisRun": true, "finalHeightM": 6.570510080220614, "finalSpeedMps": 7.990094353536725, "last60sHeightSlopeMps": 0.000257983370354843, "sustainedFlightProven": false}, "reserve": 6398.541666666051}
+{"case": "target80-fine", "stop": "horizon", "liftoff": {"t": 11.920833333332977, "distance": 53.20876824862947, "v": 7.749822640900434, "reserve": 12483.950000000295}, "outcome": {"holdsHeightForThisRun": true, "finalHeightM": 5.153456480593064, "finalSpeedMps": 7.914500144566078, "last60sHeightSlopeMps": 0.002026923831037997, "sustainedFlightProven": false}, "reserve": 6392.333333339321}
+{"case": "target-pitch-pulse", "stop": "horizon", "liftoff": null, "outcome": {"holdsHeightForThisRun": false, "finalHeightM": 18.91199728371262, "finalSpeedMps": 7.901748203633979, "last60sHeightSlopeMps": 0.0003334514271469478, "sustainedFlightProven": false}, "reserve": 12700.0}
+{"case": "current-trim", "stop": "horizon", "liftoff": null, "outcome": {"holdsHeightForThisRun": false, "finalHeightM": 18.887405930903277, "finalSpeedMps": 8.04227707166018, "last60sHeightSlopeMps": 0.0004956367118300086, "sustainedFlightProven": false}, "reserve": 12135.739144273248}
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.
+
+  The aerodynamic axis system has been set by default to the Lift/Side/Drag system.
+
+  The aerodynamic moment axis system has been set by default to the bodyXYZ system.

@@ -1,0 +1,25 @@
+PLOP
+G
+
+LOAD foil.dat
+PPAR
+N 160
+
+
+PANE
+OPER
+VISC 50000
+MACH 0.025
+VPAR
+N 9
+
+ITER 180
+PACC
+polar.txt
+
+ASEQ 0 -6 -0.5
+INIT
+ASEQ 0 14 0.5
+PACC
+
+QUIT

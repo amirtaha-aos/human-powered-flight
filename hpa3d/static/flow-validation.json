@@ -1,0 +1,37 @@
+{
+  "version": "HPA-FLOW-1.3",
+  "runAt": "2026-11-28T10:12:00.220Z",
+  "scope": "Numerical verification only. Pod boundary correction is one-way; viscous and near-wing surface flow are not solved.",
+  "checks": [
+    {
+      "name": "Propeller continuity away from axis and at centreline",
+      "passed": true,
+      "maxDivergence": 7.771127491507102e-11
+    },
+    {
+      "name": "Interior-source sphere agrees with analytic potential flow",
+      "passed": true,
+      "maximumAbsoluteVelocityError": 0.000001959614279679613,
+      "freestream": 1
+    },
+    {
+      "name": "Actual pod boundary refinement and zero net source",
+      "passed": true,
+      "coarseAreaWeightedRMS": 0.08153510438301985,
+      "fineAreaWeightedRMS": 0.05432810540280225,
+      "maximumLocalResidual": 0.684540676473181,
+      "note": "Local corner errors remain large; not a converged surface solution."
+    },
+    {
+      "name": "Adaptive trajectory refinement, pod exclusion and finite values",
+      "passed": true,
+      "crossingDifferenceMetres": 0.000023313284948815403,
+      "maxEstimatedLocalError": 0.000048702022494318,
+      "fieldDivergence": 8.137657214746241e-9
+    },
+    {
+      "name": "Unresolved wing and tail interiors are excluded, not visually penetrated",
+      "passed": true
+    }
+  ]
+}

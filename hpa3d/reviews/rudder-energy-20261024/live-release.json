@@ -1,0 +1,28 @@
+{
+  "url": "https://humanpowerflight.pages.dev",
+  "deployment": "https://5a51dc09.humanpowerflight.pages.dev",
+  "date": "2026-10-24",
+  "checks": [
+    "anonymous studio redirects to login",
+    "protected /rudder-dynamics.mjs",
+    "protected /flight-readout.mjs",
+    "protected /models/pusher-refined.json",
+    "existing admin sign-in",
+    "admin identity",
+    "live bytes match index.html",
+    "live bytes match app.js",
+    "live bytes match style.css",
+    "live bytes match flight-physics.mjs",
+    "live bytes match flight-scenario.mjs",
+    "live bytes match rudder-dynamics.mjs",
+    "live bytes match flight-readout.mjs",
+    "live bytes match airport.js",
+    "live bytes match airframe-guide.js",
+    "live bytes match design-study-ui.js",
+    "live bytes match models/pusher.json",
+    "live bytes match models/tractor.json",
+    "live bytes match models/pusher-refined.json",
+    "live bytes match models/tractor-refined.json",
+    "verification admin session closed"
+  ]
+}

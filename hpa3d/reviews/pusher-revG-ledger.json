@@ -1,0 +1,61 @@
+{
+  "layout": "pusher",
+  "flight_mass": 92,
+  "mass_properties": {
+    "allocated_empty": 27.316620869719006,
+    "empty_target": 30.0,
+    "reserve_unallocated": 2.6833791302809935,
+    "equipment_unlocated": 2.0,
+    "known_mass": 87.316620869719,
+    "total_target": 92.0,
+    "known_cg": [
+      1.8186399192899176,
+      0.0018438642997903054,
+      1.1123692447271951
+    ],
+    "cg_x_bounds": [
+      1.7260596992518926,
+      2.120583484683172
+    ],
+    "mac": 0.8166666666666667,
+    "mac_le_x": 1.3958333333333335,
+    "known_cg_percent_mac": 51.77223501509194,
+    "drive_mass": 3.366620869719006,
+    "previous_drive_budget": 2.6,
+    "scenarios": [
+      {
+        "pilot": 55,
+        "mass": 87.0,
+        "cg_x_bounds": [
+          1.7476723256456794,
+          2.1648698918488716
+        ]
+      },
+      {
+        "pilot": 60,
+        "mass": 92.0,
+        "cg_x_bounds": [
+          1.7260596992518926,
+          2.120583484683172
+        ]
+      },
+      {
+        "pilot": 80,
+        "mass": 112.0,
+        "cg_x_bounds": [
+          1.6589061815283404,
+          1.9829792909897483
+        ]
+      }
+    ],
+    "approved_cg_limits": null,
+    "study_centroids": {
+      "pilot": 1.35,
+      "propeller": 7.65,
+      "controls": 2.14375,
+      "wing": 1.705
+    },
+    "status": "preliminary_unclosed",
+    "notes": "حدود CG فقط اثر محل نامعلوم ذخیره و تجهیزات در x=۰ تا ۷٫۷۵ m را نشان می‌دهد؛ خطای سایر جرم‌ها و مراکز جرم در آن منظور نشده است."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "revision": "O",
+  "id": "refined",
+  "parameters": {"span": 32, "area": 28, "wallMM": 0.8, "braceCount": 1, "braceFractions": [0.65], "cableDiameterMM": 3.5, "currentPointedTip": true},
+  "selection": "Lower required power with unchanged aerodynamic and material assumptions; improved combined-stress and deflection screen. Not flight-ready.",
+  "search": {"cases": 1905, "minimum_nominal_static_margin": 0.05, "preferred_combined_stress_MPa": 160},
+  "unverified": ["laminate allowables", "buckling", "torsion", "joint and wire termination strength", "flutter", "installed propeller performance", "measured pilot endurance", "mass and CG closure"]
+}

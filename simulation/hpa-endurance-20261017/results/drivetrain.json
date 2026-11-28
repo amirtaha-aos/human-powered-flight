@@ -1,0 +1,10 @@
+{
+  "cadenceRPM": 100,
+  "wheelRadius": 0.14,
+  "wheelRatio": 2,
+  "freewheelCrossoverSpeed": 2.932153143350474,
+  "wheelRatioFor8mps": 5.456740906007839,
+  "pedalTorque301W": 28.743382722396298,
+  "pedalTorque450W": 42.97183463481174,
+  "crankLengthAssumption": 0.17
+}

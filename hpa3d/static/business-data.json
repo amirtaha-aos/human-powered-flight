@@ -1,0 +1,653 @@
+{
+  "date": "2026-10-17",
+  "currency": "EUR",
+  "title": "Human Power Flight | Venture Plan",
+  "sources": [
+    {
+      "id": "ukreg",
+      "title": "CAA aircraft registration fees",
+      "url": "https://www.caa.co.uk/Aircraft-register/Registration-information/Registration-forms-and-fees/"
+    },
+    {
+      "id": "uktest",
+      "title": "CAA CAP 1220, edition 3: experimental E Conditions",
+      "url": "https://www.caa.co.uk/publication/download/15201"
+    },
+    {
+      "id": "uk70",
+      "title": "CAA wheeled sub-70 kg exemption context",
+      "url": "https://www.caa.co.uk/general-aviation/ga-flight-operations/paramotors-and-powered-hang-gliders/"
+    },
+    {
+      "id": "ukcompany",
+      "title": "Companies House fees, September 2026",
+      "url": "https://www.gov.uk/government/publications/companies-house-fees/companies-house-fees"
+    },
+    {
+      "id": "nlreg",
+      "title": "ILT: MLA operation and restrictions",
+      "url": "https://www.ilent.nl/onderwerpen/luchtvaart/recreatieve-luchtvaart/regels-per-toesteltype/micro-light-aeroplanes"
+    },
+    {
+      "id": "nlfees",
+      "title": "ILT: aviation applications and tariff schedule",
+      "url": "https://www.ilent.nl/onderwerpen/luchtvaart/vergunningen-luchtvaart"
+    },
+    {
+      "id": "nlcompany",
+      "title": "KVK: 2026 business registration fee",
+      "url": "https://www.kvk.nl/en/registration/registration-fee/"
+    },
+    {
+      "id": "nlcycle",
+      "title": "CBS: Netherlands cycling, 2023 travel data",
+      "url": "https://www.cbs.nl/nl-nl/visualisaties/verkeer-en-vervoer/personen/fietsen"
+    },
+    {
+      "id": "dkcycle",
+      "title": "Denmark: cycling culture",
+      "url": "https://denmark.dk/people-and-culture/biking/"
+    },
+    {
+      "id": "dkfees",
+      "title": "Danish aviation authority: fees",
+      "url": "https://www.trafikstyrelsen.dk/luftfart/gebyrer-afgifter-og-takster/gebyrer-og-afgifter"
+    },
+    {
+      "id": "dkcompany",
+      "title": "Danish Business Authority: fees, 15 October 2026",
+      "url": "https://erhvervsstyrelsen.dk/gebyrer-og-takster"
+    },
+    {
+      "id": "decycle",
+      "title": "BMV: Cycling Monitor 2025",
+      "url": "https://www.bmv.de/SharedDocs/EN/Articles/StV/Cycling/cycling-monitor.html"
+    },
+    {
+      "id": "delaw",
+      "title": "Germany: LuftVZO",
+      "url": "https://www.gesetze-im-internet.de/luftvzo/"
+    },
+    {
+      "id": "uslaw",
+      "title": "eCFR: 14 CFR Part 103",
+      "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-103"
+    },
+    {
+      "id": "insurance",
+      "title": "EU Regulation 785/2004, scope and Article 7",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32004R0785"
+    },
+    {
+      "id": "broker",
+      "title": "Visicover: declared aircraft uses and special cover",
+      "url": "https://visicover.com/uk/faq/about-my-aircraft-policy/what-are-the-aircraft-use-options/"
+    },
+    {
+      "id": "helmet",
+      "title": "Icaro Nerv 2.0: EN 966 and mass",
+      "url": "https://www.icaro-helmets.com/Products/Helmets/Nerv2/Nerv2.htm"
+    },
+    {
+      "id": "helmetprice",
+      "title": "Icaro price list, 16 March 2026",
+      "url": "https://shop.icaro2000.com/CatPricePDF/109/0"
+    },
+    {
+      "id": "hpa",
+      "title": "University of Southampton: SUMPAC history",
+      "url": "https://www.southampton.ac.uk/engineering/about/making-history/sumpac.page"
+    },
+    {
+      "id": "cp",
+      "title": "Chorley et al.: critical power / W-prime study",
+      "url": "https://doi.org/10.1007/s00421-020-04459-6"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United Kingdom",
+      "fit": "Development partner first",
+      "market": "Existing human-powered-flight heritage and university ecosystem; cycling-club demand still needs a paid pilot study.",
+      "company": "GBP 100 online incorporation. Share capital, advice and recurring filings are separate.",
+      "aviation": "GBP 98 registration if this registration route applies; GBP 73 initial E Conditions acknowledgement. These are administrative line items, not a complete approval price.",
+      "route": "We will obtain written CAA classification and agree a commercial operating route. We will use E Conditions for the relevant test phase and treat retail flight permissions separately.",
+      "budget": "EUR 20k-60k preliminary regulatory / legal / dossier allowance; excludes structural tests, redesign, insurance and land. Professional-service planning estimate.",
+      "sources": [
+        "ukreg",
+        "uktest",
+        "uk70",
+        "ukcompany",
+        "hpa"
+      ]
+    },
+    {
+      "name": "Netherlands",
+      "fit": "Ground academy / cycling partnerships",
+      "market": "CBS reports 27% of trips by bicycle in 2023. This indicates cultural fit, not the number of people able or willing to fly an HPA.",
+      "company": "EUR 85.15 KVK first registration. A BV also needs notarial work and other setup costs.",
+      "aviation": "We will obtain the applicable registration and operating tariff after aircraft classification; our professional-service allowance below is budgeted separately.",
+      "route": "We will agree HPA classification with ILT and select a lawful operating model for our paid services, accounting for the restrictions on MLA reward and aerial work.",
+      "budget": "EUR 25k-70k regulatory / legal / dossier allowance. Planning estimate only; excludes testing and redesign.",
+      "sources": [
+        "nlcycle",
+        "nlcompany",
+        "nlreg",
+        "nlfees"
+      ]
+    },
+    {
+      "name": "Denmark",
+      "fit": "Premium ground events / second market",
+      "market": "Official national material reports 15% of trips by bicycle. Weather availability and rural airfield access require a site-specific study.",
+      "company": "DKK 670 for ApS/A/S/P/S registration; required company capital is separate from the fee.",
+      "aviation": "We will obtain the applicable registration and operating tariff after aircraft classification; our professional-service allowance below is budgeted separately.",
+      "route": "We will agree classification and operating conditions with Trafikstyrelsen and budget the applicable aircraft and venue requirements.",
+      "budget": "EUR 25k-75k regulatory / legal / dossier allowance, not a published HPA fee.",
+      "sources": [
+        "dkcycle",
+        "dkcompany",
+        "dkfees"
+      ]
+    },
+    {
+      "name": "Germany",
+      "fit": "Engineering / club sales candidate",
+      "market": "BMV 2025 survey: 41% of people aged 14-69 regularly use a bicycle or pedelec. Club and technical-university leads are more credible than mass-tourism projections.",
+      "company": "Legal form, notary, commercial register and municipality determine fees; no single verified total is claimed.",
+      "aviation": "We will obtain the applicable registration and operating tariff after aircraft classification; our professional-service allowance below is budgeted separately.",
+      "route": "We will develop the LuftVZO route with the competent aviation authority and relevant sport-aviation body, covering production, pilot eligibility and local operations.",
+      "budget": "EUR 30k-90k regulatory / legal / dossier allowance; not a supplier or authority quote.",
+      "sources": [
+        "decycle",
+        "delaw"
+      ]
+    },
+    {
+      "name": "United States",
+      "fit": "Sport / research-club prospect",
+      "market": "Target selected cycling and aviation clubs; no national cycling percentage or addressable-market forecast is assumed here.",
+      "company": "State-dependent entity and annual fees; select a state before quoting a total.",
+      "aviation": "Part 103 requires no aircraft registration if the vehicle and operation genuinely qualify. This does not make the entire operation free or commercially authorised.",
+      "route": "We will target ground education and sport-club partnerships first. Part 103 is limited to qualifying single-occupant sport/recreation; we will establish a separate lawful basis for any paid flight activity.",
+      "budget": "EUR 15k-50k classification / legal / operating dossier allowance. Operating permissions are a separate workstream.",
+      "sources": [
+        "uslaw"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "The investment thesis",
+      "tag": "01 / STRATEGY",
+      "intro": "Our plan is to build a human-powered aviation venture combining a coastal academy, supervised recreational flying and small-series aircraft production. This business case assumes we achieve an aircraft suitable for the intended flight operation.",
+      "bullets": [
+        "We will open with three pedal-simulator stations, an assembly exhibit, cycling-club workshops and corporate STEM events. These services establish our customer base and provide income during the build-up to flight operations.",
+        "We have selected the rear-propeller configuration for our commercial concept. We will work with an airfield and a technical partner to turn the design into a repeatable product with controlled manufacturing, maintenance and operating procedures.",
+        "Our 32 m study informs development planning. We will set the duration of each customer session from the operating envelope, the individual pilot's power and fatigue assessment, weather and turnaround needs; we do not equate analytical endurance with a saleable session duration.",
+        "Our aircraft is single-seat: the qualified participant is the pilot. We will therefore sell a progression from ground discovery to readiness assessment and supervised flight, rather than passenger sightseeing.",
+        "We will prioritise a UK technical partnership and cycling-academy partnerships in the Netherlands, then expand manufacturing as orders and operating experience grow."
+      ]
+    },
+    {
+      "title": "Offers and routes to revenue",
+      "tag": "02 / PRODUCT",
+      "intro": "Our revenue model combines paid discovery sessions, readiness courses, corporate events, sponsorship, supervised flight and later aircraft sales and support. Prices below are our net-of-VAT planning estimates in EUR.",
+      "table": [
+        [
+          "Offer",
+          "Planning price",
+          "Commercial condition"
+        ],
+        [
+          "Discovery simulator",
+          "120 / standalone session",
+          "Ground activity; 1 station-hour"
+        ],
+        [
+          "Readiness course",
+          "900 / person",
+          "Ground readiness; 4 station-hours; separate flight assessment"
+        ],
+        [
+          "Corporate STEM day",
+          "4,500 / event",
+          "24 event targets/year; dedicated venue session"
+        ],
+        [
+          "Research sponsorship",
+          "50,000 / year",
+          "Our annual sponsorship sales target"
+        ],
+        [
+          "Supervised flight programme",
+          "900 / participant-day",
+          "Flight programme from operating Year 3"
+        ],
+        [
+          "Factory-built HPA",
+          "109,000 / aircraft",
+          "Our target price for repeat production"
+        ],
+        [
+          "Annual support contract",
+          "6,000 / aircraft",
+          "Proposed support scope; parts and major repairs extra"
+        ]
+      ],
+      "bullets": [
+        "We will target 150 standalone simulator sessions and 15 readiness courses per month. Course hours and corporate events have their own capacity allocation, so we will not count the same station time twice. Our EUR 20k annual marketing budget makes cycling-club and institutional partnerships central to acquisition.",
+        "We will keep manufacturing economics separate from academy cash flow. We will price aircraft with production payroll, other factory overhead, warranty and support obligations visible.",
+        "We will initially operate a centrally managed venue. We will consider franchising only after our service standards, configuration control and maintenance processes are repeatable."
+      ]
+    },
+    {
+      "title": "Market entry and permission",
+      "tag": "03 / GEOGRAPHY",
+      "intro": "We will evaluate each country through seven separate workstreams: company formation, aircraft registration, airworthiness, operating permission, pilot qualification, venue consent and insurance.",
+      "bullets": [
+        "We will partner with an existing airfield or university. We will select sites for clear runway space, wingspan clearance, coastal weather, rescue access and separation of visitors from aircraft operations.",
+        "Our market-entry study will include 30 cycling-club interviews, 10 institutional interviews and a 100-session paid ground pilot. We will use conversion and repeat-booking data to refine prices and capacity.",
+        "We will distinguish published government fees from our professional-service budgets. After classification, we will obtain dated authority and supplier quotations for the selected country.",
+        "For international expansion, we will separately arrange document recognition, pilot eligibility, territorial insurance, customs and transport."
+      ]
+    },
+    {
+      "title": "Development capital and launch timing",
+      "tag": "04 / FUNDING",
+      "intro": "We plan an initial EUR 650,000 full-programme investment, including a EUR 160,000 ground-academy launch. We will release capital in stages and fund operating deficits separately.",
+      "table": [
+        [
+          "Use of initial funds",
+          "EUR",
+          "Boundary"
+        ],
+        [
+          "Three simulator stations + exhibit",
+          "60,000",
+          "Ground hardware, software and integration"
+        ],
+        [
+          "Venue fit-out + tools",
+          "30,000",
+          "Leased location; no land purchase"
+        ],
+        [
+          "Ground launch / working-capital reserve",
+          "70,000",
+          "Marketing, setup and minimum cash reserve"
+        ],
+        [
+          "Engineering and test programme",
+          "190,000",
+          "Loads, structures, aero, controls, test staff"
+        ],
+        [
+          "Two prototype builds",
+          "220,000",
+          "Development units; not mature unit COGS"
+        ],
+        [
+          "Regulatory / legal / insurance placement work",
+          "40,000",
+          "Advisory budget; country-dependent"
+        ],
+        [
+          "Contingency",
+          "40,000",
+          "Small relative to uncertainty; increase after quotes"
+        ],
+        [
+          "Total full programme",
+          "650,000",
+          "Ground-only initial subset: 160,000"
+        ]
+      ],
+      "bullets": [
+        "In months 0-3 we will agree the classification route, shortlist a venue, engage insurers and test demand. In months 3-6 we will launch the ground academy and instrument the simulator stations.",
+        "In months 6-18 we will build and commission the aircraft through the engineering and acceptance programme. Our planning window for controlled expansion is months 18-30, coordinated with the applicable permissions.",
+        "Financial Year 1 starts when the academy opens. Our commercial-flight case includes flight revenue from operating Year 3; the academy-only comparison isolates ground revenue. We add pre-opening time when discussing calendar payback.",
+        "Our EUR 70k launch/reserve allocation is already inside the initial budget. Peak funding also includes the subsequent operating cash deficit; we do not treat the reserve as extra revenue."
+      ]
+    },
+    {
+      "title": "Manufacturing one aircraft",
+      "tag": "05 / PRODUCTION",
+      "intro": "We will start with a low-rate manufacturing workshop, then increase output as orders accumulate. We will build from a controlled drawing set, material specifications and acceptance procedures.",
+      "table": [
+        [
+          "Mature unit cost assumption",
+          "EUR",
+          "Basis"
+        ],
+        [
+          "Carbon structure, ribs, film, joints",
+          "18,000",
+          "Unquoted material / subcontract allowance"
+        ],
+        [
+          "Propeller and drivetrain",
+          "8,000",
+          "Unquoted precision parts and fabrication"
+        ],
+        [
+          "Controls, wheels, restraint, instruments",
+          "4,000",
+          "Unquoted equipped-aircraft allowance"
+        ],
+        [
+          "Allocated production payroll",
+          "36,000",
+          "4 technicians x 1,600 paid hours x EUR 45 / 8 units"
+        ],
+        [
+          "Inspection, packing and delivery preparation",
+          "5,000",
+          "Allowance; export freight / duty extra"
+        ],
+        [
+          "Scrap and rework",
+          "6,000",
+          "Our scrap and rework allowance"
+        ],
+        [
+          "Warranty provision",
+          "4,000",
+          "Expected cost reserve, not insurance"
+        ],
+        [
+          "Non-payroll variable cost",
+          "45,000",
+          "Materials, inspection, rework and warranty"
+        ],
+        [
+          "Target selling price",
+          "109,000",
+          "Net VAT, not a published offer"
+        ],
+        [
+          "Cost incl. allocated payroll",
+          "81,000",
+          "At eight units/year; before factory overhead"
+        ],
+        [
+          "Margin after allocated payroll",
+          "28,000",
+          "25.7% of selling price at eight units/year"
+        ],
+        [
+          "Allocated factory overhead",
+          "22,500",
+          "EUR 180,000 / 8 aircraft; separate from production payroll"
+        ],
+        [
+          "Recurring unit cost including factory overhead",
+          "103,500",
+          "EUR 81,000 workshop subtotal + EUR 22,500 overhead"
+        ],
+        [
+          "Surplus after factory overhead",
+          "5,500",
+          "At EUR 109,000 sales target; before development, capital recovery, tax and financing"
+        ]
+      ],
+      "bullets": [
+        "The material comparison calculator above extends this baseline with four material routes, staffing and overhead. This table keeps the reference case of eight hybrid-carbon aircraft per year.",
+        "We budget 1,200-1,800 direct hours and 6-9 calendar months for a prototype after drawings and material availability. For a mature repeat build, our estimate is 600 direct hours and 10-14 calendar weeks; engineering and approval lead times are scheduled separately.",
+        "Our four technicians provide 5,600 productive hours per year at 1,400 hours each. We plan eight deliveries per year against a theoretical 9.3-unit capacity. Payroll is EUR 288k: four people, 1,600 paid hours each and EUR 45 loaded hourly cost.",
+        "Our production flow covers material traceability, spar layup and cure, ribs and film, controls and drivetrain, alignment, mass/CG and independent acceptance. We will retain batch, cure, torque and non-conformance records.",
+        "With a retained team, break-even is (EUR 288k payroll + EUR 180k other overhead) / (EUR 109k price - EUR 45k variable non-payroll cost) = 7.31 units. At eight sales the annual contribution after these costs is EUR 44k before development amortisation, tax, financing and capex; one sale with the full team retained produces a EUR 404k loss.",
+        "We budget a separate EUR 250k factory investment. Other annual overhead of EUR 180k comprises quality/engineering 80k, premises 50k, product insurance 20k and administration 30k. We will evaluate a EUR 55k kit with EUR 35k variable cost as a separate product, including its build responsibilities and legal route."
+      ]
+    },
+    {
+      "title": "People, turnaround and maintenance",
+      "tag": "06 / OPERATIONS",
+      "intro": "Our operating model includes a core academy team and a dedicated flight-day crew. We will plan the customer schedule around inspection, preparation and weather windows.",
+      "table": [
+        [
+          "Role / task",
+          "Planning provision",
+          "Control"
+        ],
+        [
+          "Core academy team",
+          "3 FTE; EUR 150k loaded/year",
+          "Operations lead, instructor, technician"
+        ],
+        [
+          "Flight-day crew",
+          "4 people; EUR 400 variable/participant-day",
+          "Flight supervisor, technician, 2 wing/ground crew"
+        ],
+        [
+          "Site, hangar and utilities",
+          "EUR 48k / year",
+          "Partner airfield lease assumption"
+        ],
+        [
+          "Insurance envelope",
+          "EUR 30k / year",
+          "Our specialist insurance procurement budget"
+        ],
+        [
+          "Sales / administration",
+          "EUR 32k / year",
+          "20k sales + 12k admin"
+        ],
+        [
+          "Total fixed academy cost",
+          "EUR 260k / year",
+          "Country-specific quotes required"
+        ],
+        [
+          "Replacement capital reserve",
+          "EUR 20k / year",
+          "Cash-flow deduction, not EBITDA cost"
+        ]
+      ],
+      "bullets": [
+        "We allow 60-90 minutes for assembly and independent inspection, 30-45 minutes between flights and 45-60 minutes for disassembly. Our financial capacity is four participant-days per usable flight day, with these times reviewed against operating records.",
+        "Before use we will inspect the film, spars, joints, cable routing and tension, control travel, propeller clearance, bearings, drive retention, wheels and restraint. We will record cycles, flight time, defects and unusual loads.",
+        "Our maintenance budget includes daily reviews and an initial workshop checkpoint at 10 hours or 25 cycles. We will set the binding service intervals in the designer-approved maintenance programme.",
+        "We will remove aircraft from service after a hard landing, propeller strike, overload or unexpected vibration until inspection and release. We allow hours for minor film work and potentially weeks for spar or joint repairs.",
+        "We will stock specified film, fasteners, cables, bearings and drive consumables, and control major repairs through traceable instructions."
+      ]
+    },
+    {
+      "title": "Pilot learning and selection",
+      "tag": "07 / HUMAN PERFORMANCE",
+      "intro": "Our customer pathway combines physical readiness, simulator learning, practical assessment and the pilot qualifications required at the operating location.",
+      "table": [
+        [
+          "Gate",
+          "Proposed assessment",
+          "Evidence needed"
+        ],
+        [
+          "Fit and suitability",
+          "Medical review where required; seated reach, restraint and egress",
+          "Approved mass / CG range; fit check, not an arbitrary body-weight limit"
+        ],
+        [
+          "Power profile",
+          "Supervised calibrated 3, 6 and 12 minute efforts on separate rested tests",
+          "Individual CP / W-prime fit plus longer mission-duration validation"
+        ],
+        [
+          "Basic control",
+          "Four ground simulator hours minimum planning allocation",
+          "Pitch, rudder, airspeed awareness, pedal/control workload"
+        ],
+        [
+          "Scenario testing",
+          "Normal approach, fatigue, aborted takeoff, gust and drive failure",
+          "Replay and instructor rubric; validated flight model required"
+        ],
+        [
+          "Practical progression",
+          "Ground handling then approved test/training sequence",
+          "Qualified instructor/test pilot and authority-approved conditions"
+        ]
+      ],
+      "bullets": [
+        "Our proposed internal assessment requires completion of every critical checklist item, three consecutive scenarios without a critical unsafe response and stable control within the operating envelope. We will align the final syllabus with the responsible instructor and legal requirements.",
+        "We will use our web simulator for familiarisation and scenario practice. For formal selection, we will validate the relevant control response and scoring method and combine the results with an independent practical assessment.",
+        "We will measure each candidate's sustained power, fatigue, mass and reserve instead of using the study's sample 301 W critical power as a universal admission threshold. Maximal tests will have appropriate health screening and supervision. [cp]",
+        "We will offer a useful ground-only experience as a distinct product. Flight participation will depend on the individual assessment, so course pricing and booking terms will distinguish the two services."
+      ]
+    },
+    {
+      "title": "Insurance and personal protection",
+      "tag": "08 / RISK & EQUIPMENT",
+      "intro": "We will arrange an insurance package covering our declared aircraft, venue, pilots, training activities, launch method and customer operations.",
+      "table": [
+        [
+          "Cover",
+          "What to request",
+          "Budget treatment"
+        ],
+        [
+          "Aviation third-party liability",
+          "Prototype/HPA, site, pilots, training and launch method explicitly accepted",
+          "Part of EUR 30k/year placeholder"
+        ],
+        [
+          "Pilot personal accident / medical",
+          "Experimental aviation endorsement; disability and rescue territory",
+          "Named cover or separate policy; quote required"
+        ],
+        [
+          "Hull / ground / transit",
+          "Agreed value, testing, storage and road transport",
+          "Deductible and exclusions to be priced"
+        ],
+        [
+          "Instructor / public / employer liability",
+          "Ground academy, physical exertion, staff and visitors",
+          "We will specify each policy scope"
+        ],
+        [
+          "Product liability",
+          "Manufacture, sale, maintenance, software and supported territories",
+          "Factory overhead allowance; obtain specialist quote"
+        ]
+      ],
+      "bullets": [
+        "Where EU Regulation 785/2004 applies, we will account for the under-500 kg third-party limit of 0.75 million SDR per accident and confirm the applicable scope. This is an insured limit; our premium budget is a separate cost. [insurance, uk70]",
+        "We will negotiate written terms, deductibles, pilot eligibility, territorial cover and endorsements for instruction and launch operations with specialist brokers. [broker]",
+        "We will select protection as a system: helmet, restraint, close-fitting clothing, footwear and communications must support visibility, pedal clearance and emergency exit. Low mass will not override suitability."
+      ]
+    },
+    {
+      "title": "A lightweight equipment target",
+      "tag": "09 / MASS BUDGET",
+      "intro": "Our equipment target is approximately 1.76 kg worn by the pilot, plus a separately allocated 0.60 kg installed restraint. We use manufacturer figures for the helmet and visor and design allowances for the other items.",
+      "table": [
+        [
+          "Item",
+          "Mass target",
+          "Planning cost / basis"
+        ],
+        [
+          "Air-sport helmet, small shell",
+          "0.500 kg",
+          "Icaro Nerv 2.0 example; EUR 240 catalogue listing"
+        ],
+        [
+          "Visor",
+          "0.093 kg",
+          "Manufacturer mass; EUR 80 allowance"
+        ],
+        [
+          "Close-fitting long-sleeve clothing",
+          "0.450 kg",
+          "EUR 180 allowance; protection specification unresolved"
+        ],
+        [
+          "Full-finger gloves",
+          "0.070 kg",
+          "EUR 40 allowance"
+        ],
+        [
+          "Secure lightweight shoes, pair",
+          "0.450 kg",
+          "EUR 140 allowance; pedal release/egress check"
+        ],
+        [
+          "Radio / communications",
+          "0.200 kg",
+          "EUR 250 allowance; approvals and mounting unresolved"
+        ],
+        [
+          "Total worn equipment",
+          "1.763 kg",
+          "EUR 930 planning sum; other prices unquoted; helmet VAT basis unverified"
+        ],
+        [
+          "Installed restraint / fittings",
+          "0.600 kg",
+          "EUR 300 allowance; load paths need verification"
+        ]
+      ],
+      "bullets": [
+        "We will choose the helmet by fit and cockpit compatibility. The Nerv 2.0 reference has 500 g and 560 g shell options and a 93 g visor, with EN 966 certification. [helmet, helmetprice]",
+        "Our mass sensitivity study uses a 113.626 kg reference: an additional 2.363 kg is about 2.08% more weight. P proportional to W^1.5 suggests about 3.14% more minimum power, or roughly 9 W relative to 287.7 W. We use this for budgeting, then rerun the full mission model.",
+        "We will weigh the equipped pilot and audit the mass ledger to avoid counting clothing or restraint twice. We will update CG, stall, structural and endurance calculations for the final equipment set.",
+        "We will specify any required protective garment certification, obtain product documentation and update the weight and procurement budget accordingly."
+      ]
+    },
+    {
+      "title": "Launch system and commercial limits",
+      "tag": "10 / FLIGHT GATES",
+      "intro": "Our launch plan compares pedal-only takeoff with a modular ground-assist option. We will select the operating method around pilot capability, runway requirements and the accepted aircraft envelope.",
+      "bullets": [
+        "For a ground-assist option, we will engineer speed limiting, release, line management, asymmetric-load limits, stopping distance and emergency abort as part of the complete launch system.",
+        "When using external assistance, we will describe the product as assisted launch with human-powered cruise and include that method in our permissions and insurance.",
+        "Our flight-day release will check pilot readiness, aircraft mass/CG, maintenance status, weather, rescue provision and the runway. We will schedule customer sessions inside these limits.",
+        "We will exclude cancelled flights from earned flight revenue and offer clearly priced rebooking or ground alternatives. We will track weather availability and cancellations in monthly capacity planning.",
+        "We will release expansion funding against operating permission, insurance, technical acceptance and paid demand milestones, keeping customer deposits and delivery commitments aligned with available capacity."
+      ]
+    },
+    {
+      "title": "Decision and first 90 days",
+      "tag": "11 / EXECUTION",
+      "intro": "Our first 90 days will establish partners, quotations, paying ground demand and a delivery plan. We will use the financial model as our decision tool and update it with commercial evidence.",
+      "bullets": [
+        "Weeks 1-2: we will prepare the classification brief and submissions to two specialist insurance brokers, including configuration, MTOM, single-seat operations, pilot criteria and the planned paid services.",
+        "Weeks 3-6: we will obtain three estimates for the carbon structure, drivetrain and precision joints, plus quotations for tests, premises and staffing.",
+        "Weeks 4-8: we will run the paid ground pilot, measure session and reset times, compare prices and record customer interest with clear booking terms.",
+        "Weeks 8-12: we will revise cash flow using conversion, cancellations, staffing and insurance data, secure an institutional partner and set the next funded milestone.",
+        "Our monthly dashboard will track session contribution, station utilisation, completion rates, safety events, repeat demand, acquisition cost, repair hours, on-time deliveries, cash and contracted sponsorship."
+      ]
+    }
+  ],
+  "authors": [
+    "Amirtaha Kazemkhani",
+    "Amir Mehdi Dehghanzadeh",
+    "Taha Tabibian",
+    "Amir Mohammad Shahbazi",
+    "Asma Yaghoubi"
+  ],
+  "assumptions": {
+    "simSessions": 1800,
+    "simPrice": 120,
+    "simVariable": 30,
+    "courses": 180,
+    "coursePrice": 900,
+    "courseVariable": 250,
+    "events": 24,
+    "eventPrice": 4500,
+    "eventVariable": 1500,
+    "sponsor": 50000,
+    "fixed": 260000,
+    "replacement": 20000,
+    "initial": 650000,
+    "flightDays": 100,
+    "weather": 0.5,
+    "flightDemand": 160,
+    "flightPrice": 900,
+    "flightVariable": 400,
+    "discount": 0.12
+  }
+}

@@ -1,0 +1,842 @@
+[
+  {
+    "ncrit": 9,
+    "v": 7,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.03284970810172419,
+    "rpm": 150.0,
+    "thrust": 25.61
+  },
+  {
+    "ncrit": 9,
+    "v": 7,
+    "pedalPower": 242,
+    "maxAdditionalCdA": 0.033789192356418245,
+    "rpm": 152.4,
+    "thrust": 27.61
+  },
+  {
+    "ncrit": 9,
+    "v": 7,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": 0.1444097671169347,
+    "rpm": 156.4,
+    "thrust": 30.93
+  },
+  {
+    "ncrit": 9,
+    "v": 7,
+    "pedalPower": 301,
+    "maxAdditionalCdA": 0.25802909239806765,
+    "rpm": 160.3,
+    "thrust": 34.34
+  },
+  {
+    "ncrit": 9,
+    "v": 7,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.43962009614650566,
+    "rpm": 166.3,
+    "thrust": 39.79
+  },
+  {
+    "ncrit": 9,
+    "v": 7.5,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.04474019535943725,
+    "rpm": 154.1,
+    "thrust": 23.93
+  },
+  {
+    "ncrit": 9,
+    "v": 7.5,
+    "pedalPower": 242,
+    "maxAdditionalCdA": 0.010116947497705628,
+    "rpm": 156.4,
+    "thrust": 25.82
+  },
+  {
+    "ncrit": 9,
+    "v": 7.5,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": 0.10212601779249016,
+    "rpm": 160.2,
+    "thrust": 28.99
+  },
+  {
+    "ncrit": 9,
+    "v": 7.5,
+    "pedalPower": 301,
+    "maxAdditionalCdA": 0.19790833071766023,
+    "rpm": 164.0,
+    "thrust": 32.29
+  },
+  {
+    "ncrit": 9,
+    "v": 7.5,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.3497087842323996,
+    "rpm": 169.7,
+    "thrust": 37.52
+  },
+  {
+    "ncrit": 9,
+    "v": 8,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.07843803156226409,
+    "rpm": 158.6,
+    "thrust": 22.38
+  },
+  {
+    "ncrit": 9,
+    "v": 8,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.032519664215325296,
+    "rpm": 160.8,
+    "thrust": 24.18
+  },
+  {
+    "ncrit": 9,
+    "v": 8,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": 0.04503135619283794,
+    "rpm": 164.3,
+    "thrust": 27.22
+  },
+  {
+    "ncrit": 9,
+    "v": 8,
+    "pedalPower": 301,
+    "maxAdditionalCdA": 0.12462319292753184,
+    "rpm": 167.9,
+    "thrust": 30.34
+  },
+  {
+    "ncrit": 9,
+    "v": 8,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.25344972353977674,
+    "rpm": 173.4,
+    "thrust": 35.39
+  },
+  {
+    "ncrit": 9,
+    "v": 8.5,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.12013737578129552,
+    "rpm": 163.3,
+    "thrust": 20.86
+  },
+  {
+    "ncrit": 9,
+    "v": 8.5,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.08104409140872296,
+    "rpm": 165.4,
+    "thrust": 22.59
+  },
+  {
+    "ncrit": 9,
+    "v": 8.5,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.013930187023439466,
+    "rpm": 168.8,
+    "thrust": 25.56
+  },
+  {
+    "ncrit": 9,
+    "v": 8.5,
+    "pedalPower": 301,
+    "maxAdditionalCdA": 0.053635662845920085,
+    "rpm": 172.2,
+    "thrust": 28.55
+  },
+  {
+    "ncrit": 9,
+    "v": 8.5,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.16232855176619404,
+    "rpm": 177.4,
+    "thrust": 33.36
+  },
+  {
+    "ncrit": 9,
+    "v": 9,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.1678486741188795,
+    "rpm": 168.4,
+    "thrust": 19.5
+  },
+  {
+    "ncrit": 9,
+    "v": 9,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.13459092657541769,
+    "rpm": 170.3,
+    "thrust": 21.15
+  },
+  {
+    "ncrit": 9,
+    "v": 9,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.07835509891101855,
+    "rpm": 173.5,
+    "thrust": 23.94
+  },
+  {
+    "ncrit": 9,
+    "v": 9,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.01909583965175934,
+    "rpm": 176.8,
+    "thrust": 26.88
+  },
+  {
+    "ncrit": 9,
+    "v": 9,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.07402585346993379,
+    "rpm": 181.8,
+    "thrust": 31.5
+  },
+  {
+    "ncrit": 9,
+    "v": 9.5,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.21198787833381835,
+    "rpm": 173.6,
+    "thrust": 18.2
+  },
+  {
+    "ncrit": 9,
+    "v": 9.5,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.18340514330074692,
+    "rpm": 175.5,
+    "thrust": 19.78
+  },
+  {
+    "ncrit": 9,
+    "v": 9.5,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.13474213239001148,
+    "rpm": 178.5,
+    "thrust": 22.47
+  },
+  {
+    "ncrit": 9,
+    "v": 9.5,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.08481279777527913,
+    "rpm": 181.6,
+    "thrust": 25.23
+  },
+  {
+    "ncrit": 9,
+    "v": 9.5,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.003044467174340702,
+    "rpm": 186.4,
+    "thrust": 29.75
+  },
+  {
+    "ncrit": 9,
+    "v": 10,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.2473306422374108,
+    "rpm": 179.1,
+    "thrust": 16.88
+  },
+  {
+    "ncrit": 9,
+    "v": 10,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.22088166264557407,
+    "rpm": 180.9,
+    "thrust": 18.5
+  },
+  {
+    "ncrit": 9,
+    "v": 10,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.17875921366598227,
+    "rpm": 183.8,
+    "thrust": 21.08
+  },
+  {
+    "ncrit": 9,
+    "v": 10,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.13549390754353324,
+    "rpm": 186.7,
+    "thrust": 23.73
+  },
+  {
+    "ncrit": 9,
+    "v": 10,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.06545309121700266,
+    "rpm": 191.2,
+    "thrust": 28.02
+  },
+  {
+    "ncrit": 3,
+    "v": 7,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.2556045398927577,
+    "rpm": 151.4,
+    "thrust": 25.64
+  },
+  {
+    "ncrit": 3,
+    "v": 7,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.1902984174437781,
+    "rpm": 153.8,
+    "thrust": 27.6
+  },
+  {
+    "ncrit": 3,
+    "v": 7,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.079344648180971,
+    "rpm": 157.8,
+    "thrust": 30.93
+  },
+  {
+    "ncrit": 3,
+    "v": 7,
+    "pedalPower": 301,
+    "maxAdditionalCdA": 0.03360828809558044,
+    "rpm": 161.7,
+    "thrust": 34.32
+  },
+  {
+    "ncrit": 3,
+    "v": 7,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.21453290283943713,
+    "rpm": 167.7,
+    "thrust": 39.75
+  },
+  {
+    "ncrit": 3,
+    "v": 7.5,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.07682401702924213,
+    "rpm": 155.6,
+    "thrust": 23.97
+  },
+  {
+    "ncrit": 3,
+    "v": 7.5,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.022257123605205768,
+    "rpm": 157.9,
+    "thrust": 25.85
+  },
+  {
+    "ncrit": 3,
+    "v": 7.5,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": 0.06946169725647224,
+    "rpm": 161.7,
+    "thrust": 29.01
+  },
+  {
+    "ncrit": 3,
+    "v": 7.5,
+    "pedalPower": 301,
+    "maxAdditionalCdA": 0.1635025135830028,
+    "rpm": 165.5,
+    "thrust": 32.25
+  },
+  {
+    "ncrit": 3,
+    "v": 7.5,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.31530296709774197,
+    "rpm": 171.2,
+    "thrust": 37.48
+  },
+  {
+    "ncrit": 3,
+    "v": 8,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.08021605319645433,
+    "rpm": 160.2,
+    "thrust": 22.38
+  },
+  {
+    "ncrit": 3,
+    "v": 8,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.03429768584951555,
+    "rpm": 162.4,
+    "thrust": 24.18
+  },
+  {
+    "ncrit": 3,
+    "v": 8,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": 0.04376353864028033,
+    "rpm": 166.0,
+    "thrust": 27.24
+  },
+  {
+    "ncrit": 3,
+    "v": 8,
+    "pedalPower": 301,
+    "maxAdditionalCdA": 0.12310027333415795,
+    "rpm": 169.5,
+    "thrust": 30.35
+  },
+  {
+    "ncrit": 3,
+    "v": 8,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.25039619170150496,
+    "rpm": 175.0,
+    "thrust": 35.34
+  },
+  {
+    "ncrit": 3,
+    "v": 8.5,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.11866274572477185,
+    "rpm": 165.0,
+    "thrust": 20.92
+  },
+  {
+    "ncrit": 3,
+    "v": 8.5,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.07979543409423731,
+    "rpm": 167.1,
+    "thrust": 22.64
+  },
+  {
+    "ncrit": 3,
+    "v": 8.5,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.014263338903219765,
+    "rpm": 170.5,
+    "thrust": 25.54
+  },
+  {
+    "ncrit": 3,
+    "v": 8.5,
+    "pedalPower": 301,
+    "maxAdditionalCdA": 0.05420640193429173,
+    "rpm": 173.9,
+    "thrust": 28.57
+  },
+  {
+    "ncrit": 3,
+    "v": 8.5,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.16244734537048972,
+    "rpm": 179.1,
+    "thrust": 33.36
+  },
+  {
+    "ncrit": 3,
+    "v": 9,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.15055096825210085,
+    "rpm": 170.2,
+    "thrust": 19.55
+  },
+  {
+    "ncrit": 3,
+    "v": 9,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.11729322070863905,
+    "rpm": 172.1,
+    "thrust": 21.2
+  },
+  {
+    "ncrit": 3,
+    "v": 9,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.06125895515056396,
+    "rpm": 175.3,
+    "thrust": 23.98
+  },
+  {
+    "ncrit": 3,
+    "v": 9,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.0036121927418968033,
+    "rpm": 178.5,
+    "thrust": 26.84
+  },
+  {
+    "ncrit": 3,
+    "v": 9,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.09031574880509236,
+    "rpm": 183.6,
+    "thrust": 31.5
+  },
+  {
+    "ncrit": 3,
+    "v": 9.5,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.18235464685627023,
+    "rpm": 175.5,
+    "thrust": 18.19
+  },
+  {
+    "ncrit": 3,
+    "v": 9.5,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.15377191182319888,
+    "rpm": 177.3,
+    "thrust": 19.77
+  },
+  {
+    "ncrit": 3,
+    "v": 9.5,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.10420438398103704,
+    "rpm": 180.4,
+    "thrust": 22.51
+  },
+  {
+    "ncrit": 3,
+    "v": 9.5,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.054455952752589985,
+    "rpm": 183.5,
+    "thrust": 25.26
+  },
+  {
+    "ncrit": 3,
+    "v": 9.5,
+    "pedalPower": 350,
+    "maxAdditionalCdA": 0.025684247371781085,
+    "rpm": 188.2,
+    "thrust": 29.69
+  },
+  {
+    "ncrit": 3,
+    "v": 10,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.2111720164886432,
+    "rpm": 181.0,
+    "thrust": 16.94
+  },
+  {
+    "ncrit": 3,
+    "v": 10,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.18635568995803098,
+    "rpm": 182.8,
+    "thrust": 18.46
+  },
+  {
+    "ncrit": 3,
+    "v": 10,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.14423324097843918,
+    "rpm": 185.7,
+    "thrust": 21.04
+  },
+  {
+    "ncrit": 3,
+    "v": 10,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.09982507771313301,
+    "rpm": 188.6,
+    "thrust": 23.76
+  },
+  {
+    "ncrit": 3,
+    "v": 10,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.030110791998847312,
+    "rpm": 193.1,
+    "thrust": 28.03
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.9882917710050074,
+    "rpm": 152.8,
+    "thrust": 25.09
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.9239852320629,
+    "rpm": 155.2,
+    "thrust": 27.02
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.8143642408092557,
+    "rpm": 159.2,
+    "thrust": 30.31
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.7024108880395763,
+    "rpm": 163.1,
+    "thrust": 33.67
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.5231522458071733,
+    "rpm": 169.2,
+    "thrust": 39.05
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7.5,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.6827308183367525,
+    "rpm": 157.1,
+    "thrust": 23.41
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7.5,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.6287444237789295,
+    "rpm": 159.4,
+    "thrust": 25.27
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7.5,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.5381866006496777,
+    "rpm": 163.2,
+    "thrust": 28.39
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7.5,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.44501653262246677,
+    "rpm": 167.0,
+    "thrust": 31.6
+  },
+  {
+    "ncrit": "trip05",
+    "v": 7.5,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.2952478251394737,
+    "rpm": 172.7,
+    "thrust": 36.76
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.5395557732382052,
+    "rpm": 161.8,
+    "thrust": 21.85
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.49389250793208284,
+    "rpm": 164.0,
+    "thrust": 23.64
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.4178720997688175,
+    "rpm": 167.6,
+    "thrust": 26.62
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.3395557732382053,
+    "rpm": 171.1,
+    "thrust": 29.69
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.21379046711575642,
+    "rpm": 176.6,
+    "thrust": 34.62
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8.5,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.46487688046752923,
+    "rpm": 166.8,
+    "thrust": 20.4
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8.5,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.4266874870631086,
+    "rpm": 168.9,
+    "thrust": 22.09
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8.5,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.362059282840243,
+    "rpm": 172.3,
+    "thrust": 24.95
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8.5,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.29517135119699744,
+    "rpm": 175.6,
+    "thrust": 27.91
+  },
+  {
+    "ncrit": "trip05",
+    "v": 8.5,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.18851221695506534,
+    "rpm": 180.9,
+    "thrust": 32.63
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.4257546000205248,
+    "rpm": 172.1,
+    "thrust": 19.05
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.393101538796035,
+    "rpm": 174.0,
+    "thrust": 20.67
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.33807508376958,
+    "rpm": 177.2,
+    "thrust": 23.4
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.2812345697862089,
+    "rpm": 180.4,
+    "thrust": 26.22
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.1893222493024598,
+    "rpm": 185.4,
+    "thrust": 30.78
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9.5,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.4077681215621644,
+    "rpm": 177.5,
+    "thrust": 17.74
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9.5,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.37900448314280777,
+    "rpm": 179.4,
+    "thrust": 19.33
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9.5,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.3316077959360691,
+    "rpm": 182.4,
+    "thrust": 21.95
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9.5,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.28276388163904836,
+    "rpm": 185.5,
+    "thrust": 24.65
+  },
+  {
+    "ncrit": "trip05",
+    "v": 9.5,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.20407090860495936,
+    "rpm": 190.2,
+    "thrust": 29.0
+  },
+  {
+    "ncrit": "trip05",
+    "v": 10,
+    "pedalPower": 225,
+    "maxAdditionalCdA": -0.40193096688011226,
+    "rpm": 183.3,
+    "thrust": 16.53
+  },
+  {
+    "ncrit": "trip05",
+    "v": 10,
+    "pedalPower": 242,
+    "maxAdditionalCdA": -0.3776044362678674,
+    "rpm": 185.0,
+    "thrust": 18.02
+  },
+  {
+    "ncrit": "trip05",
+    "v": 10,
+    "pedalPower": 270.9,
+    "maxAdditionalCdA": -0.3359717832066429,
+    "rpm": 187.9,
+    "thrust": 20.57
+  },
+  {
+    "ncrit": "trip05",
+    "v": 10,
+    "pedalPower": 301,
+    "maxAdditionalCdA": -0.2935228036148061,
+    "rpm": 190.8,
+    "thrust": 23.17
+  },
+  {
+    "ncrit": "trip05",
+    "v": 10,
+    "pedalPower": 350,
+    "maxAdditionalCdA": -0.22511464034950004,
+    "rpm": 195.2,
+    "thrust": 27.36
+  }
+]

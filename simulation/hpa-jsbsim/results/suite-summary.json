@@ -1,0 +1,694 @@
+{
+  "current-self": {
+    "variant": "current",
+    "mode": "takeoff",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.008333333333333333,
+    "duration": 900,
+    "time": 751.5666666661475,
+    "assistanceN": 0,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 8.046539622259942,
+      "alpha": -0.03766446101363899,
+      "elevator": 0.06719687900880308,
+      "aileron": 0.0015703936547514224,
+      "power": 319.80869519095836,
+      "residualNorm": 9.214098026882382e-18,
+      "wingCL": 1.0474002178130695,
+      "tailCL": -0.10010808649580566,
+      "valid": true
+    },
+    "stop": "ground-contact",
+    "liftoff": {
+      "t": 40.741666666665,
+      "distance": 232.24373424855855,
+      "v": 7.79465406613065,
+      "reserve": 10703.658333335705
+    },
+    "firstSeparation": {
+      "t": 40.741666666665,
+      "distance": 232.24373424855855,
+      "v": 7.79465406613065,
+      "reserve": 10703.658333335705
+    },
+    "groundHops": 0,
+    "establishedFlight": true,
+    "reached5": {
+      "t": 98.3000000000243,
+      "distance": 698.0130781891502,
+      "reserve": 2127.4666666682006
+    },
+    "maxHeight": 5.016959617176603,
+    "remainingWprime": 2127.4666666682006,
+    "externalWorkJ": 0.0,
+    "liftPowerResidualMaxW": 0.001184905111715691,
+    "physicallyValidated": false,
+    "controller": true,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "efff3f30ad4d9bc40d91923de3acb036bff455e4d33d7c2837caee3d1f682a75",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 2.266460796818137e-09,
+      "maxControlsRad": [
+        0.07699060279830729,
+        0.0021065588706380032,
+        0.03306451249355848
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": false,
+      "finalHeightM": 0.019844553848612723,
+      "finalSpeedMps": 7.876701802967158,
+      "last60sHeightSlopeMps": -0.006433396515720577,
+      "sustainedFlightProven": false
+    }
+  },
+  "current-assist": {
+    "variant": "current",
+    "mode": "takeoff",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.008333333333333333,
+    "duration": 900,
+    "time": 723.3916666661731,
+    "assistanceN": 60,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 8.046539622259942,
+      "alpha": -0.03766446101363899,
+      "elevator": 0.06719687900880308,
+      "aileron": 0.0015703936547514224,
+      "power": 319.80869519095836,
+      "residualNorm": 9.214098026882382e-18,
+      "wingCL": 1.0474002178130695,
+      "tailCL": -0.10010808649580566,
+      "valid": true
+    },
+    "stop": "ground-contact",
+    "liftoff": {
+      "t": 13.099999999999897,
+      "distance": 60.68582690421195,
+      "v": 7.857716517391257,
+      "reserve": 12438.008333333308
+    },
+    "firstSeparation": {
+      "t": 11.341666666666663,
+      "distance": 47.05793343890626,
+      "v": 7.638405536881115,
+      "reserve": 12700.0
+    },
+    "groundHops": 1,
+    "establishedFlight": true,
+    "reached5": {
+      "t": 70.12500000000188,
+      "distance": 522.3290248760877,
+      "reserve": 3941.283333332478
+    },
+    "maxHeight": 5.016772613888581,
+    "remainingWprime": 3941.283333332478,
+    "externalWorkJ": 2643.335336990537,
+    "liftPowerResidualMaxW": 0.001184905111715691,
+    "physicallyValidated": false,
+    "controller": true,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "efff3f30ad4d9bc40d91923de3acb036bff455e4d33d7c2837caee3d1f682a75",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 2.837623469531536e-10,
+      "maxControlsRad": [
+        0.07699005789527333,
+        0.002097493953946612,
+        0.031109279338347413
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": false,
+      "finalHeightM": 0.019826623401536736,
+      "finalSpeedMps": 7.8767015774479905,
+      "last60sHeightSlopeMps": -0.006433367683517748,
+      "sustainedFlightProven": false
+    }
+  },
+  "ideas80-self": {
+    "variant": "ideas80",
+    "mode": "takeoff",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.008333333333333333,
+    "duration": 900,
+    "time": 899.9999999993458,
+    "assistanceN": 0,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 7.907354868301835,
+      "alpha": -0.037706253904923465,
+      "elevator": 0.06979404886291085,
+      "aileron": 0.0014847197723254057,
+      "power": 293.3794508252043,
+      "residualNorm": 2.1090652115497825e-16,
+      "wingCL": 1.0471512412390005,
+      "tailCL": -0.09381982067754696,
+      "valid": true
+    },
+    "stop": "horizon",
+    "liftoff": {
+      "t": 34.15833333333204,
+      "distance": 187.13651296683918,
+      "v": 7.673698136490355,
+      "reserve": 11026.241666668655
+    },
+    "firstSeparation": {
+      "t": 34.15833333333204,
+      "distance": 187.13651296683918,
+      "v": 7.673698136490355,
+      "reserve": 11026.241666668655
+    },
+    "groundHops": 0,
+    "establishedFlight": true,
+    "reached5": {
+      "t": 83.75000000001272,
+      "distance": 582.5780497072426,
+      "reserve": 3637.0833333346
+    },
+    "maxHeight": 5.983743122453741,
+    "remainingWprime": 3637.0833333346,
+    "externalWorkJ": 0.0,
+    "liftPowerResidualMaxW": 0.001184905111715691,
+    "physicallyValidated": false,
+    "controller": true,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "188017846785eb4cefbe9cd8f6050b6e44611e85e67d731033dc235da1e26e3a",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 1.8480932340025902e-09,
+      "maxControlsRad": [
+        0.07910957871351713,
+        0.002129696719173555,
+        0.03818144482974117
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": true,
+      "finalHeightM": 5.983743122453741,
+      "finalSpeedMps": 7.959282361218056,
+      "last60sHeightSlopeMps": 0.0006106516765416357,
+      "sustainedFlightProven": false
+    }
+  },
+  "ideas80-assist": {
+    "variant": "ideas80",
+    "mode": "takeoff",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.008333333333333333,
+    "duration": 900,
+    "time": 899.9999999993458,
+    "assistanceN": 60,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 7.907354868301835,
+      "alpha": -0.037706253904923465,
+      "elevator": 0.06979404886291085,
+      "aileron": 0.0014847197723254057,
+      "power": 293.3794508252043,
+      "residualNorm": 2.1090652115497825e-16,
+      "wingCL": 1.0471512412390005,
+      "tailCL": -0.09381982067754696,
+      "valid": true
+    },
+    "stop": "horizon",
+    "liftoff": {
+      "t": 12.241666666666612,
+      "distance": 55.40082080990884,
+      "v": 7.735185573940677,
+      "reserve": 12456.63333333331
+    },
+    "firstSeparation": {
+      "t": 10.608333333333372,
+      "distance": 42.95359247752931,
+      "v": 7.501273231807572,
+      "reserve": 12700.0
+    },
+    "groundHops": 1,
+    "establishedFlight": true,
+    "reached5": {
+      "t": 61.38333333333049,
+      "distance": 447.42574217510025,
+      "reserve": 5134.524999999261
+    },
+    "maxHeight": 5.996591786375203,
+    "remainingWprime": 5134.524999999261,
+    "externalWorkJ": 2395.2793926447657,
+    "liftPowerResidualMaxW": 0.001184905111715691,
+    "physicallyValidated": false,
+    "controller": true,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "188017846785eb4cefbe9cd8f6050b6e44611e85e67d731033dc235da1e26e3a",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 2.828528522513807e-10,
+      "maxControlsRad": [
+        0.07910950730640394,
+        0.0021188824683084436,
+        0.035729613585265524
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": true,
+      "finalHeightM": 5.996591786375203,
+      "finalSpeedMps": 7.9599631281664145,
+      "last60sHeightSlopeMps": 0.0005885229201381274,
+      "sustainedFlightProven": false
+    }
+  },
+  "ideas75-assist": {
+    "variant": "ideas75",
+    "mode": "takeoff",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.008333333333333333,
+    "duration": 900,
+    "time": 899.9999999993458,
+    "assistanceN": 60,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 7.907354868301835,
+      "alpha": -0.03770625390492344,
+      "elevator": 0.0697940488629108,
+      "aileron": 0.0015837010904804338,
+      "power": 312.93808088021814,
+      "residualNorm": 3.1113895529359635e-17,
+      "wingCL": 1.0471512412390007,
+      "tailCL": -0.09381982067754699,
+      "valid": true
+    },
+    "stop": "horizon",
+    "liftoff": {
+      "t": 12.658333333333255,
+      "distance": 58.22196618483311,
+      "v": 7.717689876952676,
+      "reserve": 12419.383333333306
+    },
+    "firstSeparation": {
+      "t": 10.775000000000029,
+      "distance": 43.8956699240186,
+      "v": 7.491202310100015,
+      "reserve": 12700.0
+    },
+    "groundHops": 1,
+    "establishedFlight": true,
+    "reached5": {
+      "t": 72.2166666666702,
+      "distance": 531.833113325533,
+      "reserve": 3545.1916666657726
+    },
+    "maxHeight": 5.014355922465719,
+    "remainingWprime": 3545.1916666657726,
+    "externalWorkJ": 2452.075999696445,
+    "liftPowerResidualMaxW": 0.001184905111715691,
+    "physicallyValidated": false,
+    "controller": true,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "55cba07af83c2b061dea7e4303b2cdabc2f1f436c2e3030f3da9affb4a8e7158",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 2.837623469531536e-10,
+      "maxControlsRad": [
+        0.07868342570532022,
+        0.0021576044741673087,
+        0.03656158519278375
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": false,
+      "finalHeightM": 1.763138498591556,
+      "finalSpeedMps": 7.7435175897929875,
+      "last60sHeightSlopeMps": -0.0023992494610759084,
+      "sustainedFlightProven": false
+    }
+  },
+  "target80-self": {
+    "variant": "target80",
+    "mode": "takeoff",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.008333333333333333,
+    "duration": 900,
+    "time": 899.9999999993458,
+    "assistanceN": 0,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 7.906239546242315,
+      "alpha": -0.037745631957010056,
+      "elevator": 0.07223851090647883,
+      "aileron": 0.001320558871548862,
+      "power": 261.88847158707375,
+      "residualNorm": 4.0926272115445994e-16,
+      "wingCL": 1.046916650805061,
+      "tailCL": -0.0879014594596523,
+      "valid": true
+    },
+    "stop": "horizon",
+    "liftoff": {
+      "t": 30.466666666665578,
+      "distance": 161.95069167132039,
+      "v": 7.690535798882586,
+      "reserve": 11207.133333335107
+    },
+    "firstSeparation": {
+      "t": 30.466666666665578,
+      "distance": 161.95069167132039,
+      "v": 7.690535798882586,
+      "reserve": 11207.133333335107
+    },
+    "groundHops": 0,
+    "establishedFlight": true,
+    "reached5": {
+      "t": 71.71666666666981,
+      "distance": 492.0285084027919,
+      "reserve": 5060.8833333345065
+    },
+    "maxHeight": 6.140969256872339,
+    "remainingWprime": 5060.8833333345065,
+    "externalWorkJ": 0.0,
+    "liftPowerResidualMaxW": 0.001184905111715691,
+    "physicallyValidated": false,
+    "controller": true,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "89ff1cb042333eb4cc7076c112290f74fb63b006c132b9a0976e1f8ae32741a9",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 1.6143530956469476e-09,
+      "maxControlsRad": [
+        0.08357575890575841,
+        0.0020785448617966014,
+        0.04043602263233717
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": true,
+      "finalHeightM": 6.140969256872339,
+      "finalSpeedMps": 7.9670179485905726,
+      "last60sHeightSlopeMps": 0.0008156336513607593,
+      "sustainedFlightProven": false
+    }
+  },
+  "target80-assist": {
+    "variant": "target80",
+    "mode": "takeoff",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.008333333333333333,
+    "duration": 1800,
+    "time": 1800.0000000091138,
+    "assistanceN": 60,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 7.906239546242315,
+      "alpha": -0.037745631957010056,
+      "elevator": 0.07223851090647883,
+      "aileron": 0.001320558871548862,
+      "power": 261.88847158707375,
+      "residualNorm": 4.0926272115445994e-16,
+      "wingCL": 1.046916650805061,
+      "tailCL": -0.0879014594596523,
+      "valid": true
+    },
+    "stop": "horizon",
+    "liftoff": {
+      "t": 11.899999999999965,
+      "distance": 53.0449906693671,
+      "v": 7.749907592142728,
+      "reserve": 12488.916666666646
+    },
+    "firstSeparation": {
+      "t": 10.483333333333379,
+      "distance": 42.22952517562255,
+      "v": 7.514368669857473,
+      "reserve": 12700.0
+    },
+    "groundHops": 1,
+    "establishedFlight": true,
+    "reached5": {
+      "t": 52.77499999999765,
+      "distance": 380.27256976292443,
+      "reserve": 6398.541666666051
+    },
+    "maxHeight": 6.570510080220614,
+    "remainingWprime": 6398.541666666051,
+    "externalWorkJ": 2351.67687900024,
+    "liftPowerResidualMaxW": 0.001184905111715691,
+    "physicallyValidated": false,
+    "controller": true,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "89ff1cb042333eb4cc7076c112290f74fb63b006c132b9a0976e1f8ae32741a9",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 2.828528522513807e-10,
+      "maxControlsRad": [
+        0.08357427374209668,
+        0.0020765914781384364,
+        0.03758038222175124
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": true,
+      "finalHeightM": 6.570510080220614,
+      "finalSpeedMps": 7.990094353536725,
+      "last60sHeightSlopeMps": 0.000257983370354843,
+      "sustainedFlightProven": false
+    }
+  },
+  "target80-fine": {
+    "variant": "target80",
+    "mode": "takeoff",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.004166666666666667,
+    "duration": 120,
+    "time": 119.99999999997303,
+    "assistanceN": 60,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 7.906239546242315,
+      "alpha": -0.037745631957010056,
+      "elevator": 0.07223851090647883,
+      "aileron": 0.001320558871548862,
+      "power": 261.88847158707375,
+      "residualNorm": 4.0926272115445994e-16,
+      "wingCL": 1.046916650805061,
+      "tailCL": -0.0879014594596523,
+      "valid": true
+    },
+    "stop": "horizon",
+    "liftoff": {
+      "t": 11.920833333332977,
+      "distance": 53.20876824862947,
+      "v": 7.749822640900434,
+      "reserve": 12483.950000000295
+    },
+    "firstSeparation": {
+      "t": 10.47083333333306,
+      "distance": 42.1437323155039,
+      "v": 7.508251441278971,
+      "reserve": 12700.0
+    },
+    "groundHops": 1,
+    "establishedFlight": true,
+    "reached5": {
+      "t": 52.80416666668172,
+      "distance": 380.5004452823447,
+      "reserve": 6392.333333339321
+    },
+    "maxHeight": 5.153456480593064,
+    "remainingWprime": 6392.333333339321,
+    "externalWorkJ": 2349.250151091727,
+    "liftPowerResidualMaxW": 0.0004342558055392714,
+    "physicallyValidated": false,
+    "controller": true,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "89ff1cb042333eb4cc7076c112290f74fb63b006c132b9a0976e1f8ae32741a9",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 6.461959856096655e-09,
+      "maxControlsRad": [
+        0.08355980749414078,
+        0.0020766255635783137,
+        0.037623129073170274
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": true,
+      "finalHeightM": 5.153456480593064,
+      "finalSpeedMps": 7.914500144566078,
+      "last60sHeightSlopeMps": 0.002026923831037997,
+      "sustainedFlightProven": false
+    }
+  },
+  "target-pitch-pulse": {
+    "variant": "target80",
+    "mode": "trim",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.008333333333333333,
+    "duration": 120,
+    "time": 120.00000000004157,
+    "assistanceN": 0,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 7.906239546242315,
+      "alpha": -0.037745631957010056,
+      "elevator": 0.07223851090647883,
+      "aileron": 0.001320558871548862,
+      "power": 261.88847158707375,
+      "residualNorm": 4.0926272115445994e-16,
+      "wingCL": 1.046916650805061,
+      "tailCL": -0.0879014594596523,
+      "valid": true
+    },
+    "stop": "horizon",
+    "liftoff": null,
+    "firstSeparation": null,
+    "groundHops": 0,
+    "establishedFlight": false,
+    "reached5": null,
+    "maxHeight": 18.91199728371262,
+    "remainingWprime": 12700.0,
+    "externalWorkJ": 0.0,
+    "liftPowerResidualMaxW": 1.7053025658242404e-13,
+    "physicallyValidated": false,
+    "controller": false,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "89ff1cb042333eb4cc7076c112290f74fb63b006c132b9a0976e1f8ae32741a9",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 0.0,
+      "maxControlsRad": [
+        0.08867629034849737,
+        0.001320558871548862,
+        0.0
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": false,
+      "finalHeightM": 18.91199728371262,
+      "finalSpeedMps": 7.901748203633979,
+      "last60sHeightSlopeMps": 0.0003334514271469478,
+      "sustainedFlightProven": false
+    }
+  },
+  "current-trim": {
+    "variant": "current",
+    "mode": "trim",
+    "engine": "JSBSim 1.3.3",
+    "dt": 0.008333333333333333,
+    "duration": 30,
+    "time": 29.999999999998938,
+    "assistanceN": 0,
+    "peakPowerW": 450,
+    "trim": {
+      "speed": 8.046539622259942,
+      "alpha": -0.03766446101363899,
+      "elevator": 0.06719687900880308,
+      "aileron": 0.0015703936547514224,
+      "power": 319.80869519095836,
+      "residualNorm": 9.214098026882382e-18,
+      "wingCL": 1.0474002178130695,
+      "tailCL": -0.10010808649580566,
+      "valid": true
+    },
+    "stop": "horizon",
+    "liftoff": null,
+    "firstSeparation": null,
+    "groundHops": 0,
+    "establishedFlight": false,
+    "reached5": null,
+    "maxHeight": 18.887405930903277,
+    "remainingWprime": 12135.739144273248,
+    "externalWorkJ": 0.0,
+    "liftPowerResidualMaxW": 1.7053025658242404e-13,
+    "physicallyValidated": false,
+    "controller": false,
+    "pilot": {
+      "CP_W": 301.0,
+      "Wprime_J": 12700,
+      "measuredForTeam": false,
+      "subCPFatigueModel": false
+    },
+    "cruisePowerPolicy": "min(CP, level-trim power + 3 W); no reserve intentionally used in cruise",
+    "parametersSHA256": "efff3f30ad4d9bc40d91923de3acb036bff455e4d33d7c2837caee3d1f682a75",
+    "runnerSHA256": "ddbde3f72b3408c240d97a3750bc69ca43968e317db0869b59dc6145fcfa27f0",
+    "checks": {
+      "maxHelperAfterLiftoffN": 0.0,
+      "reserveLedgerErrorJ": 2.0348807083792053e-09,
+      "maxControlsRad": [
+        0.06719687900880308,
+        0.0015703936547514224,
+        0.0
+      ]
+    },
+    "outcome": {
+      "holdsHeightForThisRun": false,
+      "finalHeightM": 18.887405930903277,
+      "finalSpeedMps": 8.04227707166018,
+      "last60sHeightSlopeMps": 0.0004956367118300086,
+      "sustainedFlightProven": false
+    }
+  }
+}

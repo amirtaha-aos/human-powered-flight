@@ -1,0 +1,21 @@
+{
+  "url": "https://humanpowerflight.pages.dev",
+  "date": "2026-10-24",
+  "checks": [
+    "anonymous studio redirects to login",
+    "protected /team-data.mjs",
+    "protected /team-images/asma-yaghoubi-sky-theta-purple-v2.png",
+    "existing admin sign-in",
+    "admin identity",
+    "live bytes match team.html",
+    "live bytes match team-data.mjs",
+    "live bytes match team-ui.js",
+    "live bytes match team.css",
+    "live bytes match team-images/asma-yaghoubi-sky-theta-purple-v2.png",
+    "English team route available",
+    "verification admin session closed"
+  ],
+  "deployment": "https://e48cf408.humanpowerflight.pages.dev",
+  "assetBuild": "b469c1386188",
+  "portrait": "team-images/asma-yaghoubi-sky-theta-purple-v2.png"
+}

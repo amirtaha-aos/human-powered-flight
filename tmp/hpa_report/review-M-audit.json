@@ -1,0 +1,46 @@
+{
+  "en": {
+    "pages": 61,
+    "changed_since_first_M_render": [
+      17,
+      19,
+      31,
+      50
+    ],
+    "preserved_template_parts": 62,
+    "status": "final rendered report reviewed; PDFs copied to delivery folder",
+    "visual_review": "All pages reviewed in overview sheets across the revision cycle; changed and key pages reviewed at full render size, including pages 8, 9, 27, 60 and 61. No visible overflow found.",
+    "deliverables": {
+      "docx": {
+        "path": "/Users/amirtaha/Documents/New project/output/hpa_report/HPA_Report_RevM_EN.docx",
+        "sha256": "af2e2dc352f643f9f7dec1e149b665455135c0973bdd1e453127b900a6abd9a2"
+      },
+      "pdf": {
+        "path": "/Users/amirtaha/Documents/New project/output/hpa_report/HPA_Report_RevM_EN.pdf",
+        "sha256": "ec654e8651bfe13ff297f6fff5c82c2288f680a3d510ea2279095cefd8673020"
+      }
+    }
+  },
+  "fa": {
+    "pages": 61,
+    "changed_since_first_M_render": [
+      9,
+      17,
+      19,
+      31
+    ],
+    "preserved_template_parts": 62,
+    "status": "final rendered report reviewed; PDFs copied to delivery folder",
+    "visual_review": "All pages reviewed in overview sheets across the revision cycle; changed and key pages reviewed at full render size, including pages 8, 9, 27, 60 and 61. No visible overflow found.",
+    "deliverables": {
+      "docx": {
+        "path": "/Users/amirtaha/Documents/New project/output/hpa_report/HPA_Report_RevM_FA.docx",
+        "sha256": "7e1baacf51d603549b486178b45035ef9b7f3b891105206451b87fb25192f7c0"
+      },
+      "pdf": {
+        "path": "/Users/amirtaha/Documents/New project/output/hpa_report/HPA_Report_RevM_FA.pdf",
+        "sha256": "5960b0ddd7798e6880ee9512f3194b3fa5ee2877790c02e8248e163be5fc86e3"
+      }
+    }
+  }
+}

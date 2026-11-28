@@ -1,0 +1,92 @@
+{
+  "checks": 25,
+  "passed": [
+    "pusher fixed-wing geometry and mass",
+    "pusher cut pedalling: loses energy and reaches ground",
+    "pusher depleted W prime does not sustain climb on deficient CP",
+    "pusher rudder reverses yaw and slips; cannot command bank",
+    "pusher 30/120 Hz power-cut convergence",
+    "pusher zero power can briefly zoom but cannot gain total energy",
+    "tractor fixed-wing geometry and mass",
+    "tractor cut pedalling: loses energy and reaches ground",
+    "tractor depleted W prime does not sustain climb on deficient CP",
+    "tractor rudder reverses yaw and slips; cannot command bank",
+    "tractor 30/120 Hz power-cut convergence",
+    "tractor zero power can briefly zoom but cannot gain total energy",
+    "pusher-refined fixed-wing geometry and mass",
+    "pusher-refined cut pedalling: loses energy and reaches ground",
+    "pusher-refined depleted W prime does not sustain climb on deficient CP",
+    "pusher-refined rudder reverses yaw and slips; cannot command bank",
+    "pusher-refined 30/120 Hz power-cut convergence",
+    "pusher-refined zero power can briefly zoom but cannot gain total energy",
+    "tractor-refined fixed-wing geometry and mass",
+    "tractor-refined cut pedalling: loses energy and reaches ground",
+    "tractor-refined depleted W prime does not sustain climb on deficient CP",
+    "tractor-refined rudder reverses yaw and slips; cannot command bank",
+    "tractor-refined 30/120 Hz power-cut convergence",
+    "tractor-refined zero power can briefly zoom but cannot gain total energy",
+    "UI explicitly identifies paused, terminated and descending states"
+  ],
+  "results": [
+    {
+      "model": "pusher",
+      "test": "450 W for 10 s then 0 W",
+      "contact_s": 31.741666666665505,
+      "sink_at20_ms": -0.266740330321084,
+      "energy_residual_J": -1.0874908139640975
+    },
+    {
+      "model": "pusher",
+      "test": "450 W requested; physiological cap",
+      "cp_W": 301,
+      "level_W": 353.64761180358073,
+      "contact_s": 304.34999999988753,
+      "sink_at150_ms": -0.04040822306078578
+    },
+    {
+      "model": "tractor",
+      "test": "450 W for 10 s then 0 W",
+      "contact_s": 28.966666666665663,
+      "sink_at20_ms": -0.29152426508206924,
+      "energy_residual_J": -1.1996269530721184
+    },
+    {
+      "model": "tractor",
+      "test": "450 W requested; physiological cap",
+      "cp_W": 301,
+      "level_W": 388.520917985943,
+      "contact_s": 213.0583333333039,
+      "sink_at150_ms": -0.06671113421666396
+    },
+    {
+      "model": "pusher-refined",
+      "test": "450 W for 10 s then 0 W",
+      "contact_s": 36.64999999999856,
+      "sink_at20_ms": -0.22274882147173622,
+      "energy_residual_J": -0.9789957051406715
+    },
+    {
+      "model": "pusher-refined",
+      "test": "450 W requested; physiological cap",
+      "cp_W": 301,
+      "level_W": 323.92174146548314,
+      "contact_s": 610.0083333329429,
+      "sink_at150_ms": -0.01609544439613848
+    },
+    {
+      "model": "tractor-refined",
+      "test": "450 W for 10 s then 0 W",
+      "contact_s": 32.79999999999878,
+      "sink_at20_ms": -0.2480151963744228,
+      "energy_residual_J": -1.10551876924817
+    },
+    {
+      "model": "tractor-refined",
+      "test": "450 W requested; physiological cap",
+      "cp_W": 301,
+      "level_W": 363.023913751249,
+      "contact_s": 282.8249999999071,
+      "sink_at150_ms": -0.043166815217221266
+    }
+  ]
+}

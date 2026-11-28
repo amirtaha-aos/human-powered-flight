@@ -1,0 +1,26 @@
+{
+  "tractor": {
+    "Main wing": 12.000000000000002,
+    "Body, seat + supports": 6.053191632127724,
+    "Empennage": 2.8,
+    "Transmission, incl. wheel branch": 4.164806946556709,
+    "Propeller": 1.3,
+    "Landing gear": 1.82,
+    "Controls + instruments": 1.2027175702951,
+    "Wing wire allowance": 0.8,
+    "Unallocated reserve": 2.6833791302809935,
+    "Unlocated equipment": 2
+  },
+  "pusher": {
+    "Main wing": 12.000000000000002,
+    "Body, seat + supports": 5.194668295020427,
+    "Empennage": 2.8,
+    "Transmission, incl. wheel branch": 5.1711599809508275,
+    "Propeller": 1.3,
+    "Landing gear": 1.82,
+    "Controls + instruments": 1.2027175702951,
+    "Wing wire allowance": 0.8,
+    "Unallocated reserve": 2.6833791302809935,
+    "Unlocated equipment": 2
+  }
+}

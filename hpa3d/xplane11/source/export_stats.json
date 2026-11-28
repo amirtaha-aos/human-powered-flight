@@ -1,0 +1,11 @@
+{
+  "vertices": 194011,
+  "indices": 841320,
+  "parts": 55,
+  "axes": "X right Y up Z aft; nose origin",
+  "dimensions": {
+    "span": 24,
+    "diameter": 2.72
+  },
+  "tested_in_xplane": false
+}

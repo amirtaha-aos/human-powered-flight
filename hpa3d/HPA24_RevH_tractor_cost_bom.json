@@ -1,0 +1,528 @@
+[
+  {
+    "id": "wing-R-0",
+    "name": "پنل 1 بال راست",
+    "en": "R WING · PANEL 1",
+    "mass": 2.5,
+    "material": "تیر کربن/اپوکسی؛ ریب ساندویچی فوم/PET؛ روکش فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wing-R-1",
+    "name": "پنل 2 بال راست",
+    "en": "R WING · PANEL 2",
+    "mass": 1.9,
+    "material": "تیر کربن/اپوکسی؛ ریب ساندویچی فوم/PET؛ روکش فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wing-R-2",
+    "name": "پنل 3 بال راست",
+    "en": "R WING · PANEL 3",
+    "mass": 1.3,
+    "material": "تیر کربن/اپوکسی؛ ریب ساندویچی فوم/PET؛ روکش فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "aileron-R",
+    "name": "شهپر راست",
+    "en": "R AILERON",
+    "mass": 0.3,
+    "material": "کربن/اپوکسی و فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wing-L-0",
+    "name": "پنل 1 بال چپ",
+    "en": "L WING · PANEL 1",
+    "mass": 2.5,
+    "material": "تیر کربن/اپوکسی؛ ریب ساندویچی فوم/PET؛ روکش فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wing-L-1",
+    "name": "پنل 2 بال چپ",
+    "en": "L WING · PANEL 2",
+    "mass": 1.9,
+    "material": "تیر کربن/اپوکسی؛ ریب ساندویچی فوم/PET؛ روکش فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wing-L-2",
+    "name": "پنل 3 بال چپ",
+    "en": "L WING · PANEL 3",
+    "mass": 1.3,
+    "material": "تیر کربن/اپوکسی؛ ریب ساندویچی فوم/PET؛ روکش فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "aileron-L",
+    "name": "شهپر چپ",
+    "en": "L AILERON",
+    "mass": 0.3,
+    "material": "کربن/اپوکسی و فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "boom",
+    "name": "تیر دم و پایهٔ بال",
+    "en": "BOOM & SIDE PORTAL",
+    "mass": 2.8,
+    "material": "لولهٔ کربن/اپوکسی؛ اتصالات موضعی آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "canopy",
+    "name": "پوستهٔ شفاف کابین",
+    "en": "COCKPIT SHELL",
+    "mass": 0.65,
+    "material": "فیلم PET شفاف و قاب کربنی سبک",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "seat",
+    "name": "شاسی و صندلی",
+    "en": "SEAT & FRAME",
+    "mass": 1.55,
+    "material": "ساندویچ کربن/فوم؛ شاسی لوله‌ای کربنی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "instruments",
+    "name": "ابزار عقربه‌ای فوق‌سبک و حسگرها",
+    "en": "LIGHT ANALOGUE INSTRUMENTS",
+    "mass": 0.22,
+    "material": "پایهٔ کربنی؛ سرعت‌سنج دیافراگمی و دورسنج عقربه‌ای",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "cockpit-controls",
+    "name": "دسته‌های کنترل کابین",
+    "en": "COCKPIT HAND CONTROLS",
+    "mass": 0.5,
+    "material": "آلومینیوم 6061-T6 پیشنهادی؛ کابل فولادی کنترل",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "crank",
+    "name": "محور رکاب و طبق ۴۰ دندانه",
+    "en": "CRANK / 40T",
+    "mass": 0.48,
+    "material": "کرانک و پولی 7075-T6 پیشنهادی؛ محور فولادی موضعی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "bearing-crank",
+    "name": "یاتاقان رکاب",
+    "en": "BEARING SUPPORT",
+    "mass": 0.065,
+    "material": "رینگ و ساچمهٔ فولادی؛ پایهٔ کربنی/آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "jackshaft",
+    "name": "شفت واسط و پولی‌های ۲۰ / ۴۶",
+    "en": "JACKSHAFT / 20T + 46T",
+    "mass": 0.22,
+    "material": "پولی 7075-T6 پیشنهادی؛ محور فولادی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "bearing-jack",
+    "name": "یاتاقان واسط",
+    "en": "BEARING SUPPORT",
+    "mass": 0.065,
+    "material": "رینگ و ساچمهٔ فولادی؛ پایهٔ کربنی/آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "upper-shaft",
+    "name": "محور بالایی و پولی ۴۰",
+    "en": "UPPER SHAFT / 40T",
+    "mass": 0.14,
+    "material": "پولی 7075-T6 پیشنهادی؛ محور فولادی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "bearing-upper",
+    "name": "یاتاقان بالایی",
+    "en": "BEARING SUPPORT",
+    "mass": 0.065,
+    "material": "رینگ و ساچمهٔ فولادی؛ پایهٔ کربنی/آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "belt-1",
+    "name": "تسمهٔ دندانه‌دار اول",
+    "en": "TIMING BELT 1",
+    "mass": 0.105,
+    "material": "پلی‌یورتان تقویت‌شده با الیاف کربن؛ پروفیل سازنده",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "belt-2",
+    "name": "تسمهٔ دندانه‌دار دوم",
+    "en": "TIMING BELT 2",
+    "mass": 0.095,
+    "material": "پلی‌یورتان تقویت‌شده با الیاف کربن؛ پروفیل سازنده",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "bevel-input",
+    "name": "چرخ‌دندهٔ مخروطی ورودی",
+    "en": "BEVEL INPUT / 1:1",
+    "mass": 0.12,
+    "material": "فولاد سخت‌کاری‌شونده؛ گرید و عملیات حرارتی تعیین نشده",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "bevel-output",
+    "name": "چرخ‌دندهٔ مخروطی خروجی",
+    "en": "BEVEL OUTPUT / 1:1",
+    "mass": 0.12,
+    "material": "فولاد سخت‌کاری‌شونده؛ گرید و عملیات حرارتی تعیین نشده",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "gearbox-housing",
+    "name": "پوستهٔ شفاف گیربکس",
+    "en": "BEVEL HOUSING",
+    "mass": 0.14,
+    "material": "پوستهٔ نازک 6061-T6 پیشنهادی؛ در نما شفاف شده",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wire--1",
+    "name": "مهار چپ",
+    "en": "LIFT WIRE",
+    "mass": 0.4,
+    "material": "کابل فولادی کششی؛ قطر و ظرفیت هنوز تعیین نشده",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wire-1",
+    "name": "مهار راست",
+    "en": "LIFT WIRE",
+    "mass": 0.4,
+    "material": "کابل فولادی کششی؛ قطر و ظرفیت هنوز تعیین نشده",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "tail-h",
+    "name": "دم افقی",
+    "en": "HORIZONTAL STABILIZER",
+    "mass": 1.12,
+    "material": "تیر کربن/اپوکسی؛ ریب فوم و فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "elevator",
+    "name": "سکان افقی",
+    "en": "ELEVATOR",
+    "mass": 0.48,
+    "material": "کربن/اپوکسی و فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "tail-v",
+    "name": "دم عمودی",
+    "en": "VERTICAL FIN",
+    "mass": 0.78,
+    "material": "کربن/اپوکسی، ریب فوم و فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "rudder",
+    "name": "سکان عمودی",
+    "en": "RUDDER",
+    "mass": 0.42,
+    "material": "کربن/اپوکسی و فیلم PET",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "rudder-linkage",
+    "name": "کابل‌ها و اهرم رادر",
+    "en": "RUDDER PULL-PULL ROUTE",
+    "mass": 0.3,
+    "material": "کابل فولادی؛ قرقره و اهرم سبک؛ مشخصات نهایی باز",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "propeller",
+    "name": "پروانهٔ کشنده Clark Y",
+    "en": "TRACTOR / CLARK Y",
+    "mass": 1.3,
+    "material": "پوستهٔ کربن/اپوکسی و هستهٔ فوم؛ توپی 7075-T6 پیشنهادی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "gear",
+    "name": "پایه‌های ارابهٔ فرود",
+    "en": "LANDING GEAR",
+    "mass": 0.45,
+    "material": "لولهٔ کربنی و اتصالات 6061-T6 پیشنهادی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wheel-front",
+    "name": "چرخ اصلی",
+    "en": "MAIN WHEEL",
+    "mass": 0.35,
+    "material": "رینگ آلومینیومی سبک؛ تایر لاستیکی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wheel-rear",
+    "name": "چرخ عقب",
+    "en": "REAR WHEEL",
+    "mass": 0.2,
+    "material": "رینگ آلومینیومی سبک؛ تایر لاستیکی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "shaft-front",
+    "name": "شفت کوتاه ملخ جلو",
+    "en": "FORWARD TORQUE TUBE",
+    "mass": 0.48026783532488615,
+    "material": "لولهٔ کربن/اپوکسی با لایه‌های ±۴۵° و ۰°؛ آرایش نهایی باز",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "bearing-front-1",
+    "name": "یاتاقان جلویی 1",
+    "en": "FORWARD BEARING 1",
+    "mass": 0.065,
+    "material": "رینگ و ساچمهٔ فولادی؛ پایهٔ کربنی/آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "bearing-front-2",
+    "name": "یاتاقان جلویی 2",
+    "en": "FORWARD BEARING 2",
+    "mass": 0.065,
+    "material": "رینگ و ساچمهٔ فولادی؛ پایهٔ کربنی/آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "bearing-front-3",
+    "name": "یاتاقان جلویی 3",
+    "en": "FORWARD BEARING 3",
+    "mass": 0.065,
+    "material": "رینگ و ساچمهٔ فولادی؛ پایهٔ کربنی/آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "coupling-front",
+    "name": "کوپلینگ شفت جلو",
+    "en": "FORWARD SHAFT COUPLING",
+    "mass": 0.07,
+    "material": "7075-T6 پیشنهادی با بوش/پیچ فولادی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "front-support",
+    "name": "تکیه‌گاه‌های متصلِ شفت جلو",
+    "en": "FORWARD PROP SUPPORT",
+    "mass": 0.8585233371072971,
+    "material": "لولهٔ کربن/اپوکسی ۱۶/۱۴٫۸ mm؛ بست‌های آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "pitot-wing",
+    "name": "پیتوت بال، پایه و خطوط فشار",
+    "en": "WING PITOT / MOUNT / PRESSURE LINES",
+    "mass": 0.10271757029510008,
+    "material": "لولهٔ کربنی، سر فلزی، دو شیلنگ پلیمری",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "drive-bearing-mounts",
+    "name": "اتصال یاتاقان‌های واسط و بالایی به سازه",
+    "en": "JACKSHAFT / UPPER BEARING FRAME MOUNTS",
+    "mass": 0.1378455316586389,
+    "material": "لولهٔ کربن ۱۴/۱۲٫۸ mm و بست آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wheel-driver",
+    "name": "طبق شاخهٔ چرخ ۴۰ دندانه",
+    "en": "WHEEL BRANCH DRIVER / 40T",
+    "mass": 0.095,
+    "material": "آلومینیوم 7075-T6 پیشنهادی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wheel-freewheel",
+    "name": "دندهٔ چرخ ۲۰ دندانه و هرزگرد",
+    "en": "WHEEL SPROCKET / 20T + FREEWHEEL",
+    "mass": 0.16,
+    "material": "دنده و هرزگرد فولادی؛ پوستهٔ آلومینیومی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wheel-clutch",
+    "name": "کلاچ کنترل‌شوندهٔ شروع حرکت",
+    "en": "CONTROLLED LAUNCH CLUTCH",
+    "mass": 0.18,
+    "material": "صفحات اصطکاکی، توپی آلومینیومی و محور فولادی",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wheel-chain",
+    "name": "زنجیر انتقال نیرو به چرخ",
+    "en": "WHEEL DRIVE CHAIN",
+    "mass": 0.22536427896447553,
+    "material": "زنجیر فولادی سبک؛ جرم خطی فرضی ۱۰۰ g/m",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wheel-mounts",
+    "name": "پایهٔ محور چرخ و تنظیم کشش",
+    "en": "WHEEL AXLE / TENSION ADJUSTMENT MOUNTS",
+    "mass": 0.14,
+    "material": "لولهٔ کربن و بلوک‌های آلومینیومی شیاردار",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "wheel-guard",
+    "name": "محافظ و کابل فرمان کلاچ",
+    "en": "CHAIN GUARD / CLUTCH CONTROL",
+    "mass": 0.1,
+    "material": "محافظ کامپوزیتی و کابل فولادی با غلاف",
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "reserve",
+    "name": "ذخیرهٔ اقلام تخصیص‌نیافته",
+    "en": "Unallocated hardware reserve",
+    "mass": 2.6833791302809935,
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "equipment",
+    "name": "تجهیزات هنوز جانمایی‌نشده",
+    "en": "Unlocated equipment",
+    "mass": 2.0,
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "fabrication",
+    "name": "ساخت، جیگ و دستمزد",
+    "en": "Fabrication, tooling and labour",
+    "mass": 0,
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  },
+  {
+    "id": "testing",
+    "name": "آزمون، حمل و ضایعات",
+    "en": "Testing, shipping and scrap",
+    "mass": 0,
+    "quantity": 1,
+    "unitPrice": null,
+    "status": "quote_required"
+  }
+]

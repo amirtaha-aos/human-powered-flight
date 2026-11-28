@@ -1,0 +1,1354 @@
+{
+  "pusher": {
+    "mass": 95.0476393646838,
+    "empty": 32.97192497654735,
+    "driveMass": 5.171159980950828,
+    "cg": {
+      "known": 1.8159258054659935,
+      "bounds": [
+        1.726447843926865,
+        2.1083214864737836
+      ],
+      "knownPercentMAC": 51.43989454685632,
+      "approved": false
+    },
+    "levelPower": 289.0564423894375,
+    "stall": 26.123922675566398,
+    "takeoffSpeed": 31.34870721067967,
+    "wheelMass": 1.6666935795731836,
+    "clutchOn": {
+      "liftoff": {
+        "time": 33.17499999999876,
+        "distance": 206.8222598296793,
+        "speed": 31.495185437290203
+      },
+      "stop": "liftoff",
+      "time": 33.17499999999876,
+      "distance": 206.8222598296793,
+      "clutchEnergy": 147.99862897466102,
+      "samples": [
+        {
+          "time": 0.008333333333333333,
+          "distance": 0.00003517903663992512,
+          "speed": 0.030394687656895302,
+          "wheelForce": 31.439919403866234,
+          "wheelInput": 102.42962056303548,
+          "propInput": 239.00244798041615,
+          "clutchHeat": 92.18665850673193
+        },
+        {
+          "time": 1.0083333333333322,
+          "distance": 0.49767996954523586,
+          "speed": 3.4831113975345107,
+          "wheelForce": 31.439919403866234,
+          "wheelInput": 102.42962056303548,
+          "propInput": 239.00244798041615,
+          "clutchHeat": 62.00404590361557
+        },
+        {
+          "time": 2.008333333333329,
+          "distance": 1.898805475985574,
+          "speed": 6.544546708051144,
+          "wheelForce": 31.439919403866234,
+          "wheelInput": 102.42962056303548,
+          "propInput": 239.00244798041615,
+          "clutchHeat": 35.241167632816946
+        },
+        {
+          "time": 3.0083333333333253,
+          "distance": 4.100069056221695,
+          "speed": 9.216561902064225,
+          "wheelForce": 16.189412971085037,
+          "wheelInput": 52.74426459129548,
+          "propInput": 288.6878039521562,
+          "clutchHeat": 6.1109318007482685
+        },
+        {
+          "time": 4.008333333333322,
+          "distance": 6.957455945284383,
+          "speed": 11.269178256447553,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 5.008333333333372,
+          "distance": 10.335927455158203,
+          "speed": 13.022771822168341,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 6.008333333333422,
+          "distance": 14.175499808990978,
+          "speed": 14.59438602059779,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 7.008333333333471,
+          "distance": 18.429724588915548,
+          "speed": 16.012511223902624,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 8.00833333333352,
+          "distance": 23.05925770012765,
+          "speed": 17.300010394971387,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 9.008333333333463,
+          "distance": 28.03045926762441,
+          "speed": 18.475269642216947,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 10.008333333333406,
+          "distance": 33.31428981911716,
+          "speed": 19.553171021622184,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 11.008333333333349,
+          "distance": 38.88544891015362,
+          "speed": 20.545866906217167,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 12.008333333333292,
+          "distance": 44.72170372766473,
+          "speed": 21.46337883252028,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 13.008333333333235,
+          "distance": 50.80336361137478,
+          "speed": 22.31405502789003,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 14.008333333333178,
+          "distance": 57.112865851441065,
+          "speed": 23.10491903736114,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 15.008333333333121,
+          "distance": 63.63444635968534,
+          "speed": 23.841936105226996,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 16.008333333333066,
+          "distance": 70.35387536119175,
+          "speed": 24.5302179100474,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 17.00833333333301,
+          "distance": 77.2582432352789,
+          "speed": 25.174181114648135,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 18.008333333332953,
+          "distance": 84.33578534831236,
+          "speed": 25.77767118952804,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 19.008333333332896,
+          "distance": 91.57573746631842,
+          "speed": 26.344059969014165,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 20.00833333333284,
+          "distance": 98.96818801515487,
+          "speed": 26.875799130810925,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 21.008333333332782,
+          "distance": 106.50355033317878,
+          "speed": 27.373308929385654,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 22.008333333332725,
+          "distance": 114.17265909110421,
+          "speed": 27.83924138659832,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 23.00833333333267,
+          "distance": 121.96711633847548,
+          "speed": 28.27622903997529,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 24.00833333333261,
+          "distance": 129.87921072717455,
+          "speed": 28.68659237931872,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 25.008333333332555,
+          "distance": 137.90183815736268,
+          "speed": 29.07239060757036,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 26.008333333332498,
+          "distance": 146.02843501379144,
+          "speed": 29.435462018910847,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 27.00833333333244,
+          "distance": 154.25292147469744,
+          "speed": 29.777456495561886,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 28.008333333332384,
+          "distance": 162.56965296960874,
+          "speed": 30.099861941298165,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 29.008333333332327,
+          "distance": 170.97337829731273,
+          "speed": 30.404025993069286,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 30.00833333333227,
+          "distance": 179.45920323830103,
+          "speed": 30.69117401416687,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 31.008333333332214,
+          "distance": 188.02255873912495,
+          "speed": 30.962424129032552,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 32.00833333333216,
+          "distance": 196.65917293130082,
+          "speed": 31.218799882142743,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 33.008333333332104,
+          "distance": 205.36497673422906,
+          "speed": 31.45910477341384,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        }
+      ]
+    },
+    "clutchOff": {
+      "liftoff": {
+        "time": 33.6916666666654,
+        "distance": 207.60898289840637,
+        "speed": 31.495324210925016
+      },
+      "stop": "liftoff",
+      "time": 33.6916666666654,
+      "distance": 207.60898289840637,
+      "clutchEnergy": 0,
+      "samples": [
+        {
+          "time": 0.008333333333333333,
+          "distance": 0.000029718804041452456,
+          "speed": 0.025677046691814923,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 1.0083333333333322,
+          "distance": 0.4337867400130464,
+          "speed": 3.072432512925893,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 2.008333333333329,
+          "distance": 1.6742338712958014,
+          "speed": 5.797334857314556,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 3.0083333333333253,
+          "distance": 3.6230704351747915,
+          "speed": 8.182352345407818,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 4.008333333333322,
+          "distance": 6.193557932568824,
+          "speed": 10.281720262688633,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 5.008333333333372,
+          "distance": 9.313076355306912,
+          "speed": 12.14257038591556,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 6.008333333333422,
+          "distance": 12.92100053305862,
+          "speed": 13.804137653845384,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 7.008333333333471,
+          "distance": 16.96655937708637,
+          "speed": 15.298292752113047,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 8.00833333333352,
+          "distance": 21.406937818121197,
+          "speed": 16.65065113002101,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 9.008333333333463,
+          "distance": 26.20570754083224,
+          "speed": 17.881775235549952,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 10.008333333333406,
+          "distance": 31.331576491578197,
+          "speed": 19.008246496493527,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 11.008333333333349,
+          "distance": 36.75740929945064,
+          "speed": 20.043540909395198,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 12.008333333333292,
+          "distance": 42.45946393823866,
+          "speed": 20.99871444028069,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 13.008333333333235,
+          "distance": 48.41679585003296,
+          "speed": 21.882929157974587,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 14.008333333333178,
+          "distance": 54.610790094784576,
+          "speed": 22.70385433634755,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 15.008333333333121,
+          "distance": 61.02479107334185,
+          "speed": 23.46797234054892,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 16.008333333333066,
+          "distance": 67.64380680173218,
+          "speed": 24.1808129479387,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 17.00833333333301,
+          "distance": 74.45427047301128,
+          "speed": 24.847134075263366,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 18.008333333332953,
+          "distance": 81.44384637168143,
+          "speed": 25.47106229902325,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 19.008333333332896,
+          "distance": 88.60127041580125,
+          "speed": 26.056203063450173,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 20.00833333333284,
+          "distance": 95.91621796064135,
+          "speed": 26.605724872936957,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 21.008333333332782,
+          "distance": 103.37901995226382,
+          "speed": 27.120681252738926,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 22.008333333332725,
+          "distance": 110.98020144720448,
+          "speed": 27.602559106067407,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 23.00833333333267,
+          "distance": 118.71097404993716,
+          "speed": 28.05417624614762,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 24.00833333333261,
+          "distance": 126.56328290044146,
+          "speed": 28.478007083848965,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 25.008333333332555,
+          "distance": 134.52971957896708,
+          "speed": 28.876240036195433,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 26.008333333332498,
+          "distance": 142.6034492047816,
+          "speed": 29.25082289637788,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 27.00833333333244,
+          "distance": 150.7781488201656,
+          "speed": 29.60349913359958,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 28.008333333332384,
+          "distance": 159.04795485305502,
+          "speed": 29.935837262007734,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 29.008333333332327,
+          "distance": 167.40741796164252,
+          "speed": 30.24925484516746,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 30.00833333333227,
+          "distance": 175.85146394024338,
+          "speed": 30.545038299771758,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 31.008333333332214,
+          "distance": 184.37535964682598,
+          "speed": 30.824359374511292,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 32.00833333333216,
+          "distance": 192.9746831254249,
+          "speed": 31.08828897139842,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 33.008333333332104,
+          "distance": 201.64529725966074,
+          "speed": 31.3378088235549,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        }
+      ]
+    },
+    "cutoffKmh": 10.555751316061707,
+    "normalFraction": 0.6411693394144602
+  },
+  "tractor": {
+    "mass": 94.89980966739698,
+    "empty": 32.824095279260526,
+    "driveMass": 4.164806946556709,
+    "cg": {
+      "known": 1.6233994801289282,
+      "bounds": [
+        1.5432834580632184,
+        1.9257519623403911
+      ],
+      "knownPercentMAC": 27.865242464766705,
+      "approved": false
+    },
+    "levelPower": 316.8792802196094,
+    "stall": 26.604171201558014,
+    "takeoffSpeed": 31.92500544186962,
+    "wheelMass": 1.6666935795731836,
+    "clutchOn": {
+      "liftoff": {
+        "time": 35.48333333333196,
+        "distance": 227.41893459226856,
+        "speed": 32.03034140983313
+      },
+      "stop": "liftoff",
+      "time": 35.48333333333196,
+      "distance": 227.41893459226856,
+      "clutchEnergy": 147.7183427218683,
+      "samples": [
+        {
+          "time": 0.008333333333333333,
+          "distance": 0.000035244448743193236,
+          "speed": 0.030451203714118955,
+          "wheelForce": 31.439919403866234,
+          "wheelInput": 102.42962056303548,
+          "propInput": 239.00244798041615,
+          "clutchHeat": 92.18665850673193
+        },
+        {
+          "time": 1.0083333333333322,
+          "distance": 0.49857401111217436,
+          "speed": 3.4892593522042232,
+          "wheelForce": 31.439919403866234,
+          "wheelInput": 102.42962056303548,
+          "propInput": 239.00244798041615,
+          "clutchHeat": 61.95074864855975
+        },
+        {
+          "time": 2.008333333333329,
+          "distance": 1.9021057483379107,
+          "speed": 6.555541768777343,
+          "wheelForce": 31.439919403866234,
+          "wheelInput": 102.42962056303548,
+          "propInput": 239.00244798041615,
+          "clutchHeat": 35.14545958302677
+        },
+        {
+          "time": 3.0083333333333253,
+          "distance": 4.106899742762907,
+          "speed": 9.230198583166695,
+          "wheelForce": 16.027016286774014,
+          "wheelInput": 52.21518464865963,
+          "propInput": 289.216883894792,
+          "clutchHeat": 5.988948664498359
+        },
+        {
+          "time": 4.008333333333322,
+          "distance": 6.968149027726866,
+          "speed": 11.283803358297858,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 5.008333333333372,
+          "distance": 10.350978874856482,
+          "speed": 13.03945551821901,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 6.008333333333422,
+          "distance": 14.1954274035782,
+          "speed": 14.612757608750162,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 7.008333333333471,
+          "distance": 18.45495666798915,
+          "speed": 16.03229140755373,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 8.00833333333352,
+          "distance": 23.090154418444857,
+          "speed": 17.3209840006466,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 9.008333333333463,
+          "distance": 28.067327664104713,
+          "speed": 18.497266852671647,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 10.008333333333406,
+          "distance": 33.35739453148272,
+          "speed": 19.5760546309411,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 11.008333333333349,
+          "distance": 38.93501995311685,
+          "speed": 20.569523649311016,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 12.008333333333292,
+          "distance": 44.777942264790084,
+          "speed": 21.487713425201676,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 13.008333333333235,
+          "distance": 50.8664463383613,
+          "speed": 22.33898600735394,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 14.008333333333178,
+          "distance": 57.18294840227623,
+          "speed": 23.130375807000682,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 15.008333333333121,
+          "distance": 63.71166601235254,
+          "speed": 23.867856794694124,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 16.008333333333066,
+          "distance": 70.43835323147033,
+          "speed": 24.556547795224798,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 17.00833333333301,
+          "distance": 77.35008608907638,
+          "speed": 25.20087142826165,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 18.008333333332953,
+          "distance": 84.43508712422845,
+          "speed": 25.80467820874922,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 19.008333333332896,
+          "distance": 91.68258057396143,
+          "speed": 26.37134430267353,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 20.00833333333284,
+          "distance": 99.08263613680302,
+          "speed": 26.90322380910313,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 21.008333333332782,
+          "distance": 106.62562399356312,
+          "speed": 27.400786426188354,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 22.008333333332725,
+          "distance": 114.30237153229326,
+          "speed": 27.866761382146628,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 23.00833333333267,
+          "distance": 122.10447792667283,
+          "speed": 28.303781188458125,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 24.00833333333261,
+          "distance": 130.0242289756933,
+          "speed": 28.714166514016316,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 25.008333333332555,
+          "distance": 138.05451779731797,
+          "speed": 29.09997688279002,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 26.008333333332498,
+          "distance": 146.188778097557,
+          "speed": 29.463051006403816,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 27.00833333333244,
+          "distance": 154.42092750131,
+          "speed": 29.80503924785776,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 28.008333333332384,
+          "distance": 162.7453190242286,
+          "speed": 30.127430030832357,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 29.008333333332327,
+          "distance": 171.15669919895774,
+          "speed": 30.43157153352169,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 30.00833333333227,
+          "distance": 179.65017169159543,
+          "speed": 30.718689668705384,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 31.008333333332214,
+          "distance": 188.22116548693242,
+          "speed": 30.98990310892937,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 32.00833333333216,
+          "distance": 196.8654069059442,
+          "speed": 31.246235938348345,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 33.008333333332104,
+          "distance": 205.57889486143713,
+          "speed": 31.48862838164032,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 34.00833333333205,
+          "distance": 214.35787886859436,
+          "speed": 31.71794596226647,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 35.00833333333199,
+          "distance": 223.19883940589602,
+          "speed": 31.934984985332342,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        }
+      ]
+    },
+    "clutchOff": {
+      "liftoff": {
+        "time": 35.9999999999986,
+        "distance": 228.2146951301103,
+        "speed": 32.03071407145952
+      },
+      "stop": "liftoff",
+      "time": 35.9999999999986,
+      "distance": 228.2146951301103,
+      "clutchEnergy": 0,
+      "samples": [
+        {
+          "time": 0.008333333333333333,
+          "distance": 0.00002977571049507832,
+          "speed": 0.02572621386774767,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 1.0083333333333322,
+          "distance": 0.4346042780106268,
+          "speed": 3.0780705920892326,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 2.008333333333329,
+          "distance": 1.6772384103415827,
+          "speed": 5.807255274932505,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 3.0083333333333253,
+          "distance": 3.629308193893924,
+          "speed": 8.195569626497727,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 4.008333333333322,
+          "distance": 6.2038378509983225,
+          "speed": 10.297502908491536,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 5.008333333333372,
+          "distance": 9.328033046233452,
+          "speed": 12.16038517902909,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 6.008333333333422,
+          "distance": 12.941141689365987,
+          "speed": 13.823595778459808,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 7.008333333333471,
+          "distance": 16.99229960614416,
+          "speed": 15.319106652787491,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 8.00833333333352,
+          "distance": 21.438622178876763,
+          "speed": 16.67260331620307,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 9.008333333333463,
+          "distance": 26.24362783904714,
+          "speed": 17.904696872923616,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 10.008333333333406,
+          "distance": 31.37598266549,
+          "speed": 19.032003033352865,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 11.008333333333349,
+          "distance": 36.808517518239746,
+          "speed": 20.068022458605,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 12.008333333333292,
+          "distance": 42.51746249441544,
+          "speed": 21.02382929303826,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 13.008333333333235,
+          "distance": 48.481849554688154,
+          "speed": 21.908599346519956,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 14.008333333333178,
+          "distance": 54.68304364018455,
+          "speed": 22.730012543284715,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 15.008333333333121,
+          "distance": 61.10437166956148,
+          "speed": 23.494559702829804,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 16.008333333333066,
+          "distance": 67.73082629240731,
+          "speed": 24.20777746380601,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 17.00833333333301,
+          "distance": 74.54882706945719,
+          "speed": 24.874429424143553,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 18.008333333332953,
+          "distance": 81.54602610149628,
+          "speed": 25.49864694905246,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 19.008333333332896,
+          "distance": 88.71114835344626,
+          "speed": 26.084039582796827,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 20.00833333333284,
+          "distance": 96.0338591651458,
+          "speed": 26.633766944631564,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 21.008333333332782,
+          "distance": 103.5044529663807,
+          "speed": 27.148739195521173,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 22.008333333332725,
+          "distance": 111.1134297916408,
+          "speed": 27.630626389689343,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 23.00833333333267,
+          "distance": 118.85199933600639,
+          "speed": 28.082245716927247,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 24.00833333333261,
+          "distance": 126.7121047046368,
+          "speed": 28.50607129045634,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 25.008333333332555,
+          "distance": 134.68633539453776,
+          "speed": 28.904291463367645,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 26.008333333332498,
+          "distance": 142.76785444850543,
+          "speed": 29.27885413215438,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 27.00833333333244,
+          "distance": 150.95033687848658,
+          "speed": 29.631502988002147,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 28.008333333332384,
+          "distance": 159.22791715596492,
+          "speed": 29.963806849920175,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 29.008333333332327,
+          "distance": 167.59514407571186,
+          "speed": 30.27718364262165,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 30.00833333333227,
+          "distance": 176.0469416743949,
+          "speed": 30.572920180369294,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 31.008333333332214,
+          "distance": 184.578575166058,
+          "speed": 30.85218863095507,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 32.00833333333216,
+          "distance": 193.18562106888965,
+          "speed": 31.11606032584827,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 33.008333333332104,
+          "distance": 201.86394086039942,
+          "speed": 31.36551742960427,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 34.00833333333205,
+          "distance": 210.60965762408054,
+          "speed": 31.601462867852035,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        },
+        {
+          "time": 35.00833333333199,
+          "distance": 219.41913524912107,
+          "speed": 31.82472882757774,
+          "wheelForce": 0,
+          "wheelInput": 0,
+          "propInput": 341.43206854345163,
+          "clutchHeat": 0
+        }
+      ]
+    },
+    "cutoffKmh": 10.555751316061707,
+    "normalFraction": 0.47476790695993176
+  }
+}

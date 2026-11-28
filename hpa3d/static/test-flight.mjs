@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {initialFlight,stepFlight,aero,thrust} from './flight-physics.mjs';
+const run=(p,air=true,seconds=120,step=1/120)=>{let s=initialFlight(air);for(let t=0;t<seconds;t+=step)stepFlight(s,step,{power:p});return s;};
+const off=run(0),low=run(200),cruise=run(280),launch=run(350,false);
+assert.equal(off.height,0);assert.equal(off.landed,true);assert.equal(low.landed,true);
+assert(cruise.height>5&&cruise.height<9);assert(Math.abs(cruise.speed-31/3.6)<.1);
+assert(launch.airborne&&launch.height>0&&launch.distance<1200);
+assert(thrust(0,0)<1e-6);assert(thrust(8.61,350)>thrust(8.61,280));
+const grounded=initialFlight();stepFlight(grounded,1/120,{power:0,bank:20});assert.equal(grounded.bank,0);
+const fine=run(280,true,60,1/240),coarse=run(280,true,60,1/60);assert(Math.abs(fine.height-coarse.height)<.03);
+for(const s of [off,low,cruise,launch])for(const v of Object.values(s))if(typeof v==='number')assert(Number.isFinite(v));
+console.log('Flight tests passed: no-power landing, insufficient-power descent, cruise, takeoff, thrust monotonicity, timestep convergence.');
+console.log(JSON.stringify({cruise,launch},null,2));

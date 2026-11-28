@@ -1,0 +1,24 @@
+{
+  "url": "https://humanpowerflight.pages.dev",
+  "date": "2026-10-24",
+  "checks": [
+    "anonymous studio redirects to login",
+    "protected /build-cost-model.mjs",
+    "protected /build-cost-ui.js",
+    "protected /business-data.json",
+    "existing admin sign-in",
+    "admin identity",
+    "live bytes match business.html",
+    "live bytes match business-ui.js",
+    "live bytes match business.css",
+    "live bytes match business-i18n.mjs",
+    "live bytes match business-data.json",
+    "live bytes match business-data-fa.json",
+    "live bytes match build-cost-model.mjs",
+    "live bytes match build-cost-ui.js",
+    "English business route includes new section",
+    "verification admin session closed"
+  ],
+  "deployment": "https://d67b4c43.humanpowerflight.pages.dev",
+  "assetBuild": "252f1eb874d2"
+}

@@ -1,0 +1,19 @@
+{
+  "speed": 8,
+  "wingLiftCurveSlope": 5.650917335299471,
+  "tailLiftCurveSlopeAssumed": 4.5182456141516125,
+  "downwashGradientAssumed": 0.10354605244105501,
+  "neutralPoint": 1.8291917250545588,
+  "cg": 1.7535231076371725,
+  "staticMargin": 0.0842277338955722,
+  "cgBounds": [
+    1.6898177530979268,
+    1.9983905641473987
+  ],
+  "marginAtCGbounds": [
+    0.15513900243715614,
+    -0.18833745456114204
+  ],
+  "pilotShift50mmCGshift": 0.03090302926963026,
+  "model": "Rigid, symmetric, small perturbations; assumed tail slope and downwash; fuselage/dynamic/aeroelastic derivatives absent."
+}

@@ -1,0 +1,10 @@
+* text=auto
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.woff2 binary
+*.ttf binary
+*.command text eol=lf
+*.sh text eol=lf

@@ -1,0 +1,46 @@
+[
+  {
+    "suite": "test-aero.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-design-study.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-elevator.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-flight-review.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-flight-sizing.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-flight.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-flow.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-layout-study.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-refinement.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-revision-j.mjs",
+    "passed": true
+  },
+  {
+    "suite": "test-wheel-drive.mjs",
+    "passed": true
+  }
+]

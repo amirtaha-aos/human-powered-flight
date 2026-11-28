@@ -1,0 +1,125 @@
+{
+  "status": "hypothetical_not_validated_or_applied",
+  "aft_length_m": 5.685,
+  "forward_length_m": 2.365,
+  "aft_shaft_bearing_coupling_mass": 1.7516208697190059,
+  "forward_shaft_bearing_coupling_mass": 0.7732028772006068,
+  "max_extra_support_to_break_even_kg": 0.9784179925183991,
+  "forward_prop_x": -0.4,
+  "axis_height": 1.85,
+  "radius": 1.36,
+  "static_ground_clearance": 0.49,
+  "baseline": {
+    "allocated_empty": 27.316620869719006,
+    "empty_target": 30,
+    "reserve_unallocated": 2.6833791302809935,
+    "equipment_unlocated": 2,
+    "known_mass": 87.316620869719,
+    "total_target": 92,
+    "known_cg": [
+      1.8186399192899176,
+      0.0018438642997903054,
+      1.1123692447271951
+    ],
+    "cg_x_bounds": [
+      1.7260596992518926,
+      2.120583484683172
+    ],
+    "mac": 0.8166666666666667,
+    "mac_le_x": 1.3958333333333335,
+    "known_cg_percent_mac": 51.77223501509194,
+    "drive_mass": 3.366620869719006,
+    "previous_drive_budget": 2.6,
+    "scenarios": [
+      {
+        "pilot": 55,
+        "mass": 87,
+        "cg_x_bounds": [
+          1.7476723256456794,
+          2.1648698918488716
+        ]
+      },
+      {
+        "pilot": 60,
+        "mass": 92,
+        "cg_x_bounds": [
+          1.7260596992518926,
+          2.120583484683172
+        ]
+      },
+      {
+        "pilot": 80,
+        "mass": 112,
+        "cg_x_bounds": [
+          1.6589061815283404,
+          1.9829792909897483
+        ]
+      }
+    ],
+    "approved_cg_limits": null,
+    "status": "preliminary_unclosed",
+    "notes": "حدود CG فقط اثر محل نامعلوم ذخیره و تجهیزات در x=۰ تا ۷٫۷۵ m را نشان می‌دهد؛ خطای سایر جرم‌ها و مراکز جرم در آن منظور نشده است."
+  },
+  "cases": [
+    {
+      "extra_support_kg": 0,
+      "mass_kg": 91.0215820074816,
+      "saving_kg": 0.978417992518402,
+      "known_cg_x": 1.6278751939197942,
+      "cg_bounds": [
+        1.5441153147597129,
+        1.9428799534219403
+      ],
+      "pedal_W_same_efficiencies": 255.30722684545992,
+      "saving_W": 3.9890830487365747,
+      "break_even_etaP": 0.8467695324188307
+    },
+    {
+      "extra_support_kg": 0.5,
+      "mass_kg": 91.5215820074816,
+      "saving_kg": 0.478417992518402,
+      "known_cg_x": 1.6190779414243668,
+      "cg_bounds": [
+        1.5362258351250533,
+        1.9328119458930098
+      ],
+      "pedal_W_same_efficiencies": 257.3430997746442,
+      "saving_W": 1.9532101195522955,
+      "break_even_etaP": 0.8535218487931577
+    },
+    {
+      "extra_support_kg": 1,
+      "mass_kg": 92.0215820074816,
+      "saving_kg": -0.021582007481597998,
+      "known_cg_x": 1.610381415211432,
+      "cg_bounds": [
+        1.5284220905914703,
+        1.922853347562544
+      ],
+      "pedal_W_same_efficiencies": 259.3845415096183,
+      "saving_W": -0.08823161542181879,
+      "break_even_etaP": 0.8602926350523667
+    },
+    {
+      "extra_support_kg": 1.5,
+      "mass_kg": 92.5215820074816,
+      "saving_kg": -0.521582007481598,
+      "known_cg_x": 1.6017838951931607,
+      "cg_bounds": [
+        1.5207026911843355,
+        1.913002384641184
+      ],
+      "pedal_W_same_efficiencies": 261.4315369006448,
+      "saving_W": -2.1352270064483037,
+      "break_even_etaP": 0.8670818409496173
+    }
+  ],
+  "assumptions": [
+    "No change in upstream belts, gearbox, prop mass, density, tube OD/ID, or aero/efficiencies.",
+    "Bearings, coupling and mounting costs/masses are unverified targets.",
+    "CG uses the old nose datum even though propeller is ahead of it.",
+    "Unlocated reserve and equipment are held fixed, not refilled to hide savings.",
+    "Forward support moment assumed at x=0.1 m; no trim or stability prediction."
+  ],
+  "baseline_pedal_W": 259.2963098941965
+}

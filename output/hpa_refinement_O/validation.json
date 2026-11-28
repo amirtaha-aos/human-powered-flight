@@ -1,0 +1,50 @@
+{
+  "revision": "O",
+  "python_tests": 30,
+  "javascript_suites": 11,
+  "all_passed": true,
+  "auth_local": "passed, four roles and fail-closed behavior",
+  "search_evaluations": 1905,
+  "asset_build": "70b5614d4efb",
+  "browser_local": {
+    "layouts": [
+      "pusher",
+      "tractor"
+    ],
+    "languages": [
+      "fa",
+      "en"
+    ],
+    "viewports": [
+      "1440x960",
+      "1280x900",
+      "390x844"
+    ],
+    "physical_handset": false,
+    "manual_elevator_and_reset": "passed",
+    "refinement_worker": "passed",
+    "flow_worker": "completed with active 32 m geometry and shared mass/CG",
+    "horizontal_overflow": false,
+    "console_errors": []
+  },
+  "scope": "Numerical and UI verification; not physical aircraft validation.",
+  "online": "deployed_and_browser_verified",
+  "timestamp_utc": "2026-10-15T20:52:54.089996+00:00",
+  "deployment_url": "https://87a8d82c.humanpowerflight.pages.dev",
+  "production_url": "https://humanpowerflight.pages.dev/",
+  "online_browser": {
+    "revision": "REV O",
+    "asset_build": "70b5614d4efb",
+    "default_design": "refined",
+    "span_m": 32,
+    "area_m2": 28,
+    "pusher_parts": 61,
+    "power_W": 323.9,
+    "power_reduction_percent": 8.4,
+    "charts": 4,
+    "tables": 4,
+    "horizontal_overflow": false,
+    "console_errors": [],
+    "checked_at_utc": "2026-10-15T20:55:29.903356+00:00"
+  }
+}

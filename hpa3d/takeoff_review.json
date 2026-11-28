@@ -1,0 +1,154 @@
+[
+  {
+    "label": "Current optimistic reference",
+    "assumptions": {
+      "mass": 92,
+      "g": 9.81,
+      "rho": 1.225,
+      "area": 19.2,
+      "span": 24,
+      "cd0": 0.014,
+      "e": 0.85,
+      "clmax": 1.5,
+      "etaM": 0.95,
+      "etaP": 0.86,
+      "diameter": 2.72
+    },
+    "stall_kmh": 25.750260549504098,
+    "takeoff_kmh": 30.900312659404918,
+    "level_pedal_W": 259.2963098942236,
+    "climb_point1ms_W": 369.76387415370954,
+    "roll": [
+      {
+        "power_W": 250,
+        "liftOff": null,
+        "final_height_m": 0,
+        "runwayOverrun": true
+      },
+      {
+        "power_W": 280,
+        "liftOff": {
+          "time_s": 53.31666666666428,
+          "distance_m": 345.99938692523665,
+          "speed_kmh": 30.900565129620823
+        },
+        "final_height_m": 4.414404747537649,
+        "runwayOverrun": false
+      },
+      {
+        "power_W": 300,
+        "liftOff": {
+          "time_s": 41.09999999999831,
+          "distance_m": 255.2493712151317,
+          "speed_kmh": 30.901251337996488
+        },
+        "final_height_m": 7.999809885728381,
+        "runwayOverrun": false
+      },
+      {
+        "power_W": 350,
+        "liftOff": {
+          "time_s": 27.93333333333239,
+          "distance_m": 163.3920722448667,
+          "speed_kmh": 30.90490484449052
+        },
+        "final_height_m": 7.999999999999704,
+        "runwayOverrun": false
+      },
+      {
+        "power_W": 400,
+        "liftOff": {
+          "time_s": 21.858333333332734,
+          "distance_m": 123.07885856880891,
+          "speed_kmh": 30.90774684692146
+        },
+        "final_height_m": 7.999999999999705,
+        "runwayOverrun": false
+      }
+    ]
+  },
+  {
+    "label": "Lower propeller efficiency",
+    "assumptions": {
+      "mass": 92,
+      "g": 9.81,
+      "rho": 1.225,
+      "area": 19.2,
+      "span": 24,
+      "cd0": 0.014,
+      "e": 0.85,
+      "clmax": 1.5,
+      "etaM": 0.95,
+      "etaP": 0.7,
+      "diameter": 2.72
+    },
+    "stall_kmh": 25.750260549504098,
+    "takeoff_kmh": 30.900312659404918,
+    "level_pedal_W": 318.5640378700462,
+    "climb_point1ms_W": 454.28133110312893,
+    "roll": []
+  },
+  {
+    "label": "Higher drag",
+    "assumptions": {
+      "mass": 92,
+      "g": 9.81,
+      "rho": 1.225,
+      "area": 19.2,
+      "span": 24,
+      "cd0": 0.02,
+      "e": 0.85,
+      "clmax": 1.5,
+      "etaM": 0.95,
+      "etaP": 0.86,
+      "diameter": 2.72
+    },
+    "stall_kmh": 25.750260549504098,
+    "takeoff_kmh": 30.900312659404918,
+    "level_pedal_W": 313.91202628367995,
+    "climb_point1ms_W": 424.3795905431659,
+    "roll": []
+  },
+  {
+    "label": "80 kg pilot",
+    "assumptions": {
+      "mass": 112,
+      "g": 9.81,
+      "rho": 1.225,
+      "area": 19.2,
+      "span": 24,
+      "cd0": 0.014,
+      "e": 0.85,
+      "clmax": 1.5,
+      "etaM": 0.95,
+      "etaP": 0.86,
+      "diameter": 2.72
+    },
+    "stall_kmh": 28.411667623405304,
+    "takeoff_kmh": 34.094001148086356,
+    "level_pedal_W": 345.3498641564847,
+    "climb_point1ms_W": 479.8321162984676,
+    "roll": []
+  },
+  {
+    "label": "Proposed mass and drag targets, not implemented",
+    "assumptions": {
+      "mass": 85,
+      "g": 9.81,
+      "rho": 1.225,
+      "area": 19.2,
+      "span": 24,
+      "cd0": 0.012,
+      "e": 0.85,
+      "clmax": 1.5,
+      "etaM": 0.95,
+      "etaP": 0.82,
+      "diameter": 2.72
+    },
+    "stall_kmh": 24.751252287428176,
+    "takeoff_kmh": 29.701502744913807,
+    "level_pedal_W": 225.55544462181405,
+    "climb_point1ms_W": 332.596522927334,
+    "roll": []
+  }
+]
